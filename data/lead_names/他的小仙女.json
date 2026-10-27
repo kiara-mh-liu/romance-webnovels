@@ -1,0 +1,28 @@
+{
+  "安静": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "安静",
+      "小仙女",
+      "小安静",
+      "静静"
+    ]
+  },
+  "陈述": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "老大",
+      "阿述",
+      "陈述",
+      "陈陈"
+    ]
+  }
+}

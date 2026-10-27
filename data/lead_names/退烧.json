@@ -1,0 +1,26 @@
+{
+  "沈屹西": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "屹哥",
+      "沈先生",
+      "沈屹西",
+      "沈老板"
+    ]
+  },
+  "路无坷": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "妹妹",
+      "路无坷"
+    ]
+  }
+}

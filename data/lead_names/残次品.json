@@ -1,0 +1,32 @@
+{
+  "林静恒": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "林上将",
+      "林将军",
+      "林帅",
+      "林静恒",
+      "统帅",
+      "静恒"
+    ]
+  },
+  "陆必行": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "陆少爷",
+      "陆必行",
+      "陆总",
+      "陆总长",
+      "陆校长",
+      "陆老师"
+    ]
+  }
+}

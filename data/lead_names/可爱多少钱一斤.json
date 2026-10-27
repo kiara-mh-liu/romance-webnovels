@@ -1,0 +1,37 @@
+{
+  "初栀": {
+    "role": null,
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "初初",
+      "初栀",
+      "太子妃",
+      "小栀子",
+      "栀妹妹",
+      "栀子妹妹"
+    ]
+  },
+  "陆嘉珩": {
+    "role": null,
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "太子殿下",
+      "学长",
+      "殿下",
+      "浪里白条陆少爷",
+      "王八蛋",
+      "阿珩",
+      "陆哥哥",
+      "陆嘉珩",
+      "陆学长",
+      "陆少",
+      "陆少爷"
+    ]
+  }
+}

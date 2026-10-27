@@ -1,0 +1,356 @@
+{
+  "宋喻": {
+    "aliases": [
+      "你老公喻哥",
+      "喻哥",
+      "喻喻",
+      "宋哥无敌帅",
+      "宋导",
+      "宋总",
+      "宿主",
+      "小儿子",
+      "小少爷",
+      "爸爸",
+      "老大"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "谢三少": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢绥": {
+    "aliases": [
+      "谢同学",
+      "谢少",
+      "谢神"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "攻一": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "攻二": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "攻三": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋兰": {
+    "aliases": [
+      "兰兰不喜欢你"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "主角妈妈": {
+    "aliases": [
+      "谢绥的母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "谢三少的原配": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老奶奶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "富二代": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "马小丁": {
+    "aliases": [
+      "小马哥",
+      "贞子不忘挖井人",
+      "贞子哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孟外婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "008": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "孟光": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "脏辫男": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "祝志行": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "格子衫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈志杰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "红毛": {
+    "aliases": [
+      "黑子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "绿毛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江初年": {
+    "aliases": [
+      "课代表"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "奚博文": {
+    "aliases": [
+      "博文强识"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "程老师": {
+    "aliases": [
+      "程"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "眼镜男": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "混混男": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梁盈盈": {
+    "aliases": [
+      "盈盈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "寸头": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "翔龙天下": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "嗜血狂少": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "青罗蔓蔓": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "高丰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "外婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦陌": {
+    "aliases": [
+      "秦少"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋婉莹": {
+    "aliases": [
+      "姐姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "班长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白雪欣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小女孩": {
+    "aliases": [
+      "小姑娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋总": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "他妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许阿姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林双秋": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋煦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秘书": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "许姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "谢思年": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦秋芸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋董": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老程": {
+    "aliases": [
+      "程老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吴新梅": {
+    "aliases": [
+      "王太太"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "语文老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢绥的母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈奶奶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "王辞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孙和光": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵梓宇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋喻的姐姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋喻的妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "谢灵姝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "谢老爷子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

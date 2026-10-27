@@ -1,0 +1,32 @@
+{
+  "谢星阑": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "他哥",
+      "副人格",
+      "大哥",
+      "星星",
+      "星阑",
+      "谢星阑"
+    ]
+  },
+  "谢池": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "小池",
+      "小谢池",
+      "崽崽",
+      "池池",
+      "谢哥",
+      "谢池"
+    ]
+  }
+}

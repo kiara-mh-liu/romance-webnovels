@@ -1,0 +1,32 @@
+{
+  "邵司": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "你邵爹",
+      "大爷",
+      "媳妇儿",
+      "小司",
+      "祖宗",
+      "邵司",
+      "邵大爷",
+      "邵爹"
+    ]
+  },
+  "顾延舟": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "猫奴博主-顾延舟",
+      "顾师兄",
+      "顾延舟",
+      "顾影帝"
+    ]
+  }
+}

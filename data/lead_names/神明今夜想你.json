@@ -1,0 +1,31 @@
+{
+  "姜穗": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "姜穗",
+      "小女神",
+      "小姜穗",
+      "小学妹",
+      "穗穗"
+    ]
+  },
+  "驰厌": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "Boss",
+      "少年",
+      "老板",
+      "驰先生",
+      "驰厌",
+      "驰厌先生"
+    ]
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "周嘉鱼": {
+    "aliases": [
+      "罐儿"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "林逐水": {
+    "aliases": [
+      "先生",
+      "林先生",
+      "逐水"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈一穷": {
+    "aliases": [
+      "一穷",
+      "沈富",
+      "黑仔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小纸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小树": {
+    "aliases": [
+      "小小纸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林珏": {
+    "aliases": [
+      "姐姐",
+      "师伯"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "黄鼠狼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "徐入妄": {
+    "aliases": [
+      "亡女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林珀": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈暮四": {
+    "aliases": [
+      "师兄",
+      "暮四"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈朝三": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈二白": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小豆": {
+    "aliases": [
+      "豆儿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "阮云婕": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "卢如安": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐鉴": {
+    "aliases": [
+      "师父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈晓茹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "杨棉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "祭八": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "女主人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "男主人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小鞠": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李锦江": {
+    "aliases": [
+      "李老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张天师": {
+    "aliases": [
+      "师父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小米": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小舒": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "局长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "二号女孩": {
+    "aliases": [
+      "二号"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "年轻男孩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王飞胥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白西服男人": {
+    "aliases": [
+      "男人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "原主周嘉鱼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈一穷的父亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "叶蓁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "叶蓁的舅舅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "渝壑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "渝小面": {
+    "aliases": [
+      "小面"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林珀的父亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐惊火": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "江旭涛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "芽芽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "姜筑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "小金": {
+    "aliases": [
+      "小金龙"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "叶长明": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "叶长明",
+      "叶队长",
+      "队长"
+    ]
+  },
+  "赵离浓": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "AAA种地小赵",
+      "小赵",
+      "离浓",
+      "赵离浓"
+    ]
+  }
+}

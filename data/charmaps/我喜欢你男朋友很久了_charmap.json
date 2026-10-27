@@ -1,0 +1,95 @@
+{
+  "裴然": {
+    "aliases": [
+      "宝贝儿",
+      "然宝贝",
+      "裴老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "罗青山": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏念": {
+    "aliases": [
+      "sn"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "严准": {
+    "aliases": [
+      "111GOD",
+      "准了",
+      "小准",
+      "爸爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林康": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林许焕": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "舍友": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "卜众药": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "司机": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女陪玩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "一号队友": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "二号队友": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "197": {
+    "aliases": [
+      "xktv197"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

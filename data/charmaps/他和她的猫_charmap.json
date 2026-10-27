@@ -1,0 +1,168 @@
+{
+  "书佳": {
+    "aliases": [
+      "佳佳",
+      "佳妹",
+      "佳妹儿",
+      "淡淡",
+      "舒服佳佳",
+      "舒淡淡",
+      "舒肤佳",
+      "蛤/蟆妹妹",
+      "阿佳西很快乐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "姜于于": {
+    "aliases": [
+      "于于",
+      "鱼鱼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "Fay": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周荡": {
+    "aliases": [
+      "Landdroverdang",
+      "W",
+      "WAN",
+      "WAN神",
+      "WR.wan",
+      "WR丸神",
+      "Wan",
+      "wan",
+      "wan神",
+      "丸",
+      "丸神",
+      "大魔王",
+      "荡哥",
+      "荡狗",
+      "荡神",
+      "荡荡",
+      "阿荡"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小野": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "beast": {
+    "aliases": [
+      "BB",
+      "B神"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小堵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "徐嘉萤": {
+    "aliases": [
+      "表妹"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "Aaron": {
+    "aliases": [
+      "Aaro",
+      "A哥",
+      "李书成"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "GGbond": {
+    "aliases": [
+      "小猪"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "施月": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "施旖旎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "贺静柔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "余雪妮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "左域名": {
+    "aliases": [
+      "左老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿浩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小小": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "GGBond": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "ZZj": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "七七": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "Beast": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "ZZJ": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Zzj": {
+    "aliases": [
+      "ZZj"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "poki": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

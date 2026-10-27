@@ -1,0 +1,359 @@
+{
+  "巴里": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "顾晏": {
+    "aliases": [
+      "顾",
+      "顾同学",
+      "顾大律师",
+      "顾律师",
+      "顾老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "肖警长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "酒店总经理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "高先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "米罗·曼森": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "燕绥之": {
+    "aliases": [
+      "实习生",
+      "燕大教授",
+      "燕大院长",
+      "燕教授",
+      "燕院长",
+      "阮",
+      "院长"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "菲兹小姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "克里夫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "乔": {
+    "aliases": [
+      "乔大少爷",
+      "乔小少爷",
+      "乔少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "乔少爷": {
+    "aliases": [
+      "乔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "柯谨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老狐狸": {
+    "aliases": [
+      "老混账"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "曼森": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "劳拉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "尤妮斯": {
+    "aliases": [
+      "姐姐",
+      "尤妮斯女士"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "德沃·埃韦思": {
+    "aliases": [
+      "老狐狸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贝文先生": {
+    "aliases": [
+      "贝尔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老曼森": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "克里夫先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "肯·曼森先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小克里夫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卢斯女士": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "尤妮斯弟弟": {
+    "aliases": [
+      "傻子弟弟",
+      "小鬼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "迟到的女士": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "迟到的男士": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "贺拉斯·季": {
+    "aliases": [
+      "季先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吉姆·本奇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "老院长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "约书亚·达勒": {
+    "aliases": [
+      "约书亚"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吉蒂·贝尔女士": {
+    "aliases": [
+      "吉蒂祖母"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "切斯特": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "罗希": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "埃韦思": {
+    "aliases": [
+      "德沃·埃韦思"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "布鲁尔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "米罗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老克里夫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "乔治·曼森": {
+    "aliases": [
+      "乔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "默文·白": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "房东": {
+    "aliases": [
+      "房东先生",
+      "默文·白"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "清道夫": {
+    "aliases": [
+      "多恩"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林原": {
+    "aliases": [
+      "林医生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "本奇": {
+    "aliases": [
+      "记者本奇"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "霍布斯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "辫子叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "雅克·白": {
+    "aliases": [
+      "雅克"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阮野": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "老法官": {
+    "aliases": [
+      "大法官",
+      "老先生",
+      "顾晏的外祖父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "高霖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "洛克": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "安娜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "杰森·查理斯": {
+    "aliases": [
+      "杰森",
+      "查理斯"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "常叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵择木": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "菲兹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "奥登": {
+    "aliases": [
+      "奥登老人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李·康纳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

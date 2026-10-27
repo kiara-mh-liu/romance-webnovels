@@ -1,0 +1,32 @@
+{
+  "关越": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "关总",
+      "关越",
+      "大老板"
+    ]
+  },
+  "天和": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [
+      "闻天和"
+    ],
+    "names": [
+      "二老板",
+      "天和",
+      "宝宝",
+      "小裁缝",
+      "小闻总",
+      "弟弟",
+      "闻天和"
+    ]
+  }
+}

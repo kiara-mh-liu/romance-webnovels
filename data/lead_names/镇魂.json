@@ -1,0 +1,28 @@
+{
+  "沈巍": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "沈巍",
+      "沈教授",
+      "沈老师"
+    ]
+  },
+  "赵云澜": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "云澜",
+      "令主",
+      "赵云澜",
+      "赵处长",
+      "领导"
+    ]
+  }
+}

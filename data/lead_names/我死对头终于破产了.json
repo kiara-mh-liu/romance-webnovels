@@ -1,0 +1,34 @@
+{
+  "秦满": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "QM",
+      "小满满",
+      "满满",
+      "独臂大侠",
+      "秦满"
+    ]
+  },
+  "纪燃": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "亲亲小学弟",
+      "小燃",
+      "小燃燃",
+      "新老板",
+      "祖宗",
+      "纪先生",
+      "纪大少爷",
+      "纪大爷",
+      "纪燃"
+    ]
+  }
+}

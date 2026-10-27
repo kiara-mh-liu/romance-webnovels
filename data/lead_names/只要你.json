@@ -1,0 +1,30 @@
+{
+  "周芙": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "周芙",
+      "小姑娘",
+      "小豆腐",
+      "粥粥"
+    ]
+  },
+  "陈忌": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "学长",
+      "忌哥",
+      "老大",
+      "阿忌",
+      "陈忌",
+      "陈总"
+    ]
+  }
+}

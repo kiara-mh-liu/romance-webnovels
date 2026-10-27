@@ -1,0 +1,35 @@
+{
+  "张陆让": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "哥哥",
+      "大美人",
+      "张让让",
+      "张陆让",
+      "我让让辣",
+      "让大爷",
+      "让让"
+    ]
+  },
+  "苏在在": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "在在",
+      "在在小仙女",
+      "在总",
+      "小仙女",
+      "很苏的小仙女",
+      "我在在辣",
+      "苏在在",
+      "苏在在小仙女"
+    ]
+  }
+}

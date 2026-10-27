@@ -1,0 +1,206 @@
+{
+  "店员小姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "叶迦": {
+    "aliases": [
+      "Ace",
+      "ace",
+      "叶哥",
+      "叶大少爷",
+      "青年"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵东": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "程策之": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "嵇玄": {
+    "aliases": [
+      "厉鬼",
+      "小男孩",
+      "王",
+      "男人",
+      "阿玄",
+      "鬼王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小黑手": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "虫母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "影鬼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "血蛊鱼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "阿咪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "蝇王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "伍肃": {
+    "aliases": [
+      "伍队"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈清野": {
+    "aliases": [
+      "red",
+      "陈先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘兆承": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纵偶师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "maid": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "大惊吓灵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "小惊吓灵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "大巴车": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "全知之眼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "卫月初": {
+    "aliases": [
+      "少女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "女鬼": {
+    "aliases": [
+      "vision"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "blast": {
+    "aliases": [],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "阿长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "粱沂": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王城则": {
+    "aliases": [
+      "王先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "造梦者": {
+    "aliases": [
+      "鬼王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "队长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白骨厉鬼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "老板娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "祁盛则": {
+    "aliases": [
+      "前局长",
+      "外祖父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Ace": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "BLAST": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

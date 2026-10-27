@@ -1,0 +1,35 @@
+{
+  "严峫": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "严先生",
+      "严副",
+      "严副支队",
+      "严副支队长",
+      "严副队",
+      "严哥",
+      "严峫",
+      "严队",
+      "老严"
+    ]
+  },
+  "江停": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "小陆",
+      "江停",
+      "江哥",
+      "江支队长",
+      "江队",
+      "陆顾问"
+    ]
+  }
+}

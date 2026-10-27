@@ -1,0 +1,31 @@
+{
+  "林朝夕": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "女生",
+      "小女生",
+      "朝夕宝贝",
+      "林同学",
+      "林朝夕",
+      "林朝夕同学"
+    ]
+  },
+  "裴之": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "男生",
+      "裴之",
+      "裴之同学",
+      "裴之小同学",
+      "裴哥"
+    ]
+  }
+}

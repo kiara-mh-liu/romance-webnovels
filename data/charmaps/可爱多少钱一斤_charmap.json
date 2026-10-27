@@ -1,0 +1,180 @@
+{
+  "初栀": {
+    "aliases": [
+      "初初",
+      "太子妃",
+      "小栀子",
+      "栀妹妹",
+      "栀子妹妹"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "邓女士": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老初": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "胡萝卜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林瞳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "程轶": {
+    "aliases": [
+      "程学长",
+      "程小副总",
+      "程少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆嘉珩": {
+    "aliases": [
+      "太子殿下",
+      "学长",
+      "殿下",
+      "浪里白条陆少爷",
+      "王八蛋",
+      "阿珩",
+      "陆哥哥",
+      "陆学长",
+      "陆少",
+      "陆少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林柏杨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陆嘉懿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "初先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "你猜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "原辞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "初父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "萧翊": {
+    "aliases": [
+      "班长",
+      "萧班长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾涵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "薛念南": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "体育委员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林语惊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陆泓声": {
+    "aliases": [
+      "他老爹",
+      "老爷子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "八爪鱼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵玫": {
+    "aliases": [
+      "赵主管"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈星辰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杜老师": {
+    "aliases": [
+      "粉衬衫"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许策划": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林设计": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "叶康宁": {
+    "aliases": [
+      "叶总监"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女秘书": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "薛父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

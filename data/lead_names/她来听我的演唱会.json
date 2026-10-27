@@ -1,0 +1,26 @@
+{
+  "令琛": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "令琛",
+      "叔叔"
+    ]
+  },
+  "祝温书": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "小祝",
+      "小蚕同学",
+      "祝温书",
+      "祝老师"
+    ]
+  }
+}

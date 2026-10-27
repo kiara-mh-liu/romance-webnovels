@@ -1,0 +1,370 @@
+{
+  "薛妤": {
+    "aliases": [
+      "圣地传人",
+      "女郎",
+      "未来女君",
+      "殿下",
+      "薛妤殿下",
+      "邺都公主",
+      "邺都女皇",
+      "邺都嫡系长女",
+      "阿妤"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "九凤": {
+    "aliases": [
+      "九凤传人",
+      "九凤大小姐",
+      "楚遥想"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陆尘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苍琚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "季庭溇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "隋瑾瑜": {
+    "aliases": [
+      "隋公子",
+      "隋家的大公子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "溯侑": {
+    "aliases": [
+      "侑公子",
+      "十九",
+      "妖都新任君主",
+      "指挥使",
+      "溯侑公子",
+      "那位公子",
+      "邺都公子",
+      "邺都溯侑",
+      "邺都那位公子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "松珩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈惊时": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "风商羽": {
+    "aliases": [
+      "妖都风家的大少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "音灵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陆秦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "朝华": {
+    "aliases": [
+      "女使"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "善殊": {
+    "aliases": [
+      "佛女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "朝年": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "桃知": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "沉泷之": {
+    "aliases": [
+      "少东家",
+      "少主",
+      "少当家",
+      "沉羽阁少当家",
+      "沉羽阁少阁主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "隋遇": {
+    "aliases": [
+      "六叔",
+      "隋家六叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "穆少齐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "邺主": {
+    "aliases": [
+      "父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许允清": {
+    "aliases": [
+      "允清",
+      "许二公子",
+      "许家少公子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "悟能": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈剑西": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈淮南": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梁燕": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "路承沢": {
+    "aliases": [
+      "圣子",
+      "赤水圣子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "榴娘": {
+    "aliases": [
+      "娘子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "苏允": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "云籁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "北荒佛女": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "愁离": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "礼字守卫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "璇玑": {
+    "aliases": [
+      "月狐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "阮昆": {
+    "aliases": [
+      "阮公子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老鸨": {
+    "aliases": [
+      "妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "裘桐": {
+    "aliases": [
+      "人皇",
+      "皇兄",
+      "陛下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "裘召": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "玄苏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "薛荣": {
+    "aliases": [
+      "肃王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "羲和圣子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "楚遥想": {
+    "aliases": [
+      "九凤"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦清川": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "薛肃": {
+    "aliases": [
+      "大伯"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何家大公子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许子华": {
+    "aliases": [
+      "许家大少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈录安": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "天品灵阵师残魂": {
+    "aliases": [
+      "游魂"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢蕴": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "紫芃": {
+    "aliases": [
+      "琼州魔女",
+      "魔女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "定江侯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "人皇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "忝禾": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "苍龙族的新任族长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苍龙一族的老族长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "天攰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "伽羧": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "白诉": {
+    "aliases": [
+      "大太监"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "昭王妃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

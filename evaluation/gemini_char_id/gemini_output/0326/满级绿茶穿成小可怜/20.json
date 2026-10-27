@@ -1,0 +1,119 @@
+{
+  "characters": [
+    {
+      "canonical_name": "纪凉",
+      "gender": "男",
+      "aliases": [
+        "纪大侠",
+        "纪先生",
+        "纪叔"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "宋惊澜",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "容珩",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "天冬",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "林熙",
+      "gender": "女",
+      "aliases": [
+        "三公主"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "林非鹿",
+      "gender": "女",
+      "aliases": [
+        "五公主",
+        "小鹿"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "云悠",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "青烟",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "林念知",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "萧岚",
+      "gender": "女",
+      "aliases": [
+        "岚贵人"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "皇帝",
+      "gender": "男",
+      "aliases": [
+        "林帝"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "皇后",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "林景渊",
+      "gender": "男",
+      "aliases": [
+        "四皇子"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "娴妃",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "静嫔",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "谢敏儿",
+      "gender": "女",
+      "aliases": [
+        "敏儿",
+        "谢小姐",
+        "淑女"
+      ],
+      "is_first_person_narrator": false
+    }
+  ]
+}

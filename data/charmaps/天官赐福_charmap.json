@@ -1,0 +1,1275 @@
+{
+  "太子殿下": {
+    "aliases": [
+      "仙乐太子",
+      "太子",
+      "悦神武者",
+      "殿下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "神武大帝": {
+    "aliases": [
+      "君吾",
+      "帝君",
+      "白衣道人",
+      "道人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "国师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "鬼魂": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "谢怜": {
+    "aliases": [
+      "仙乐太子",
+      "十甲之首",
+      "哥哥",
+      "太子",
+      "太子殿下",
+      "太子表哥",
+      "宝贝徒弟",
+      "小君吾",
+      "师父",
+      "怜",
+      "悦神武者",
+      "武神",
+      "殿下",
+      "永安国国师",
+      "白衣人",
+      "破烂仙人",
+      "花冠武神",
+      "芳心国师",
+      "表哥",
+      "道长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "灵文": {
+    "aliases": [
+      "南宫杰",
+      "杰卿",
+      "灵文元君",
+      "灵文本尊",
+      "灵文真君"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "慕情": {
+    "aliases": [
+      "妖魔",
+      "少年杂役",
+      "扫地大仙",
+      "扶摇",
+      "玄真",
+      "玄真将军",
+      "近侍"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "风信": {
+    "aliases": [
+      "南阳",
+      "南阳将军",
+      "南风"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "君吾": {
+    "aliases": [
+      "太子殿下",
+      "帝君",
+      "白无相",
+      "白甲武者",
+      "神武大帝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "南风": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小裴将军": {
+    "aliases": [
+      "小裴"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宣姬": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "裴将军": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "扶摇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小萤": {
+    "aliases": [
+      "少女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "花城": {
+    "aliases": [
+      "三郎",
+      "城主",
+      "城主大人",
+      "小花",
+      "少年",
+      "无名",
+      "红衣少年",
+      "绝境鬼王",
+      "花城主",
+      "血雨探花",
+      "阿花",
+      "鬼市之主",
+      "鬼王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "裴茗": {
+    "aliases": [
+      "北方武神",
+      "将军",
+      "常胜将军",
+      "明光将军",
+      "裴将军"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "地师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "风师": {
+    "aliases": [
+      "白衣女冠"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黑水玄鬼": {
+    "aliases": [
+      "黑水沉舟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "水师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "师无渡": {
+    "aliases": [
+      "亲兄",
+      "兄长",
+      "大水师",
+      "水师",
+      "水师大人",
+      "水师无渡",
+      "水横天",
+      "财神"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "师青玄": {
+    "aliases": [
+      "乞丐头子",
+      "玄",
+      "白衣女冠",
+      "道长",
+      "青玄",
+      "风师",
+      "风师大人",
+      "风师娘娘",
+      "风师青玄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "明仪": {
+    "aliases": [
+      "地师",
+      "地师仪",
+      "地师大人",
+      "明兄",
+      "真明仪",
+      "黑水沉舟",
+      "黑衣女郎"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "戚容": {
+    "aliases": [
+      "小镜王",
+      "表弟",
+      "青灯夜游",
+      "青鬼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谷子": {
+    "aliases": [
+      "小孩子",
+      "幼童"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "假明仪": {
+    "aliases": [
+      "冒名顶替者",
+      "地师",
+      "明仪",
+      "明兄",
+      "黑水",
+      "黑水沉舟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白话真仙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "贺玄": {
+    "aliases": [
+      "地师",
+      "明兄",
+      "玄鬼",
+      "绝境鬼王",
+      "黑水",
+      "黑水沉舟",
+      "黑水玄鬼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "权一真": {
+    "aliases": [
+      "一个少年",
+      "少年",
+      "这少年",
+      "那少年"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "村长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白无相": {
+    "aliases": [
+      "白衣人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "厄命": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "黑水": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白话仙人": {
+    "aliases": [
+      "白话真仙"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "引玉": {
+    "aliases": [
+      "地师",
+      "少年道人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "少年": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黄金骷髅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "下弦月使": {
+    "aliases": [
+      "鬼使"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "华衣道人": {
+    "aliases": [
+      "中年道人",
+      "天眼开"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "天眼开": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "官老爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "少年人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "水师无渡": {
+    "aliases": [
+      "水师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "板车主人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "夺命快刀魔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "斗篷客": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "锦衣仙": {
+    "aliases": [
+      "白锦"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "乌庸太子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "敬文真君": {
+    "aliases": [
+      "敬文"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杜将军": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白锦": {
+    "aliases": [
+      "锦衣仙"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "铜钱": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "丰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "丰将军": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "参将": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "南宫杰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "三郎": {
+    "aliases": [
+      "少年",
+      "红衣男子",
+      "花城"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老大爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鉴石": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "发问神官": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "另一神官": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "裴宿": {
+    "aliases": [
+      "小裴",
+      "小裴将军"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郎千秋": {
+    "aliases": [
+      "太子",
+      "太子殿下",
+      "永安国的太子殿下",
+      "永安太子",
+      "泰华殿下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蝶梦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "牛车主人": {
+    "aliases": [
+      "老大爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "雨师篁": {
+    "aliases": [
+      "十六公主",
+      "新一任雨师国主",
+      "雨师",
+      "雨师大人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "雨师国主": {
+    "aliases": [
+      "国主",
+      "老国主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "须黎国主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黑牛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "雨师": {
+    "aliases": [
+      "雨师国的主神"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "白衣人": {
+    "aliases": [
+      "悲喜面",
+      "白衣怪人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "黑水沉舟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "国主": {
+    "aliases": [
+      "仙乐国主",
+      "半月国主",
+      "国主陛下",
+      "父亲",
+      "父皇"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王后": {
+    "aliases": [
+      "母亲",
+      "母后"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老者": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "汉子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "那小弟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "那男子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "风师大人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "妇人": {
+    "aliases": [
+      "那妇人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小儿": {
+    "aliases": [
+      "那孩子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "丈夫": {
+    "aliases": [
+      "那丈夫"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卖艺大汉": {
+    "aliases": [
+      "那卖艺人",
+      "那大汉"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "中年男子": {
+    "aliases": [
+      "那人",
+      "那男子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老道士": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "无名": {
+    "aliases": [
+      "少年人",
+      "黑衣人",
+      "黑衣少年",
+      "黑衣武者"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郎英": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "厨子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小贩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小贩妻": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "那人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "父亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卖水小贩": {
+    "aliases": [
+      "小贩"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小贩老婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "胖厨子": {
+    "aliases": [
+      "厨子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "工头": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梅念卿": {
+    "aliases": [
+      "仙乐末代国师",
+      "国师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "兰菖": {
+    "aliases": [
+      "剑兰"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "胎灵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "错错": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "若邪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "骨龙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "假花城": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "半月": {
+    "aliases": [
+      "半月国师",
+      "罐子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "刻磨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "茶博士": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "天生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿昭": {
+    "aliases": [
+      "向导"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鬼王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "剑兰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "猪屠夫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "鸡精": {
+    "aliases": [
+      "鸡精男"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "作者": {
+    "aliases": [
+      "墨香铜臭",
+      "我"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "长阳老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "CAS老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "括号老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "郎萤": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "基友": {
+    "aliases": [
+      "友"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "施耐庵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "仙乐国主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "妙龄女郎": {
+    "aliases": [
+      "小女孩儿",
+      "老板的女儿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "土地": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "歌女": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "路人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "赖汉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "伙计": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "鬼面人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "半月国师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "黑衣女郎": {
+    "aliases": [
+      "黑衣人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "土埋面": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "大鬼王": {
+    "aliases": [
+      "少年新郎",
+      "少年鬼王",
+      "新郎",
+      "鬼新郎",
+      "鬼王",
+      "鬼王新郎"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老仙人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "破烂仙人": {
+    "aliases": [
+      "仙人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "暴躁仙人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小气仙人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "风师娘娘": {
+    "aliases": [
+      "娘娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "水师大人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "太子悦神像": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "石台神像": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "少年神像": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "温柔乡神像": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "鬼王像": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "温柔乡像": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小朋友": {
+    "aliases": [
+      "小花城"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "芳心国师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "昆仑泉圣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "商人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "将军": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小裴": {
+    "aliases": [
+      "小裴将军"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "罐子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "白衣道人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女鬼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小鬟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "那男人": {
+    "aliases": [
+      "面具男"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "那女郎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "女郎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赌坊女郎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "黑衣人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鬼使": {
+    "aliases": [
+      "下弦月使",
+      "黑衣人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "小胡子青年": {
+    "aliases": [
+      "小胡子",
+      "小青年"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "画中少年": {
+    "aliases": [
+      "射箭少年",
+      "少年神箭手"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老樵夫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "师父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "道人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "青灯夜游": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "铜像": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "黑影": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "青鬼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "慕情之母": {
+    "aliases": [
+      "母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "幼童": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鬼新郎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "戚容的母亲": {
+    "aliases": [
+      "戚容之母"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "少年士兵": {
+    "aliases": [
+      "对方",
+      "小兵",
+      "少年",
+      "那少年"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小萤公主": {
+    "aliases": [
+      "公主",
+      "少女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "少女": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "疯汉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "神秘少年": {
+    "aliases": [
+      "迎亲少年"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小胡子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "青年": {
+    "aliases": [
+      "路人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "医师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "报幕神官": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "富商": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大夫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "孕妇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "童灵": {
+    "aliases": [
+      "胎灵"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "群鬼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "面具人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "富商的女儿": {
+    "aliases": [
+      "小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "算命先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黄金骷髅们": {
+    "aliases": [
+      "骷髅们"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "野鬼们": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "女鬼们": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "贺生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "农夫": {
+    "aliases": [
+      "那牛"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

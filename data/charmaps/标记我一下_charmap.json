@@ -1,0 +1,180 @@
+{
+  "柯瑛": {
+    "aliases": [
+      "柯女士",
+      "薄渐他妈",
+      "阿姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "薄贤": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "薄渐": {
+    "aliases": [
+      "BJ",
+      "主席",
+      "渐爹",
+      "狗Alpha",
+      "薄主席",
+      "薄大少爷",
+      "薄渐渐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江淮": {
+    "aliases": [
+      "小江",
+      "江刀",
+      "江哥",
+      "江总",
+      "江淮淮",
+      "淮哥",
+      "淮淮",
+      "真正的强者"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老林": {
+    "aliases": [
+      "林飞"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦予鹤": {
+    "aliases": [
+      "秦总统",
+      "老秦"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卫和平": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老秦姐姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许文杨": {
+    "aliases": [
+      "班长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵天青": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘畅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "常医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿财": {
+    "aliases": [
+      "星星"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江俪": {
+    "aliases": [
+      "江总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "星星": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林飞": {
+    "aliases": [
+      "林老师",
+      "老林"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈逢泽": {
+    "aliases": [
+      "陈委员长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江女士": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "江星星": {
+    "aliases": [
+      "阿财"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "倪黎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "刘毓秀": {
+    "aliases": [
+      "刘老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "钱理": {
+    "aliases": [
+      "副班长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "德育主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张凌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老秦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "严松": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

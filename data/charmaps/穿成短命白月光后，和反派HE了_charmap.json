@@ -1,0 +1,397 @@
+{
+  "桑远远": {
+    "aliases": [
+      "傻果子",
+      "凤果",
+      "小桑果",
+      "幽夫人",
+      "桑儿",
+      "桑州王女",
+      "桑王女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "幽盈月": {
+    "aliases": [
+      "小夫人",
+      "小韩夫人",
+      "幽州王的王妹"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "韩少陵": {
+    "aliases": [
+      "主君",
+      "韩州王",
+      "韩郎"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老妪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "梦无忧": {
+    "aliases": [
+      "白衣女子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "幽州王": {
+    "aliases": [
+      "幽无命",
+      "幽盈月她哥",
+      "王兄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "幽无命": {
+    "aliases": [
+      "侍卫",
+      "幽州世子",
+      "幽州王",
+      "幽州王大人",
+      "摄政王",
+      "灭世魔王幽无命"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "桑州王": {
+    "aliases": [
+      "桑成荫"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "韩十二": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "韩十三": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "韩五": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "灰衣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "桑大": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "桑二": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "桑三": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "桑四十八": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "帝君": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "桑不近": {
+    "aliases": [
+      "云凤雏",
+      "凤雏",
+      "桑世子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "云许舟": {
+    "aliases": [
+      "云州摄政王",
+      "摄政王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "云许洋": {
+    "aliases": [
+      "云州王",
+      "小洋"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "皇甫渡": {
+    "aliases": [
+      "东州王的义子",
+      "夫郎",
+      "渡儿",
+      "皇甫督主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姜谨真": {
+    "aliases": [
+      "天都特使",
+      "姜州王世子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姜雁姬": {
+    "aliases": [
+      "女帝君",
+      "姜氏",
+      "雁娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "皇甫俊": {
+    "aliases": [
+      "东州王",
+      "俊郎",
+      "兄长",
+      "大哥",
+      "帝君",
+      "父王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "皇甫雄": {
+    "aliases": [
+      "义叔",
+      "小弟",
+      "镇西将军"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "晋兰兰": {
+    "aliases": [
+      "侄媳",
+      "儿媳",
+      "夫人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "凤雏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "桑夫人": {
+    "aliases": [
+      "阿娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦无双": {
+    "aliases": [
+      "秦王女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "天坛圣子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "平世子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周世子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "章世子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "潇湘馆主": {
+    "aliases": [
+      "老臣之女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "蚌女": {
+    "aliases": [
+      "蚌女仙"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宁鸿才": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "短命": {
+    "aliases": [
+      "狗子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "阿古": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "冀州王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "替身将领": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦玉池": {
+    "aliases": [
+      "天坛圣子",
+      "王族圣子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "曲芽儿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "人偶": {
+    "aliases": [
+      "偶子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "章岱": {
+    "aliases": [
+      "章州王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "章泾": {
+    "aliases": [
+      "章州王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姜谨鹏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "施老": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大白王女": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小白王女": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "白州王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白世子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "云之濯": {
+    "aliases": [
+      "圣子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姜一": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姜十三": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "老云帝": {
+    "aliases": [
+      "云氏先帝老祖宗"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "金吾": {
+    "aliases": [
+      "金吾左统领"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陶奇胜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "偶子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "桑成荫": {
+    "aliases": [
+      "桑州王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦州王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

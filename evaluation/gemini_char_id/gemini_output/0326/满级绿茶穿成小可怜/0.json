@@ -1,0 +1,95 @@
+{
+  "characters": [
+    {
+      "canonical_name": "林非鹿",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "林母",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "林父",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "塑料姐妹",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "蕭嵐",
+      "gender": "女",
+      "aliases": [
+        "嵐貴人",
+        "母妃"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "小女孩",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "林瞻遠",
+      "gender": "男",
+      "aliases": [
+        "六皇子"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "皇帝",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "林熙",
+      "gender": "女",
+      "aliases": [
+        "三公主"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "雲悠",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "青煙",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "嬤嬤",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "徐才人",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "靜嬪",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    }
+  ]
+}

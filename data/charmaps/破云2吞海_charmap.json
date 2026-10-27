@@ -1,0 +1,398 @@
+{
+  "冯局": {
+    "aliases": [
+      "老局长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吴雩": {
+    "aliases": [
+      "三七",
+      "吴警官",
+      "小吴",
+      "小吴警官",
+      "小孩",
+      "小警官",
+      "步小花",
+      "画师",
+      "解千山",
+      "阿归"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白影": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "秦川": {
+    "aliases": [
+      "秦支队长",
+      "秦老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鲨鱼": {
+    "aliases": [
+      "Phillip",
+      "Phillip先生",
+      "大鱼",
+      "暗网大BOSS"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "闻劭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "万长文": {
+    "aliases": [
+      "万先生",
+      "万某",
+      "万老板",
+      "老万家"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "严峫": {
+    "aliases": [
+      "严支队",
+      "江教授",
+      "表兄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "亚瑟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋平": {
+    "aliases": [
+      "宋大老板",
+      "宋局",
+      "老宋",
+      "老局长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陶泽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "步重华": {
+    "aliases": [
+      "小步重华",
+      "步先生",
+      "步小花",
+      "步支队",
+      "步支队长",
+      "步警官",
+      "步队",
+      "精英步重华",
+      "老板",
+      "老步"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "彭宛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "江停": {
+    "aliases": [
+      "江副教授",
+      "江教授",
+      "这么大的一个媳妇"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨成栋": {
+    "aliases": [
+      "杨副",
+      "杨副支队"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "翁书记": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林炡": {
+    "aliases": [
+      "林警官"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "胖丁": {
+    "aliases": [
+      "田丁"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许局": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张博明": {
+    "aliases": [
+      "师兄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "解行": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "玛银": {
+    "aliases": [
+      "银姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "塞耶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "特警大队长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "冯厅": {
+    "aliases": [
+      "云滇的老冯",
+      "冯老头",
+      "老冯"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王九龄": {
+    "aliases": [
+      "王处"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黑桃K": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿Ken": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刀疤脸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "棒球帽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大古": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孟昭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "汪大队": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋卉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许祖新": {
+    "aliases": [
+      "许局"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "欧秘书": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陈主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "廖刚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郑大队长": {
+    "aliases": [
+      "老郑",
+      "郑队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蔡麟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王主任": {
+    "aliases": [
+      "老王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "年小萍": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "年大兴": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "范玲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "何星星": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李洪曦": {
+    "aliases": [
+      "李经理",
+      "洪水先驱"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "巴老师": {
+    "aliases": [
+      "姓巴的"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郜琳琳": {
+    "aliases": [
+      "郜灵"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "高宝康": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘俐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "严正": {
+    "aliases": [
+      "严先生",
+      "姓严的年轻人",
+      "年轻人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张志兴": {
+    "aliases": [
+      "张教授",
+      "张老"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈元量": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小桂法医": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "治安大队长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿归": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陶正庆": {
+    "aliases": [
+      "老陶",
+      "陶先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陶父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陶母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张小栎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "倔强猫咪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

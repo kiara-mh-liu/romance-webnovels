@@ -1,0 +1,28 @@
+{
+  "林秋石": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "余林林",
+      "女装大佬",
+      "小哑女",
+      "林林",
+      "林秋石"
+    ]
+  },
+  "阮南烛": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "南烛",
+      "阮南烛",
+      "阮哥"
+    ]
+  }
+}

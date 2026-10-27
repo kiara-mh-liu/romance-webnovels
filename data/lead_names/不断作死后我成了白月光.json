@@ -1,0 +1,32 @@
+{
+  "宁宁": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "宁宁",
+      "宁宁姑娘",
+      "宁宁师妹",
+      "宁小道友",
+      "宁道长",
+      "小师姐",
+      "师姐"
+    ]
+  },
+  "裴寂": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "裴公子",
+      "裴寂",
+      "裴小寂",
+      "裴师弟",
+      "裴道长"
+    ]
+  }
+}

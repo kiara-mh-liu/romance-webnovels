@@ -1,0 +1,401 @@
+{
+  "楚瑜": {
+    "aliases": [
+      "卫大夫人",
+      "卫府大夫人",
+      "卫楚氏",
+      "大夫人",
+      "夫人",
+      "妾身",
+      "嫂嫂",
+      "嫂子",
+      "少夫人",
+      "怀瑜",
+      "昭华夫人",
+      "阿瑜"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "卫韫": {
+    "aliases": [
+      "侯爷",
+      "公孙先生",
+      "卫七郎",
+      "卫侯爷",
+      "卫怀瑜",
+      "小七",
+      "小侯爷",
+      "王爷",
+      "镇北侯"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "柳雪阳": {
+    "aliases": [
+      "卫夫人",
+      "婆婆",
+      "母亲",
+      "老夫人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "蒋纯": {
+    "aliases": [
+      "二夫人",
+      "二嫂",
+      "六夫人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "沈无双": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "秦时月": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "清平郡主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "长月": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "卫陵春": {
+    "aliases": [
+      "陵春"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卫束": {
+    "aliases": [
+      "老二卫束"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王岚": {
+    "aliases": [
+      "六嫂",
+      "阿岚"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "卫陵冬": {
+    "aliases": [
+      "陵冬"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卫陵书": {
+    "aliases": [
+      "陵书"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卫陵墨": {
+    "aliases": [
+      "陵墨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卫陵寒": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "晚月": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "魏清平": {
+    "aliases": [
+      "女菩萨",
+      "姑娘",
+      "清平郡主",
+      "郡主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "卫秋": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卫夏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卫浅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陶泉": {
+    "aliases": [
+      "师父",
+      "老先生",
+      "陶先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "淳德帝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈泽": {
+    "aliases": [
+      "左将军"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾楚生": {
+    "aliases": [
+      "金部主事",
+      "顾公子",
+      "顾大人",
+      "顾某"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿珺": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "楚临阳": {
+    "aliases": [
+      "哥哥",
+      "少将军",
+      "楚财神"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋世澜": {
+    "aliases": [
+      "宋公子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈佑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李昭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵玥": {
+    "aliases": [
+      "小阿玥",
+      "玥儿",
+      "秦王世子",
+      "阿玥",
+      "陛下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢尚书": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张辉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卫韫的母亲": {
+    "aliases": [
+      "婆婆"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李春华": {
+    "aliases": [
+      "小姑姑"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "薛寒梅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦王": {
+    "aliases": [
+      "父王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秋夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "楚临阳的父亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "楚锦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "谢韵": {
+    "aliases": [
+      "楚临阳的母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "谢纯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张灯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姚勇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王家三小姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "卫珺": {
+    "aliases": [
+      "世子",
+      "夫君",
+      "承言"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卫忠": {
+    "aliases": [
+      "侯爷",
+      "公公"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梁氏": {
+    "aliases": [
+      "二房梁氏",
+      "管事的梁氏"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "王氏": {
+    "aliases": [
+      "三房王氏"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦氏": {
+    "aliases": [
+      "老妇人秦氏"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "楚建昌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蒋氏": {
+    "aliases": [
+      "卫束妻子蒋氏"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "卫雅": {
+    "aliases": [
+      "老五卫雅"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "卫秦": {
+    "aliases": [
+      "老三卫秦"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卫风": {
+    "aliases": [
+      "老四卫风"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卫荣": {
+    "aliases": [
+      "老六卫荣"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "长公主": {
+    "aliases": [
+      "姐姐",
+      "小姑姑",
+      "殿下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "梅含雪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

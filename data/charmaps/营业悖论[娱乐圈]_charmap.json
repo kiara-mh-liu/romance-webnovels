@@ -1,0 +1,245 @@
+{
+  "凌一": {
+    "aliases": [
+      "一一",
+      "一哥",
+      "一憨憨",
+      "孔雀",
+      "小短腿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "程羌": {
+    "aliases": [
+      "强哥",
+      "羌哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "路远": {
+    "aliases": [
+      "圆圆",
+      "圆瓜瓜",
+      "圆老师",
+      "远",
+      "远哥",
+      "远远"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贺子炎": {
+    "aliases": [
+      "子炎",
+      "子炎哥",
+      "火哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江淼": {
+    "aliases": [
+      "小淼",
+      "淼哥",
+      "淼淼",
+      "淼队",
+      "队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "方觉夏": {
+    "aliases": [
+      "Kaleido方觉夏",
+      "fjx",
+      "哥哥",
+      "方老师",
+      "觉夏",
+      "觉夏哥",
+      "觉夏哥哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "裴听颂": {
+    "aliases": [
+      "Kaleido裴听颂",
+      "听颂",
+      "小裴",
+      "小魔王",
+      "葡萄树",
+      "裴",
+      "裴总",
+      "鬼见愁裴听颂"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林墨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Andy": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨城刚": {
+    "aliases": [
+      "杨副导演"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈正云": {
+    "aliases": [
+      "老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "商思睿": {
+    "aliases": [
+      "师兄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "夏习清": {
+    "aliases": [
+      "习清",
+      "习清哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周自珩": {
+    "aliases": [
+      "学长",
+      "自珩"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "翟缨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许其琛": {
+    "aliases": [
+      "琛哥",
+      "琛琛",
+      "许编"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "导演": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "谭冀": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "田医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "早早": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "言老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "小西": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "Zoe": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "侦探": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "小文": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "强哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "翟缨的经纪人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鬼护士": {
+    "aliases": [
+      "女鬼",
+      "鬼护士姐姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "梁若": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "金总": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姓金的": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "裴听颂的外公": {
+    "aliases": [
+      "小老头"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老板娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老奶奶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "方妈妈": {
+    "aliases": [
+      "妈妈",
+      "方母",
+      "母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "乐知时": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "Cheese1010",
+      "乐乐",
+      "乐知时",
+      "混血甜心",
+      "知时"
+    ]
+  },
+  "宋煜": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "哥哥",
+      "宋煜",
+      "宋煜哥哥",
+      "宋煜学长",
+      "小煜"
+    ]
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "许随": {
+    "aliases": [
+      "一一",
+      "小许",
+      "许医生",
+      "许老师",
+      "随宝",
+      "随随"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "女"
+  },
+  "张医生": {
+    "aliases": [
+      "主任",
+      "老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许母": {
+    "aliases": [
+      "云淡风轻",
+      "妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林文深": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "成尤": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周京泽": {
+    "aliases": [
+      "Z J Z",
+      "ZJZ",
+      "京泽",
+      "周",
+      "周京",
+      "周大少",
+      "周教官",
+      "周爷",
+      "老大",
+      "舅舅"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "胡茜西": {
+    "aliases": [
+      "小公主",
+      "西西"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "梁爽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "盛南洲": {
+    "aliases": [
+      "你洲哥",
+      "南洲哥",
+      "洲哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "柏瑜月": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许随舅舅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "奶奶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "师越杰": {
+    "aliases": [
+      "师兄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "言宁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周正岩": {
+    "aliases": [
+      "正岩"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陶姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "外公": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "外婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "关向风": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "路闻白": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "叶赛宁": {
+    "aliases": [
+      "叶小姐",
+      "宁宁姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "祝玲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李漾": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "钱森": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李明德": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "成医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "何护士": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "韩梅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "大刘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "粱爽": {
+    "aliases": [
+      "爽爽"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "柏郁实": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何护士长": {
+    "aliases": [
+      "何护士",
+      "护士长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赵书儿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "方教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "云朵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "吴凡": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李浩宁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "班长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王健": {
+    "aliases": [
+      "体育委员",
+      "健健"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "同桌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "从语绒": {
+    "aliases": [
+      "班花"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "钟灵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "英语老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "文艺委员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张主任": {
+    "aliases": [
+      "老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋方章": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老顾": {
+    "aliases": [
+      "顾老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋知书": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李浩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

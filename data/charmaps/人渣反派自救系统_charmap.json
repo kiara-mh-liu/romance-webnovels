@@ -1,0 +1,207 @@
+{
+  "洛冰河": {
+    "aliases": [
+      "冰河",
+      "君上",
+      "混世魔王",
+      "阿洛"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈垣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈清秋": {
+    "aliases": [
+      "师尊",
+      "沈仙师",
+      "沈垣",
+      "沈峰主",
+      "清秋师弟",
+      "绝世黄瓜"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "岳清源": {
+    "aliases": [
+      "岳掌门",
+      "师兄",
+      "掌门",
+      "玄肃剑"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "明帆": {
+    "aliases": [
+      "师兄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梦魔": {
+    "aliases": [
+      "前辈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "柳清歌": {
+    "aliases": [
+      "柳巨巨",
+      "百战峰峰主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "向天打飞机菊苣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "宁婴婴": {
+    "aliases": [
+      "小师妹"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "齐清萋": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "柳溟烟": {
+    "aliases": [
+      "溟烟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "公仪萧": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小麻子脸": {
+    "aliases": [
+      "小麻脸弟子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小宫主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "沈九": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秋海棠": {
+    "aliases": [
+      "棠儿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "卢六": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "尚清华": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纱华铃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "天琅君": {
+    "aliases": [
+      "君上",
+      "父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "竹枝郎": {
+    "aliases": [
+      "喜之郎",
+      "表哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "无妄大师": {
+    "aliases": [
+      "无妄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "无尘大师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "幻花宫老宫主": {
+    "aliases": [
+      "幻花宫宫主",
+      "老宫主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏夕颜": {
+    "aliases": [
+      "苏施主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "上一代穹顶峰峰主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "九重君": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秋少爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "七哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "漠北君": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "无妄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老宫主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

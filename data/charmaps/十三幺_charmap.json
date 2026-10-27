@@ -1,0 +1,200 @@
+{
+  "周窈": {
+    "aliases": [
+      "周麻的小女儿",
+      "幺",
+      "幺幺",
+      "幺幺姐姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郑吟吟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "邓佳语": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈许泽": {
+    "aliases": [
+      "十三",
+      "许泽",
+      "许泽哥",
+      "许泽哥哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江嘉树": {
+    "aliases": [
+      "嘉树"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周妈妈": {
+    "aliases": [
+      "周秀音"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "迎念": {
+    "aliases": [
+      "念念"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "梁璃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "大熊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "高宇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "喻凛然": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "警官": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "梁父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梁母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈母": {
+    "aliases": [
+      "陈太太"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周母": {
+    "aliases": [
+      "周妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周爸": {
+    "aliases": [
+      "周麻"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈奶奶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老师": {
+    "aliases": [
+      "医生老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "宁棋": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林右云": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "程圆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "程妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "关筱筱": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周麻": {
+    "aliases": [
+      "周叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "丁娇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "丁娇妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "婆婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "辜玉君": {
+    "aliases": [
+      "辜同学"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "店老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "陈让": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "让哥",
+      "超级霹雳无敌让",
+      "陈总",
+      "陈让"
+    ]
+  },
+  "齐欢": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "我的小甜心儿ID",
+      "我的甜心的ID",
+      "欢姐",
+      "欢欢",
+      "超级无敌霹雳欢",
+      "齐欢"
+    ]
+  }
+}

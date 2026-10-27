@@ -1,0 +1,185 @@
+{
+  "丁汉白": {
+    "aliases": [
+      "丁五云",
+      "小丁",
+      "师哥",
+      "张斯年的徒弟",
+      "张斯年的高徒",
+      "汉白"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张寅": {
+    "aliases": [
+      "小虎子",
+      "张主任"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "石组长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姜采薇": {
+    "aliases": [
+      "小姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "丁延寿": {
+    "aliases": [
+      "丁师父",
+      "大伯",
+      "大老板",
+      "姐夫",
+      "姑父",
+      "师父",
+      "爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "丁厚康": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姜漱柳": {
+    "aliases": [
+      "姐",
+      "师母"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "丁尔和": {
+    "aliases": [
+      "二哥",
+      "老二"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "丁可愈": {
+    "aliases": [
+      "老三"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姜廷恩": {
+    "aliases": [
+      "表弟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纪慎语": {
+    "aliases": [
+      "五师弟",
+      "小南蛮子",
+      "小纪",
+      "师弟",
+      "徒弟",
+      "慎语",
+      "珍珠",
+      "纪珍珠"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纪芳许": {
+    "aliases": [
+      "恩师",
+      "纪师父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "商敏汝": {
+    "aliases": [
+      "敏汝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张斯年": {
+    "aliases": [
+      "师父",
+      "瞎眼张",
+      "老头"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梁鹤乘": {
+    "aliases": [
+      "师父",
+      "梁师父",
+      "老头"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "乌那钦": {
+    "aliases": [
+      "乌老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "乌诺敏": {
+    "aliases": [
+      "小敏姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "聂松桥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "乌老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "佟沛帆": {
+    "aliases": [
+      "佟哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "房怀清": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姜寻竹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "舅妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "师母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

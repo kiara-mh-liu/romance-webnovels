@@ -1,0 +1,157 @@
+{
+  "景辞": {
+    "aliases": [
+      "宝贝儿",
+      "小景",
+      "景",
+      "景神",
+      "辞哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘老师": {
+    "aliases": [
+      "老刘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "乔安彦": {
+    "aliases": [
+      "主角受"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赢骄": {
+    "aliases": [
+      "主角攻",
+      "骄",
+      "骄哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "景父": {
+    "aliases": [
+      "老景"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵金凤": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "景淼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "校医": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "郑阙": {
+    "aliases": [
+      "老郑",
+      "郑阙不正确"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何粥": {
+    "aliases": [
+      "何家你大爷",
+      "老何"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "彭程程": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "李宙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周超": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江崇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吴伟成": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵峰": {
+    "aliases": [
+      "赵叔",
+      "赵老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "冯大秃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "肖乐悦": {
+    "aliases": [
+      "小肖",
+      "肖哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "原身": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "冯茂": {
+    "aliases": [
+      "教导主任"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "北大招生办的人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "老刘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "领队": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王琼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "领队老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

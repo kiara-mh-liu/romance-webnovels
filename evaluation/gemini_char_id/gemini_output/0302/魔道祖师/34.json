@@ -1,0 +1,1224 @@
+{
+  "all_characters": [
+    {
+      "character_name": "魏无羡",
+      "character_gender": "男",
+      "character_aliases": []
+    },
+    {
+      "character_name": "蓝思追",
+      "character_gender": "男",
+      "character_aliases": []
+    },
+    {
+      "character_name": "金凌",
+      "character_gender": "男",
+      "character_aliases": []
+    },
+    {
+      "character_name": "蓝忘机",
+      "character_gender": "男",
+      "character_aliases": [
+        "含光君"
+      ]
+    },
+    {
+      "character_name": "蓝景仪",
+      "character_gender": "男",
+      "character_aliases": []
+    },
+    {
+      "character_name": "掘墓人",
+      "character_gender": "无法判断",
+      "character_aliases": []
+    },
+    {
+      "character_name": "老太太",
+      "character_gender": "女",
+      "character_aliases": []
+    }
+  ],
+  "sentences": [
+    {
+      "sentence_index": 0,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 1,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 2,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 3,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 4,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 5,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 6,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 7,
+      "subject": [
+        "蓝思追"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 8,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 9,
+      "subject": [
+        "蓝思追"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 10,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 11,
+      "subject": [
+        "蓝思追"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 12,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 13,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 14,
+      "subject": [
+        "蓝忘机"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 15,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 16,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 17,
+      "subject": [
+        "金凌"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 18,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 19,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 20,
+      "subject": [
+        "蓝思追"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 21,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 22,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 23,
+      "subject": [
+        "蓝景仪"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 24,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 25,
+      "subject": [
+        "金凌"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 26,
+      "subject": [
+        "魏无羡",
+        "蓝景仪"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 27,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 28,
+      "subject": [
+        "金凌"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 29,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 30,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 31,
+      "subject": [],
+      "support": [
+        "蓝忘机"
+      ]
+    },
+    {
+      "sentence_index": 32,
+      "subject": [
+        "蓝思追"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 33,
+      "subject": [
+        "金凌"
+      ],
+      "support": [
+        "蓝忘机"
+      ]
+    },
+    {
+      "sentence_index": 34,
+      "subject": [
+        "蓝景仪"
+      ],
+      "support": [
+        "蓝忘机"
+      ]
+    },
+    {
+      "sentence_index": 35,
+      "subject": [
+        "金凌"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 36,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 37,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 38,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 39,
+      "subject": [
+        "蓝忘机"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 40,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 41,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 42,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 43,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 44,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 45,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 46,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 47,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 48,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 49,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 50,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 51,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 52,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 53,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 54,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 55,
+      "subject": [
+        "蓝忘机"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 56,
+      "subject": [
+        "魏无羡",
+        "蓝忘机"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 57,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 58,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 59,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 60,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 61,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 62,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 63,
+      "subject": [
+        "蓝忘机"
+      ],
+      "support": [
+        "蓝思追"
+      ]
+    },
+    {
+      "sentence_index": 64,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 65,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 66,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 67,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 68,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 69,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 70,
+      "subject": [
+        "蓝忘机",
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 71,
+      "subject": [
+        "蓝景仪"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 72,
+      "subject": [
+        "蓝景仪"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 73,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 74,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 75,
+      "subject": [
+        "蓝景仪"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 76,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 77,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": [
+        "蓝忘机"
+      ]
+    },
+    {
+      "sentence_index": 78,
+      "subject": [
+        "蓝忘机"
+      ],
+      "support": [
+        "魏无羡"
+      ]
+    },
+    {
+      "sentence_index": 79,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 80,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 81,
+      "subject": [
+        "蓝忘机"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 82,
+      "subject": [],
+      "support": [
+        "魏无羡"
+      ]
+    },
+    {
+      "sentence_index": 83,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 84,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 85,
+      "subject": [
+        "掘墓人"
+      ],
+      "support": [
+        "魏无羡"
+      ]
+    },
+    {
+      "sentence_index": 86,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 87,
+      "subject": [
+        "魏无羡",
+        "蓝忘机"
+      ],
+      "support": [
+        "掘墓人"
+      ]
+    },
+    {
+      "sentence_index": 88,
+      "subject": [
+        "掘墓人"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 89,
+      "subject": [
+        "掘墓人",
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 90,
+      "subject": [
+        "掘墓人"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 91,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 92,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 93,
+      "subject": [
+        "蓝忘机"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 94,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 95,
+      "subject": [],
+      "support": [
+        "掘墓人"
+      ]
+    },
+    {
+      "sentence_index": 96,
+      "subject": [],
+      "support": [
+        "蓝忘机"
+      ]
+    },
+    {
+      "sentence_index": 97,
+      "subject": [
+        "掘墓人"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 98,
+      "subject": [
+        "掘墓人",
+        "蓝忘机"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 99,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 100,
+      "subject": [],
+      "support": [
+        "蓝忘机"
+      ]
+    },
+    {
+      "sentence_index": 101,
+      "subject": [
+        "蓝忘机"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 102,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 103,
+      "subject": [
+        "掘墓人"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 104,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": [
+        "蓝忘机",
+        "掘墓人"
+      ]
+    },
+    {
+      "sentence_index": 105,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 106,
+      "subject": [
+        "蓝思追"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 107,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 108,
+      "subject": [],
+      "support": [
+        "掘墓人"
+      ]
+    },
+    {
+      "sentence_index": 109,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 110,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 111,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": [
+        "蓝景仪"
+      ]
+    },
+    {
+      "sentence_index": 112,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 113,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": [
+        "蓝景仪"
+      ]
+    },
+    {
+      "sentence_index": 114,
+      "subject": [
+        "蓝景仪"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 115,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 116,
+      "subject": [
+        "金凌"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 117,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 118,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 119,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 120,
+      "subject": [
+        "蓝思追"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 121,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 122,
+      "subject": [
+        "蓝思追"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 123,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 124,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 125,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 126,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 127,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": [
+        "蓝忘机"
+      ]
+    },
+    {
+      "sentence_index": 128,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 129,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 130,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 131,
+      "subject": [
+        "蓝景仪"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 132,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 133,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 134,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 135,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 136,
+      "subject": [
+        "蓝思追"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 137,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": [
+        "蓝思追"
+      ]
+    },
+    {
+      "sentence_index": 138,
+      "subject": [
+        "金凌"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 139,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 140,
+      "subject": [
+        "金凌"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 141,
+      "subject": [
+        "金凌"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 142,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 143,
+      "subject": [],
+      "support": [
+        "魏无羡"
+      ]
+    },
+    {
+      "sentence_index": 144,
+      "subject": [
+        "金凌"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 145,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 146,
+      "subject": [
+        "金凌"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 147,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 148,
+      "subject": [
+        "金凌"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 149,
+      "subject": [
+        "金凌"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 150,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 151,
+      "subject": [
+        "金凌"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 152,
+      "subject": [
+        "蓝思追"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 153,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 154,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 155,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 156,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 157,
+      "subject": [
+        "蓝思追"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 158,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 159,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": [
+        "蓝思追"
+      ]
+    },
+    {
+      "sentence_index": 160,
+      "subject": [
+        "老太太"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 161,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 162,
+      "subject": [
+        "金凌"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 163,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": [
+        "金凌"
+      ]
+    },
+    {
+      "sentence_index": 164,
+      "subject": [
+        "蓝景仪"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 165,
+      "subject": [
+        "老太太"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 166,
+      "subject": [
+        "老太太"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 167,
+      "subject": [
+        "老太太"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 168,
+      "subject": [
+        "金凌"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 169,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 170,
+      "subject": [
+        "金凌"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 171,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 172,
+      "subject": [],
+      "support": [
+        "老太太"
+      ]
+    },
+    {
+      "sentence_index": 173,
+      "subject": [
+        "老太太"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 174,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 175,
+      "subject": [
+        "魏无羡"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 176,
+      "subject": [
+        "老太太"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 177,
+      "subject": [
+        "蓝思追"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 178,
+      "subject": [
+        "蓝思追"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 179,
+      "subject": [],
+      "support": []
+    }
+  ]
+}

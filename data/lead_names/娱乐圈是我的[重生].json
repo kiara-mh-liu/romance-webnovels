@@ -1,0 +1,37 @@
+{
+  "岑风": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "cf",
+      "哥哥",
+      "岑风",
+      "爱豆",
+      "队长",
+      "风哥"
+    ]
+  },
+  "许摘星": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "xzx",
+      "上天摘星星给你",
+      "大小姐",
+      "婵娟设计师",
+      "宝贝",
+      "小许老师",
+      "摘星",
+      "若若",
+      "许总",
+      "许摘星",
+      "许董"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "宗九": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "九哥",
+      "宗九",
+      "白发的魔术师",
+      "白发青年",
+      "白发魔术师",
+      "魔术师"
+    ]
+  },
+  "恶魔": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [
+      "no.1"
+    ],
+    "names": [
+      "no.1",
+      "公爵",
+      "恶魔",
+      "黑豹公爵"
+    ]
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "唐陌": {
+    "aliases": [
+      "唐唐"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "刘万胜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "马赛克": {
+    "aliases": [
+      "小女孩",
+      "小姑娘",
+      "马赛克小女孩"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "白若遥": {
+    "aliases": [
+      "娃娃脸青年",
+      "小白脸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林茜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李朝成": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈姗姗": {
+    "aliases": [
+      "姗姗"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "杰克斯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "傅闻夺": {
+    "aliases": [
+      "傅先生",
+      "傅少校",
+      "维克多"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李妙妙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赵晓菲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "格雷亚": {
+    "aliases": [
+      "金发混血儿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "中年管家": {
+    "aliases": [
+      "中年男人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "薛定谔": {
+    "aliases": [
+      "中年管家",
+      "小黑猫",
+      "薛定谔阁下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "真理时钟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "黑塔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "阮望舒": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "齐衡": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "红桃王后": {
+    "aliases": [
+      "小萝莉",
+      "暴力萝莉",
+      "红发萝莉"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "安德烈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "慕回雪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "莉娜·乔科鲁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "乔治·安索尼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "斯蒂芬·特斯拉夫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "练余筝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "夏·李": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "白雪公主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "傅小弟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "喷嚏精": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "爱生气": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "傅闻声": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "安德烈·彼得诺夫": {
+    "aliases": [
+      "安德烈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "洛风城": {
+    "aliases": [
+      "洛老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "宁宁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "约翰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贝尔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "匹诺曹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵文斌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "年轻女人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "白发老头": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "中年妇女": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈先生": {
+    "aliases": [
+      "神棍"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "唐巧": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "莉兹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赵子昂": {
+    "aliases": [
+      "小胖子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "乔菲菲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "萧季同": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "柴荣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黑兔子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  }
+}

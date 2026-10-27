@@ -1,0 +1,165 @@
+{
+  "徐嘉行": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "简松意": {
+    "aliases": [
+      "S",
+      "小布丁",
+      "小意",
+      "小松鼠",
+      "小简老师",
+      "松哥",
+      "校霸",
+      "简大少爷",
+      "简小松",
+      "简红意"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "唐女士": {
+    "aliases": [
+      "唐清清",
+      "妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周洛": {
+    "aliases": [
+      "周小洛"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老白": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "柏淮": {
+    "aliases": [
+      "B",
+      "债主",
+      "小柏同学",
+      "小柏教官",
+      "柏大少爷",
+      "柏小淮",
+      "柏爷",
+      "柏狗",
+      "校草"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "简先生": {
+    "aliases": [
+      "小意爸爸",
+      "爸爸",
+      "简父",
+      "简爸爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "柏老爷子": {
+    "aliases": [
+      "柏爷爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "彭明洪": {
+    "aliases": [
+      "彭主任"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "俞子国": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨岳": {
+    "aliases": [
+      "杨贤臣",
+      "班长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "温叔叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "皇甫轶": {
+    "aliases": [
+      "皇甫铁牛",
+      "铁牛",
+      "铁牛同学"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李停": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小圆子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "王山": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "之眠叔叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "柏寒": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "平头哥": {
+    "aliases": [
+      "平头"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆淇风": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "温之眠": {
+    "aliases": [
+      "之眠叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "祝宫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "保安亭的大叔": {
+    "aliases": [
+      "哥哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "characters": [
+    {
+      "canonical_name": "白柳",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "唐二打",
+      "gender": "男",
+      "aliases": [
+        "唐队",
+        "唐队长"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "木柯",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "牧四诚",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "刘佳仪",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "苏恙",
+      "gender": "男",
+      "aliases": [
+        "苏队"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "E区开发商",
+      "gender": "其他",
+      "aliases": [
+        "E区大开发商",
+        "大开发商"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "李姓开发商",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "李狗",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    }
+  ]
+}

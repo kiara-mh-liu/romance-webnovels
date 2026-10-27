@@ -1,0 +1,31 @@
+{
+  "沈星若": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "女票",
+      "小姐姐",
+      "星若",
+      "沈德瑞拉",
+      "沈星若",
+      "沈老师",
+      "若若"
+    ]
+  },
+  "陆星延": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "延哥",
+      "陆大少爷",
+      "陆少爷",
+      "陆星延"
+    ]
+  }
+}

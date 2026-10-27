@@ -1,0 +1,25 @@
+{
+  "池青": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "池助理",
+      "池青"
+    ]
+  },
+  "解临": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "解临",
+      "解先生",
+      "解顾问"
+    ]
+  }
+}

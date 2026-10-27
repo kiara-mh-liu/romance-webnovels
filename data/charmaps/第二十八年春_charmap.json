@@ -1,0 +1,462 @@
+{
+  "于好": {
+    "aliases": [
+      "于医生",
+      "嫂子",
+      "小于",
+      "小于医生",
+      "少女"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "女"
+  },
+  "冯女士": {
+    "aliases": [
+      "冯彦芝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "于国洋": {
+    "aliases": [
+      "老于",
+      "老于同志"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "韩教授": {
+    "aliases": [
+      "老韩"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋小桃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林昶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵黛琳": {
+    "aliases": [
+      "大魔王",
+      "小赵黛琳",
+      "师姐",
+      "赵医生",
+      "赵师姐",
+      "黛琳"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "姜钺": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周迪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆怀征": {
+    "aliases": [
+      "少年",
+      "怀征",
+      "怀征哥",
+      "队长",
+      "陆小哥哥",
+      "陆队"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "傅冬辉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "胡思琪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周斯越": {
+    "aliases": [
+      "周少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "家冕": {
+    "aliases": [
+      "向家冕"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小霸王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "栗鸿文": {
+    "aliases": [
+      "参谋长",
+      "栗参谋长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李泰平": {
+    "aliases": [
+      "李部长",
+      "老李"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李泰平的女儿": {
+    "aliases": [
+      "老李闺女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "政委": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "男军医": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吴和平": {
+    "aliases": [
+      "吴战士",
+      "小士兵"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "冯彦芝": {
+    "aliases": [
+      "妈",
+      "老冯"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "孙凯": {
+    "aliases": [
+      "孙队",
+      "孙队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "邵峰": {
+    "aliases": [
+      "军医"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "唐指导": {
+    "aliases": [
+      "老唐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "钟磊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "随思甜": {
+    "aliases": [
+      "随妹妹",
+      "随子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "温阳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈希元": {
+    "aliases": [
+      "小沈",
+      "小沈教授",
+      "沈师兄",
+      "沈教授"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "叶挺飞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "柴兰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "王佳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "随子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈瑞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老唐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老李": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "金刚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆怀征班主任": {
+    "aliases": [
+      "班主任"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "杜婉茵": {
+    "aliases": [
+      "女人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "孔莎迪": {
+    "aliases": [
+      "姑奶奶",
+      "莎迪妹子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林一辉": {
+    "aliases": [
+      "辉哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋子琪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵师姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "狄燕妮": {
+    "aliases": [
+      "狄老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "向园": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "向老爷子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐燕时": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "胡建明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍廷": {
+    "aliases": [
+      "霍总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "于老爷子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "于老太太": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "韩志琛": {
+    "aliases": [
+      "韩教授"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小刘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "吴博士": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许烟骆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "方言": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "院长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老爷子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆怀征的母亲": {
+    "aliases": [
+      "母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陆怀征的父亲": {
+    "aliases": [
+      "父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆怀征的姥姥": {
+    "aliases": [
+      "姥姥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陆怀征的姥爷": {
+    "aliases": [
+      "姥爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆怀征的爷爷": {
+    "aliases": [
+      "爷爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆怀征的姑姑": {
+    "aliases": [
+      "姑姑"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "栗参谋长夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "狄朗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "尚晴": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "胖辉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "胡宇成": {
+    "aliases": [
+      "宇成哥哥",
+      "小哥哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "二哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "胡宇成姥姥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "Marcy Eddie教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "中年男人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

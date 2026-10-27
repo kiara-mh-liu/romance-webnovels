@@ -1,0 +1,368 @@
+{
+  "叶少阳": {
+    "aliases": [
+      "Moonlight",
+      "TH-Sunshine",
+      "叶先生",
+      "天桓烈阳",
+      "小白",
+      "少阳",
+      "烈阳",
+      "阳哥",
+      "阳阳"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "繁星": {
+    "aliases": [
+      "星星点灯",
+      "程星"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "池朔": {
+    "aliases": [
+      "MOON",
+      "Sunshine",
+      "打野8号",
+      "朔月",
+      "池队"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐卓": {
+    "aliases": [
+      "徐哥",
+      "老徐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢微雨": {
+    "aliases": [
+      "小雨",
+      "谢哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵新平": {
+    "aliases": [
+      "大赵",
+      "新平姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "羽毛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "JZ-我很圆": {
+    "aliases": [
+      "圆圆"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢远": {
+    "aliases": [
+      "阿远"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "方正清": {
+    "aliases": [
+      "方方",
+      "方方正正",
+      "方队",
+      "老方"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "程星": {
+    "aliases": [
+      "天桓繁星",
+      "小星",
+      "小星星",
+      "繁星"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦一烛": {
+    "aliases": [
+      "烛火",
+      "老秦"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "唐灿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "曲江": {
+    "aliases": [
+      "江水"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林教练": {
+    "aliases": [
+      "林枫"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姚沐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "东哥": {
+    "aliases": [
+      "东宇"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林枫": {
+    "aliases": [
+      "林教练"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦瑞": {
+    "aliases": [
+      "小瑞"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "薛医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陈教练": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "米切尔": {
+    "aliases": [
+      "Mitchell"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李云默": {
+    "aliases": [
+      "圆圆润润",
+      "默默"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "圆圆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "刀锋宇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周嘉文": {
+    "aliases": [
+      "zhouzhou",
+      "周队"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿彦": {
+    "aliases": [
+      "yanyan"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "老秦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小玮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈谦华": {
+    "aliases": [
+      "陈队"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "冰魂教练": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "朴元锡": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "崔赫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "邱主席": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "韩承宇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "肖恩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "艾伦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "安格斯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "温妮莎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "毒奶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿鱼哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小白": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "藤田直也": {
+    "aliases": [
+      "藤田"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "明羽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "赵新安": {
+    "aliases": [
+      "小赵",
+      "赵记者"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老聂": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿宁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "明队": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "哥只是传说": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "你的微笑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "我的心跳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许教练": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "NTG队长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "NTG中单": {
+    "aliases": [
+      "幻术师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "NTG打野": {
+    "aliases": [
+      "忍者"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢小天": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小瑞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

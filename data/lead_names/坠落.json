@@ -1,0 +1,31 @@
+{
+  "周挽": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "周挽",
+      "周老师",
+      "嫂子",
+      "小同学",
+      "小周",
+      "小嫂子",
+      "挽挽"
+    ]
+  },
+  "陆西骁": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "阿骁",
+      "陆西骁",
+      "骁哥",
+      "骁爷"
+    ]
+  }
+}

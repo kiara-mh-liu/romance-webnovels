@@ -1,0 +1,32 @@
+{
+  "叶阑": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "叶哥",
+      "叶影帝",
+      "叶老师",
+      "叶阑",
+      "叶阑哥",
+      "大影帝",
+      "大老板"
+    ]
+  },
+  "江池": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "小池",
+      "江小鲜肉",
+      "江池",
+      "江老师",
+      "祝小池"
+    ]
+  }
+}

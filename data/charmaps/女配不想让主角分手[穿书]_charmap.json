@@ -1,0 +1,490 @@
+{
+  "沈挽情": {
+    "aliases": [
+      "宫主",
+      "宿主",
+      "挽情",
+      "沈姑娘",
+      "编号0148",
+      "魔女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "纪飞臣": {
+    "aliases": [
+      "纪公子",
+      "纪大哥",
+      "纪妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "风谣情": {
+    "aliases": [
+      "风姐姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "女配系统": {
+    "aliases": [
+      "系统"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "大千世界": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "魔尊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "画皮鬼": {
+    "aliases": [
+      "画皮妖"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "谢无衍": {
+    "aliases": [
+      "反派大魔王",
+      "大魔王",
+      "正道之光",
+      "殿下",
+      "祖宗",
+      "谢公子",
+      "谢国强",
+      "谢大哥",
+      "谢小狗",
+      "谢方士",
+      "魔尊",
+      "魔王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "玄鸟": {
+    "aliases": [
+      "咪咪",
+      "破鸟",
+      "破鸽子",
+      "神鸟",
+      "鸽子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "曾子芸": {
+    "aliases": [
+      "子芸",
+      "小芸",
+      "曾可芸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "女人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "婴儿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "豆腐西施": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "村长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "山神": {
+    "aliases": [
+      "妖怪"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "老嬷嬷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "山妖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "老妇人": {
+    "aliases": [
+      "老嬷嬷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老妇": {
+    "aliases": [
+      "妇人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小男孩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孩童的母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "男孩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "妇人": {
+    "aliases": [
+      "男孩的母亲",
+      "老妇"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "系统": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "长老": {
+    "aliases": [
+      "为首的长老",
+      "长老们",
+      "阿爹"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "罗刹鸟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "青年": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢无衍的母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "天道宫间谍": {
+    "aliases": [
+      "青年"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江淑君": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "领头人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何方士": {
+    "aliases": [
+      "何向生",
+      "道士"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "楼主": {
+    "aliases": [
+      "满月楼主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "嬷嬷": {
+    "aliases": [
+      "贴身嬷嬷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老鸨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "霸道少爷": {
+    "aliases": [
+      "小少爷",
+      "霸道小少爷",
+      "风流小少爷",
+      "风流霸道小少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "太守": {
+    "aliases": [
+      "穷书生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐子殷": {
+    "aliases": [
+      "大少爷",
+      "小少爷",
+      "徐子殷先生",
+      "徐子殷小公子",
+      "徐小少爷",
+      "霸道小少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "太守夫人": {
+    "aliases": [
+      "大夫人",
+      "老鼠牌太守夫人",
+      "老鼠牌夫人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "皇上": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "绣娘": {
+    "aliases": [
+      "太守原配"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "猎户的爹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "邻居家的婶子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "正清师尊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿谣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "何向生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "师尊": {
+    "aliases": [
+      "师父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "昭": {
+    "aliases": [
+      "女人",
+      "沈挽情的母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦之焕": {
+    "aliases": [
+      "南义小侯爷",
+      "少年"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "义慈大师": {
+    "aliases": [
+      "义慈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小徒弟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "婚服沈挽情": {
+    "aliases": [
+      "“沈挽情”",
+      "婚服版沈挽情"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "昭平公主": {
+    "aliases": [
+      "妖怪",
+      "小公主",
+      "昭平"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "昭平": {
+    "aliases": [
+      "公主",
+      "昭平公主",
+      "昭平殿下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "父皇": {
+    "aliases": [
+      "九五之尊的皇帝",
+      "皇帝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "牛面巨蟒": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "师祖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "小红": {
+    "aliases": [
+      "花妖小红"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "冥虎王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "厨子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "夏倾": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "守卫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "店小二": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "和尚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "清远": {
+    "aliases": [
+      "僧人",
+      "和尚"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "花魔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "原主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "侍女": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "皇后": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "魔将": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "天鼎派师尊": {
+    "aliases": [
+      "师尊"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "天道宫掌门": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "掌门": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "炮灰画皮鬼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  }
+}

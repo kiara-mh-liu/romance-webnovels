@@ -1,0 +1,28 @@
+{
+  "阮眠": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "眠眠",
+      "软绵绵",
+      "阮医生",
+      "阮眠",
+      "阮老板"
+    ]
+  },
+  "陈屹": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "CY",
+      "屹哥",
+      "陈屹"
+    ]
+  }
+}

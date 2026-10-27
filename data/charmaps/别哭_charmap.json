@@ -1,0 +1,168 @@
+{
+  "唐染": {
+    "aliases": [
+      "唐染妹妹",
+      "女孩",
+      "小姑娘",
+      "小小姐",
+      "小染",
+      "染染"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "骆骆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "阿婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "谭云昶": {
+    "aliases": [
+      "店长",
+      "谭学长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "骆湛": {
+    "aliases": [
+      "小少爷",
+      "少爷",
+      "湛哥",
+      "男神",
+      "祖宗",
+      "许愿池",
+      "队长",
+      "骆小少爷",
+      "骆骆"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孟学禹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林千华": {
+    "aliases": [
+      "千华"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林管家": {
+    "aliases": [
+      "林易"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "骆修": {
+    "aliases": [
+      "大少爷",
+      "骆家大少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "骆老先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨益兰": {
+    "aliases": [
+      "阿婆"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "唐珞浅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "骆老爷子": {
+    "aliases": [
+      "老爷子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "家俊溪": {
+    "aliases": [
+      "家院长",
+      "院长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秘书": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "唐世新": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "唐世语": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "杭老太太": {
+    "aliases": [
+      "唐家奶奶",
+      "唐老太太"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林曼玫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "段清燕": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "前台秘书": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "副台秘书": {
+    "aliases": [
+      "助理秘书"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "蓝景谦": {
+    "aliases": [
+      "蓝总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "管事": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老太太": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

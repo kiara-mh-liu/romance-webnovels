@@ -1,0 +1,36 @@
+{
+  "瞿燕庭": {
+    "role": null,
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "姓瞿",
+      "小庭",
+      "小燕子",
+      "小瞿",
+      "小瞿先生",
+      "庭庭哥",
+      "瞿燕庭",
+      "瞿老师",
+      "编剧",
+      "老大"
+    ]
+  },
+  "陆文": {
+    "role": null,
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "大灰",
+      "小文",
+      "小陆",
+      "陆少爷",
+      "陆文",
+      "陆老师"
+    ]
+  }
+}

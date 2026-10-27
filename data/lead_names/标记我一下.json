@@ -1,0 +1,36 @@
+{
+  "江淮": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "小江",
+      "江刀",
+      "江哥",
+      "江淮",
+      "江淮淮",
+      "淮哥",
+      "淮淮",
+      "真正的强者"
+    ]
+  },
+  "薄渐": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "BJ",
+      "主席",
+      "渐爹",
+      "狗Alpha",
+      "薄主席",
+      "薄大少爷",
+      "薄渐",
+      "薄渐渐"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "奚淮": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "卿泽宗少宗主",
+      "大少爷",
+      "奚淮",
+      "小道侣",
+      "少宗主",
+      "魔尊大人"
+    ]
+  },
+  "池牧遥": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "小师哥",
+      "小师弟",
+      "小弟子",
+      "池师弟",
+      "池牧遥",
+      "遥遥"
+    ]
+  }
+}

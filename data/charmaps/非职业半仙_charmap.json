@@ -1,0 +1,479 @@
+{
+  "谢灵涯": {
+    "aliases": [
+      "小涯",
+      "小谢",
+      "祭酒道士",
+      "老大",
+      "谢哥",
+      "谢居士",
+      "谢师兄",
+      "谢总",
+      "谢总旗",
+      "谢老师"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "方老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢灵涯的指导老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王羽集": {
+    "aliases": [
+      "舅舅"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢灵涯的父亲": {
+    "aliases": [
+      "父亲",
+      "爸",
+      "谢父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张道霆": {
+    "aliases": [
+      "热心道士",
+      "老大",
+      "道霆"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "海观潮": {
+    "aliases": [
+      "海医生",
+      "海哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦立民": {
+    "aliases": [
+      "人族好朋友"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贺樽": {
+    "aliases": [
+      "小贺"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "勇哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孙富洋": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孙妻": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "孙老太": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "大叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "施长悬": {
+    "aliases": [
+      "主人",
+      "师兄",
+      "施同学",
+      "施师兄",
+      "施道长",
+      "长悬"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "算命先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张三": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "城隍爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "商陆神": {
+    "aliases": [
+      "小可爱"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "唐启": {
+    "aliases": [
+      "唐总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "方辙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小量": {
+    "aliases": [
+      "吴量"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢父": {
+    "aliases": [
+      "父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋静": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "柳灵童": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "施长悬父母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "孤魂野鬼": {
+    "aliases": [
+      "众鬼",
+      "野鬼",
+      "鬼们",
+      "鬼魂"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "丁爱马": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "厕鬼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "女鬼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "裴小山": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "冥差": {
+    "aliases": [
+      "力士"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "鬼王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "朱老爷子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "柳沄沄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "庞主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "庞杰": {
+    "aliases": [
+      "二黑",
+      "杰哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "师公班班主": {
+    "aliases": [
+      "师公"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老师公": {
+    "aliases": [
+      "那位师公"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "莲谈": {
+    "aliases": [
+      "大和尚",
+      "莲谈和尚",
+      "莲谈大师",
+      "莲谈师父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "方虚山": {
+    "aliases": [
+      "方住持",
+      "方道长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何太太": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小何先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何方鸣": {
+    "aliases": [
+      "何居士",
+      "老何"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周道长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江玉启": {
+    "aliases": [
+      "江玉启道长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "夏罗清": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "古耀先": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林诗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "青衣女鬼": {
+    "aliases": [
+      "小舟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "昙行": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女道": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老太太": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "年轻人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘伯合": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何妙田": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "谢灵思": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "朱教授": {
+    "aliases": [
+      "导师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "程昕": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鲍跃升": {
+    "aliases": [
+      "鲍先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "高总": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "马小川的弟子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杜敏敏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "米校长": {
+    "aliases": [
+      "米老头"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "马小川": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宁万籁": {
+    "aliases": [
+      "生无常"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "男鬼": {
+    "aliases": [
+      "新死鬼",
+      "新魂",
+      "男人",
+      "糊涂鬼",
+      "鬼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郭星": {
+    "aliases": [
+      "紫发男生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小女孩": {
+    "aliases": [
+      "笔仙"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老汪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "昙清": {
+    "aliases": [
+      "小和尚"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "列措": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "乖龙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "混元老母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

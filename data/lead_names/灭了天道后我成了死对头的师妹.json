@@ -1,0 +1,25 @@
+{
+  "越良泽": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "小阿爹",
+      "越良",
+      "越良泽",
+      "阿泽"
+    ]
+  },
+  "铃萝": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "铃萝"
+    ]
+  }
+}

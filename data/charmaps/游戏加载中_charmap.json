@@ -1,0 +1,326 @@
+{
+  "谢汐": {
+    "aliases": [
+      "双子斜",
+      "圆啾啾",
+      "小傻啾",
+      "小啾",
+      "小汐",
+      "小猫",
+      "小猫咪",
+      "小蔷薇",
+      "小魅魔",
+      "总统",
+      "理性",
+      "花神",
+      "花神大人",
+      "谢啾",
+      "谢小汐"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "兰迪": {
+    "aliases": [
+      "管家"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "加尔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "艾克斯": {
+    "aliases": [
+      "吸血鬼",
+      "艾克斯伯爵",
+      "银发男子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "塞因·霍尔": {
+    "aliases": [
+      "塞因",
+      "小塞因"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "格林顿少爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江斜": {
+    "aliases": [
+      "J",
+      "J斜",
+      "X神",
+      "九尾狐",
+      "五王子",
+      "兰迪",
+      "后卿",
+      "大斜",
+      "小斜",
+      "小狮子",
+      "朱雀圣人",
+      "江大师",
+      "江大斜",
+      "江小斜",
+      "江老邪",
+      "江考生",
+      "白羊斜",
+      "老邪同志",
+      "部长",
+      "青龙圣人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "叉烧包": {
+    "aliases": [
+      "小猫咪"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "J": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "小斜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李宿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "康宏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孙老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江荭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "金牛斜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "颜哲": {
+    "aliases": [
+      "颜神"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大夫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小二": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "射手斜": {
+    "aliases": [
+      "射手",
+      "射手座"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宗夏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "龚锐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "南翼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "天蝎": {
+    "aliases": [
+      "天蝎座",
+      "老邪"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦戈争": {
+    "aliases": [
+      "老秦"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "摩羯座": {
+    "aliases": [
+      "摩羯"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "双鱼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "水瓶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "僵尸女孩": {
+    "aliases": [
+      "爱爱"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "希拂": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "孔戎良": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "彭驰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蓝灵灵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "格林顿": {
+    "aliases": [
+      "表哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "塞因母亲": {
+    "aliases": [
+      "公爵夫人",
+      "母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "西林公主": {
+    "aliases": [
+      "公主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "塞因父亲": {
+    "aliases": [
+      "父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "仲金": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "九尾": {
+    "aliases": [
+      "九尾妖祖",
+      "银狐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "后卿": {
+    "aliases": [
+      "后卿妖祖",
+      "小后卿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "红狐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "青狐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "大白虎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "茉莉": {
+    "aliases": [
+      "小茉莉"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小白虎": {
+    "aliases": [
+      "小老虎",
+      "小脑虎",
+      "白虎",
+      "老三"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "雏菊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "白玉兰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "李秘书": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "张澍": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "张澍",
+      "澍哥",
+      "瘦猴",
+      "莲里小霸王",
+      "阿澍"
+    ]
+  },
+  "盛夏": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "夏夏",
+      "女神",
+      "小盛夏",
+      "盛夏"
+    ]
+  }
+}

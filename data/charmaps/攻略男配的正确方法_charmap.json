@@ -1,0 +1,668 @@
+{
+  "李弱水": {
+    "aliases": [
+      "宿主",
+      "新娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "系统": {
+    "aliases": [
+      "HE系统"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "路之遥": {
+    "aliases": [
+      "小疯子",
+      "小路",
+      "小路之遥",
+      "男配",
+      "白衣公子",
+      "白衣男子",
+      "盲眼公子",
+      "盲眼男子",
+      "路兄",
+      "路公子",
+      "阿楚"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "黑衣人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "陆飞月": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "江年": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白衣女子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "白轻轻": {
+    "aliases": [
+      "娘亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小二": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "师父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "小孩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郑言清": {
+    "aliases": [
+      "新郎",
+      "郑二公子",
+      "郑公子",
+      "郑家二公子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "安阳公主": {
+    "aliases": [
+      "公主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "摊主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "摊主的妻子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "大夫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姐姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "妹妹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "车夫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李弱水妈妈": {
+    "aliases": [
+      "她妈妈",
+      "妈妈",
+      "老母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李弱水爸爸": {
+    "aliases": [
+      "她爸爸",
+      "爸爸",
+      "老父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "说书老者": {
+    "aliases": [
+      "老者",
+      "说书人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "橘猫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "盗贼头子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "书中的李弱水": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李爸爸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "路之遥的师傅": {
+    "aliases": [
+      "师傅"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "路之遥的娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郑二公子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白霜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "药童": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郑家的家仆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郑夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "蓝衣小姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "红衣媒婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "绿衣媒婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "媒婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郑眉": {
+    "aliases": [
+      "小姐",
+      "郑小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小鬼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小老头": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "夫子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "小男孩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "护卫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "小路之遥": {
+    "aliases": [
+      "阿楚"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "说书人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郑言清的哥哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小厮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郑言沐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郑老爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "船夫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小丫鬟": {
+    "aliases": [
+      "丫鬟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "圆脸丫鬟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秀才": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦方": {
+    "aliases": [
+      "秀才"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "管家": {
+    "aliases": [
+      "老管家"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈玉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "红衣女子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "白猫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "豆腐坊老板娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老板娘": {
+    "aliases": [
+      "豆腐坊的老板娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "徐娇娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "丫鬟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "路之遥的母亲": {
+    "aliases": [
+      "他娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "师傅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "楚宣": {
+    "aliases": [
+      "爹爹"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿楚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "阿桃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "路之遥的爹爹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王婶": {
+    "aliases": [
+      "妇人",
+      "王氏"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "王叔": {
+    "aliases": [
+      "瘸腿男子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王氏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "二十五岁的路之遥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周公子": {
+    "aliases": [
+      "姓周的"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "胡和福": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "大汉": {
+    "aliases": [
+      "汉子",
+      "赤膊大汉"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老者": {
+    "aliases": [
+      "老头"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "壮汉": {
+    "aliases": [
+      "浑身腱子肉的壮汉",
+      "这壮男"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老妇人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老妇人的孙子": {
+    "aliases": [
+      "孙子",
+      "这孩子",
+      "那孩子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "络腮胡": {
+    "aliases": [
+      "那位蓄着络腮胡的"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "被绑在柱子上的男子": {
+    "aliases": [
+      "浑身破烂的男子",
+      "绑在柱子上的男子",
+      "绑在柱子上的这个人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王氏夫妇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "崔明皓": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "妻子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "少女": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宫殿主人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "客栈老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "公主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "继父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "主持": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "安阳": {
+    "aliases": [
+      "公主",
+      "安阳公主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "徐夫人": {
+    "aliases": [
+      "夫人",
+      "徐思"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "这位姑娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "碑帖店老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宫女": {
+    "aliases": [
+      "小宫女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "HE系统": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "大哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐小姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "路之遥的师父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "何温墨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐思": {
+    "aliases": [
+      "徐夫人",
+      "徐小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "路之遥的父亲": {
+    "aliases": [
+      "爹爹"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆飞月师父": {
+    "aliases": [
+      "巡案司司长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "绑匪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "射箭男子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆飞月的师父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "白晶晶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

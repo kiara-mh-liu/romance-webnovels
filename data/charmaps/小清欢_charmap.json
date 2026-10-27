@@ -1,0 +1,146 @@
+{
+  "齐欢": {
+    "aliases": [
+      "我的小甜心儿ID",
+      "我的甜心的ID",
+      "欢姐",
+      "欢欢",
+      "超级无敌霹雳欢"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "庄慕": {
+    "aliases": [
+      "慕哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "石珊珊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "教导主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈让": {
+    "aliases": [
+      "让哥",
+      "超级霹雳无敌让",
+      "陈总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "左俊昊": {
+    "aliases": [
+      "左哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "严书龙": {
+    "aliases": [
+      "严哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张哲": {
+    "aliases": [
+      "寿星公"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "季冰": {
+    "aliases": [
+      "寿星公"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纪茉": {
+    "aliases": [
+      "茉莉花小妹妹"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郑啸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "齐参": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "方秋蘅": {
+    "aliases": [
+      "敏学"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张友玉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李明启": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "关思宇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陈建戎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李明光": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张非墨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "邹婶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "石从儒": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "管波": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小辫儿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林江路": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

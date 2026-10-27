@@ -1,0 +1,39 @@
+{
+  "沈挽情": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "宫主",
+      "宿主",
+      "挽情",
+      "沈姑娘",
+      "沈挽情",
+      "编号0148",
+      "魔女"
+    ]
+  },
+  "谢无衍": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "反派大魔王",
+      "大魔王",
+      "正道之光",
+      "殿下",
+      "祖宗",
+      "谢公子",
+      "谢国强",
+      "谢大哥",
+      "谢小狗",
+      "谢方士",
+      "谢无衍",
+      "魔王"
+    ]
+  }
+}

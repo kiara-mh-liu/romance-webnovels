@@ -1,0 +1,449 @@
+{
+  "杨婉": {
+    "aliases": [
+      "女使",
+      "姨母",
+      "婉儿",
+      "婉姐姐",
+      "婉婉",
+      "杨姑娘",
+      "杨掌籍"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "女"
+  },
+  "邓瑛": {
+    "aliases": [
+      "先生",
+      "厂督",
+      "厂臣",
+      "大人",
+      "督主",
+      "符灵",
+      "邓厂督",
+      "邓厂臣",
+      "邓少监",
+      "邓督主",
+      "邓符灵"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨伦": {
+    "aliases": [
+      "子兮",
+      "我哥哥",
+      "杨侍郎",
+      "杨大人",
+      "杨子兮"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王振": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "汪直": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "邓颐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李善": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张展春": {
+    "aliases": [
+      "展春",
+      "张先生",
+      "张老先生",
+      "老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白焕": {
+    "aliases": [
+      "白阁老",
+      "老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张洛": {
+    "aliases": [
+      "北镇抚司使",
+      "大人",
+      "幽都官",
+      "张副使",
+      "张大人",
+      "张督主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐齐": {
+    "aliases": [
+      "徐大人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张琮": {
+    "aliases": [
+      "张次辅",
+      "张阁老"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白玉阳": {
+    "aliases": [
+      "白尚书",
+      "白阁老"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "齐淮阳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陛下": {
+    "aliases": [
+      "父皇",
+      "皇帝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白尚书": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "易琅": {
+    "aliases": [
+      "小殿下",
+      "殿下",
+      "皇子",
+      "皇长子",
+      "皇长子殿下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吴太监": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宁娘娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "婕妤蒋氏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋轻云": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈桦": {
+    "aliases": [
+      "陈千户",
+      "陈掌印"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郑月嘉": {
+    "aliases": [
+      "郑公公",
+      "郑太监",
+      "郑秉笔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宁妃": {
+    "aliases": [
+      "娘娘",
+      "宁娘娘",
+      "杨姁",
+      "母妃"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "合玉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "刘御史": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何洪": {
+    "aliases": [
+      "何老"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黄御史": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何怡贤": {
+    "aliases": [
+      "何掌印"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李鱼": {
+    "aliases": [
+      "小屁孩"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姜尚仪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "蒋婕妤": {
+    "aliases": [
+      "蒋氏",
+      "贤妃"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "皇后": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈秋芝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋云轻": {
+    "aliases": [
+      "云轻",
+      "女官大人",
+      "姐",
+      "宋掌赞"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "吴善": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "太祖爷": {
+    "aliases": [
+      "祖皇帝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黄然": {
+    "aliases": [
+      "黄大人",
+      "黄师傅",
+      "黄御史"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白首辅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "覃闻德": {
+    "aliases": [
+      "覃千户"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "太后": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老王妃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "贞宁帝": {
+    "aliases": [
+      "父皇",
+      "皇帝",
+      "陛下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张阁老": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "易珏": {
+    "aliases": [
+      "皇次子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨菁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "彭太医": {
+    "aliases": [
+      "御医"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蒋贤妃": {
+    "aliases": [
+      "蒋娘娘",
+      "蒋氏"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "梁樊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吴司官": {
+    "aliases": [
+      "吴大人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "余尚文": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "皇帝": {
+    "aliases": [
+      "贞宁帝",
+      "陛下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "掌柜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "东家": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "庞凌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杜恒": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小殿下": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "子兮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何易贤": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张春展": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "银儿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈氏": {
+    "aliases": [
+      "夫人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张景深": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "萧雯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张家老夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "杨姁": {
+    "aliases": [
+      "宁妃"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "土御门": {
+    "aliases": [
+      "no.10",
+      "阴阳师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "no.2": {
+    "aliases": [
+      "铁血无情"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "no.8": {
+    "aliases": [
+      "冷漠",
+      "黑巫师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "驱魔人": {
+    "aliases": [
+      "no.4"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宗九": {
+    "aliases": [
+      "no.9",
+      "九哥",
+      "白发的魔术师",
+      "白发青年",
+      "白发魔术师",
+      "魔术师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "no.9": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "弥赛亚": {
+    "aliases": [
+      "圣子",
+      "圣子阁下",
+      "金发圣子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "安东尼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "风水师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "养蛊人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "金光僧人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "森林萨满": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "许森": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐粟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "九十八号": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "非酋土御门": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "诸葛暗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小丑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "艺术家": {
+    "aliases": [
+      "艺术家玩偶"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "女鬼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "鬼王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "梵卓": {
+    "aliases": [
+      "no.2",
+      "no2",
+      "夜族的首领"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "恶魔": {
+    "aliases": [
+      "no.1",
+      "小恶魔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "no.1": {
+    "aliases": [
+      "公爵",
+      "恶魔",
+      "黑豹公爵"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "no.3": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "钟意远": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小恶魔": {
+    "aliases": [
+      "小教皇"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鬼谷子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老修女": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "no.7": {
+    "aliases": [
+      "圣子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "管家": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "叶影帝": {
+    "aliases": [
+      "叶哥",
+      "影帝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "岳老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "肥仔": {
+    "aliases": [
+      "导演"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "导演": {
+    "aliases": [
+      "肥仔导演"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "肥宅": {
+    "aliases": [
+      "死肥宅",
+      "肥仔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "富二代": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李导": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "恶灵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "分系统": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "莎布·尼古拉斯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "侦探": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "侦探的助手": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黑衣阿赞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "王守": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "村长": {
+    "aliases": [
+      "老村长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "易锐思": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "盛钰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦也": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贺建蓝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "九十九号": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黑巫师": {
+    "aliases": [
+      "no8"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "no1": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "校长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

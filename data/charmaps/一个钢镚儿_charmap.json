@@ -1,0 +1,378 @@
+{
+  "晏致远": {
+    "aliases": [
+      "晏叔",
+      "晏叔叔",
+      "老爸"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老板娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "房东": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "崔逸": {
+    "aliases": [
+      "崔叔",
+      "老崔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周春阳": {
+    "aliases": [
+      "春阳"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "晏航": {
+    "aliases": [
+      "刑天",
+      "刑天小哥哥",
+      "小天哥哥",
+      "小晏",
+      "晏几道",
+      "晏叔叔"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "初一": {
+    "aliases": [
+      "1",
+      "土狗",
+      "小可爱",
+      "小土狗",
+      "小狗",
+      "小结巴",
+      "狗哥",
+      "狗子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李霖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "班长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老爸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姥姥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "姥爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小姨": {
+    "aliases": [
+      "二萍"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小姨父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "晏航的爸爸": {
+    "aliases": [
+      "老爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "初一的爸爸": {
+    "aliases": [
+      "老爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "初一的妈妈": {
+    "aliases": [
+      "老妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "梁兵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "初一的姥姥": {
+    "aliases": [
+      "姥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "初一的姥爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李子豪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "初一的小姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "贝壳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "晏叔叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "晏航的妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "唐经理": {
+    "aliases": [
+      "唐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张晨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "爷爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "奶奶": {
+    "aliases": [
+      "我奶"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "班主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "家政阿姨": {
+    "aliases": [
+      "阿姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "胡彪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "司机": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王敏": {
+    "aliases": [
+      "大背头",
+      "膀子哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张强": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李子强": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "高晓洋": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吴旭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏斌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "蒋燕妮": {
+    "aliases": [
+      "燕儿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "杨老师": {
+    "aliases": [
+      "班主任",
+      "老杨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "小王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "金铃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "王姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "何教练": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "瘸子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "罗医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "初建新": {
+    "aliases": [
+      "老爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老丁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李逍": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "店长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "小白": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "晏航的老爸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "总监": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "胖子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "贝壳儿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "初一的老妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "初一的爷爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "初一的老爸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "罗叔叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

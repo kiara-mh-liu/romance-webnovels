@@ -1,0 +1,32 @@
+{
+  "岑宁": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "宁宁",
+      "小宁宁",
+      "岑宁",
+      "岑宁老师",
+      "岑老师"
+    ]
+  },
+  "言行之": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "行之",
+      "行之哥",
+      "行之哥哥",
+      "言先生",
+      "言哥",
+      "言行之",
+      "首长"
+    ]
+  }
+}

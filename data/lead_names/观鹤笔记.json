@@ -1,0 +1,39 @@
+{
+  "杨婉": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "女使",
+      "姨母",
+      "婉儿",
+      "婉姐姐",
+      "婉婉",
+      "杨姑娘",
+      "杨婉",
+      "杨掌籍"
+    ]
+  },
+  "邓瑛": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "先生",
+      "厂督",
+      "厂臣",
+      "督主",
+      "符灵",
+      "邓厂督",
+      "邓厂臣",
+      "邓少监",
+      "邓瑛",
+      "邓督主",
+      "邓符灵"
+    ]
+  }
+}

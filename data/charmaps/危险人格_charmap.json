@@ -1,0 +1,248 @@
+{
+  "司机": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "池青": {
+    "aliases": [
+      "池助理"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "工装男": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "季鸣锐": {
+    "aliases": [
+      "季警官"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女警": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "王阿婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "沈星河": {
+    "aliases": [
+      "沈某"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许星州": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "年级主任": {
+    "aliases": [
+      "老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "解临": {
+    "aliases": [
+      "L",
+      "解先生",
+      "解顾问"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏晓博": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "沈星河的同桌": {
+    "aliases": [
+      "眼睛男同桌"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "任琴": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "蒋依芸": {
+    "aliases": [
+      "蒋老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "王远": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "强子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吴志": {
+    "aliases": [
+      "小吴总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "被害人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "神父": {
+    "aliases": [
+      "蒙面人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "对门": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "苏晓兰": {
+    "aliases": [
+      "苏警官"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "姜宇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郭兴昌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "司机师傅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "局长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "解风": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Z": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "武志斌": {
+    "aliases": [
+      "斌哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "寸头": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "舅舅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "袁叔叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "“叔叔”": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "门卫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "清洁工": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小女孩的妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小女孩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "男警": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "店主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "殷宛茹经纪人": {
+    "aliases": [
+      "女人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "罗煜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "殷宛茹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张峰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卢卡斯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

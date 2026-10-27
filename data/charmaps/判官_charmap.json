@@ -1,0 +1,232 @@
+{
+  "闻时": {
+    "aliases": [
+      "傀术老祖",
+      "闻哥",
+      "闻时老祖"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "尘不到": {
+    "aliases": [
+      "师父",
+      "祖师爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大小召": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "卜宁": {
+    "aliases": [
+      "卜宁老祖",
+      "卜宁老祖宗",
+      "周煦",
+      "年轻师兄",
+      "阵法老祖"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "钟思": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "庄冶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "夏樵": {
+    "aliases": [
+      "夏小樵",
+      "小夏",
+      "小樵"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周煦": {
+    "aliases": [
+      "小煦",
+      "领首"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张碧灵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张岱岳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢问": {
+    "aliases": [
+      "尘不到",
+      "老板",
+      "谢老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老太太": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "沈桥": {
+    "aliases": [
+      "沈曼昇",
+      "沈老爷子",
+      "爷爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈曼怡": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李先生": {
+    "aliases": [
+      "教书先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "金翅大鹏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "老毛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大召": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小召": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张婉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张岚": {
+    "aliases": [
+      "姑奶奶",
+      "小姨",
+      "岚姐",
+      "张大姑奶奶"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张雅临": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆文娟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老吴": {
+    "aliases": [
+      "村长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小煦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小黑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "村长老吴": {
+    "aliases": [
+      "村长",
+      "老吴"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张掩山": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大东": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆孝": {
+    "aliases": [
+      "陆老爷子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "欢子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "阿齐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张正初": {
+    "aliases": [
+      "爷爷",
+      "老爷子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张岱": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "山鬼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

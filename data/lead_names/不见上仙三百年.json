@@ -1,0 +1,35 @@
+{
+  "乌行雪": {
+    "role": null,
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "乌行雪",
+      "公子",
+      "城主",
+      "大魔头",
+      "灵王大人",
+      "照夜城主",
+      "魔头"
+    ]
+  },
+  "萧复暄": {
+    "role": null,
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [
+      "天宿上仙"
+    ],
+    "names": [
+      "上仙",
+      "傀儡",
+      "天宿上仙",
+      "天宿大人",
+      "萧免",
+      "萧复暄"
+    ]
+  }
+}

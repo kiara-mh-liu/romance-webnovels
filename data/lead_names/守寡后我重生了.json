@@ -1,0 +1,30 @@
+{
+  "华阳": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "公主",
+      "华阳",
+      "盘盘",
+      "阿月"
+    ]
+  },
+  "陈敬宗": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "四子",
+      "老四",
+      "陈家老四",
+      "陈敬宗",
+      "驸马",
+      "驸马爷"
+    ]
+  }
+}

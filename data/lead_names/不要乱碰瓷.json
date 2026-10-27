@@ -1,0 +1,27 @@
+{
+  "叶素": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "叶素",
+      "大师姐"
+    ]
+  },
+  "游伏时": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "东方位第一",
+      "妖主",
+      "小师弟",
+      "小黑蛇",
+      "游伏时"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "秦钟越": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "秦钟越",
+      "越越"
+    ]
+  },
+  "谢重星": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "星星",
+      "谢重星"
+    ]
+  }
+}

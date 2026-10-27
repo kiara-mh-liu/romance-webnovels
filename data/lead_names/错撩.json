@@ -1,0 +1,33 @@
+{
+  "时宴": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "小舅舅",
+      "时先生",
+      "时宴",
+      "时总",
+      "时某人",
+      "舅舅"
+    ]
+  },
+  "郑书意": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "书意",
+      "书意姐",
+      "意意",
+      "郑书意",
+      "郑大记者",
+      "郑小姐",
+      "郑记者"
+    ]
+  }
+}

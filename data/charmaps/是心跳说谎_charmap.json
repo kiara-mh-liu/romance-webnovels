@@ -1,0 +1,228 @@
+{
+  "余诺": {
+    "aliases": [
+      "Fish",
+      "Fish妹妹",
+      "嫂子",
+      "小诺",
+      "小诺诺",
+      "爱吃饭的鱼",
+      "爱吃鱼",
+      "诺诺"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "付以冬": {
+    "aliases": [
+      "冬冬"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "Conquer": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "余戈": {
+    "aliases": [
+      "Fish",
+      "OG-Fish",
+      "大舅哥",
+      "鱼神"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈逾征": {
+    "aliases": [
+      "Conquer",
+      "TG-Conquer",
+      "征",
+      "征哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Killer": {
+    "aliases": [
+      "TG-Killer",
+      "杀哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Will": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小C": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "OG经理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "小应": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "齐亚男": {
+    "aliases": [
+      "男姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "托马斯": {
+    "aliases": [
+      "TG-Thomas",
+      "Thomas"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "奥特曼": {
+    "aliases": [
+      "TG-Ultraman",
+      "Ultraman",
+      "曼曼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "表姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "领队": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "Van": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐依童": {
+    "aliases": [
+      "童"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "阿文": {
+    "aliases": [
+      "文哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梁西": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "向佳佳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "Roy": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "均皓": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小梨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "教练": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周荡": {
+    "aliases": [
+      "WR.Wan",
+      "荡"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "书佳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "副教练": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "计高卓": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "美女主持": {
+    "aliases": [
+      "主持人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "烧烤店老板": {
+    "aliases": [
+      "老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "谷宜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "Ultraman": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "余智江": {
+    "aliases": [
+      "小江"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "余将": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "二婶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "孙尔岚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

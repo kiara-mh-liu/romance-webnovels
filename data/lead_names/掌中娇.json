@@ -1,0 +1,29 @@
+{
+  "闻梁": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "闻总",
+      "闻梁",
+      "闻梁哥",
+      "阿梁"
+    ]
+  },
+  "陈喋": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "喋妹",
+      "小丫头",
+      "灵灵",
+      "陈喋",
+      "陈小姐"
+    ]
+  }
+}

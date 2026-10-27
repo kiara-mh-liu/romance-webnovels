@@ -1,0 +1,303 @@
+{
+  "南初": {
+    "aliases": [
+      "南初姐姐",
+      "妹子",
+      "小丫头",
+      "小南初",
+      "小姑娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "沈光宗": {
+    "aliases": [
+      "宗哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "西顾": {
+    "aliases": [
+      "小西"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "韩总": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "导演": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "严黛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林陆骁": {
+    "aliases": [
+      "小陆",
+      "林指导",
+      "林教官",
+      "林队",
+      "林队长",
+      "陆骁",
+      "骁哥",
+      "骁爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘夏翰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "邵一九": {
+    "aliases": [
+      "小九",
+      "小九儿",
+      "邵班长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "邵蓉": {
+    "aliases": [
+      "邵军医",
+      "邵姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林启": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "南月如": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "护士长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小尼姑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "主持": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "助理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "食堂阿姨": {
+    "aliases": [
+      "阿姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "杨振刚": {
+    "aliases": [
+      "杨指导"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐亚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "阿姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林清远": {
+    "aliases": [
+      "爸",
+      "老林"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大刘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许蕴": {
+    "aliases": [
+      "许蕴妹子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "孙明杨": {
+    "aliases": [
+      "老孙"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈牧": {
+    "aliases": [
+      "老沈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐智艺": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张秘书": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘处": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孟国弘": {
+    "aliases": [
+      "孟叔",
+      "孟处"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蒋格": {
+    "aliases": [
+      "蒋家的小公子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贺正平": {
+    "aliases": [
+      "贺导"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大华": {
+    "aliases": [
+      "华哥",
+      "华队"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "指导员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孟叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老刘": {
+    "aliases": [
+      "刘叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "小九儿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨指导": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "老队长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小九儿的爷爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵国": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵国媳妇儿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小表妹儿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "于林": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "领导": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孟婶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林玫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

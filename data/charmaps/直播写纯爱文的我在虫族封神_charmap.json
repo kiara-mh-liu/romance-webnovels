@@ -1,0 +1,448 @@
+{
+  "时寸瑾": {
+    "aliases": [
+      "主播菲特",
+      "圣阁下",
+      "小少爷",
+      "德斯蒂尼·沙利叶",
+      "时老师",
+      "罗纳尔多",
+      "菲特",
+      "雇主少爷"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "红蚁安东": {
+    "aliases": [
+      "安东老大"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "菲特": {
+    "aliases": [
+      "@菲特今晚留下来",
+      "主播菲特",
+      "像素小人",
+      "全息亚雌",
+      "时寸瑾",
+      "罗斯少爷",
+      "莫奈沙·罗斯",
+      "莫奈沙阁下",
+      "菲特·怀恩",
+      "菲特老师",
+      "黑发菲特"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "弗兰": {
+    "aliases": [
+      "弗兰·简宁",
+      "弗兰基米尔",
+      "弗兰基米尔·简宁",
+      "简宁先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "简宁家主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "罗莱": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "罗利": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "比尔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "管理虫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "异教徒": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "阿诺德": {
+    "aliases": [
+      "老礼仪长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "马洛利安": {
+    "aliases": [
+      "佩伦",
+      "小礼仪长",
+      "马洛利安·佩伦"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "戈贝利尔": {
+    "aliases": [
+      "戈贝利尔礼仪长",
+      "礼仪长",
+      "老师",
+      "贝林",
+      "鬼牌"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卡伦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "约瑟芬": {
+    "aliases": [
+      "约瑟芬·冯",
+      "约瑟芬阁下",
+      "雄父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "瓦伦丁": {
+    "aliases": [
+      "瓦伦丁·冯",
+      "瓦伦丁阁下",
+      "阁下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "系统": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "伊文斯": {
+    "aliases": [
+      "伊文斯·埃蒙"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "埃蒙总长": {
+    "aliases": [
+      "雌父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿努什卡": {
+    "aliases": [
+      "A567",
+      "军总长",
+      "卡总长",
+      "阿努什卡·卡许"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "红桃心格温": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "梅迪拉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "杰克": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "苏利文·安": {
+    "aliases": [
+      "60号"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卡罗尔": {
+    "aliases": [
+      "全息卡罗尔",
+      "卡罗尔阁下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "诺瓦": {
+    "aliases": [
+      "金蝎诺瓦"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鬼牌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "副官杰克": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "费雪·格林": {
+    "aliases": [
+      "阁下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "格瑞德·格林": {
+    "aliases": [
+      "格林幼子",
+      "格温",
+      "格瑞德"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卡许总长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "红桃心": {
+    "aliases": [
+      "红桃心2.0",
+      "红桃心格温"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "伊文斯·埃蒙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "简": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "贝利斯": {
+    "aliases": [
+      "贝利斯·罗",
+      "贝利斯·罗马拉松",
+      "贝利斯首席",
+      "贝利斯首席大人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "贝利斯·罗": {
+    "aliases": [
+      "13区主席贝利斯·罗",
+      "怪叫蝉种",
+      "贝利斯"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "莫奈沙·罗斯": {
+    "aliases": [
+      "莫奈沙阁下",
+      "雌父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "克莱因": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "洛克希": {
+    "aliases": [
+      "洛克希阁下",
+      "老阁下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "菲特雄父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "菲特雌父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "菲特二哥": {
+    "aliases": [
+      "我哥哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "德斯蒂尼": {
+    "aliases": [
+      "阁下德斯蒂尼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "克莱因·加里": {
+    "aliases": [
+      "A级阁下",
+      "克莱因",
+      "克莱因阁下",
+      "加里阁下",
+      "银发阁下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "伊露森·冯": {
+    "aliases": [
+      "伊露森",
+      "伊露森阁下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "麦克兰·贝林": {
+    "aliases": [
+      "贝林家主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卡许": {
+    "aliases": [
+      "卡许中校",
+      "卡许总长",
+      "阿努什卡",
+      "黑战神"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "夏洛特": {
+    "aliases": [
+      "无眼的蛾种侍者",
+      "蛾种侍者"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "莫奈沙": {
+    "aliases": [
+      "罗斯工程师",
+      "罗斯阁下",
+      "罗斯首席"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "韦德·索罗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "诺西多": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "戈贝利尔·贝林": {
+    "aliases": [
+      "戈贝利尔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "院长": {
+    "aliases": [
+      "老院长",
+      "院长妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小斌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小鹭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "极东总长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "米兰": {
+    "aliases": [
+      "米兰阁下",
+      "菲特",
+      "菲特今晚留下来"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "约书亚": {
+    "aliases": [
+      "华沙",
+      "约书亚·华沙"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "时老师": {
+    "aliases": [
+      "时寸瑾"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "舅舅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "雌父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "军雌叔叔": {
+    "aliases": [
+      "叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "A567": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

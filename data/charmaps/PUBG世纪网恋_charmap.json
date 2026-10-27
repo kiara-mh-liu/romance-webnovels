@@ -1,0 +1,159 @@
+{
+  "喻延": {
+    "aliases": [
+      "yanxyan",
+      "一号",
+      "小主播",
+      "小延",
+      "小言哥",
+      "延延",
+      "言小言"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "秋天不会来了": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "喻闵洋": {
+    "aliases": [
+      "亲叔叔",
+      "叔叔",
+      "律师叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "易琛": {
+    "aliases": [
+      "1",
+      "1老板",
+      "大老板",
+      "小琛",
+      "我哥",
+      "易总",
+      "老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "易冉": {
+    "aliases": [
+      "小冉"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卢修和": {
+    "aliases": [
+      "你卢大爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "管理员03": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "李航": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "易董": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "服务员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "莫南成": {
+    "aliases": [
+      "成哥",
+      "莫先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "香蕉": {
+    "aliases": [
+      "主播香蕉"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "老鼠": {
+    "aliases": [
+      "主播老鼠"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "羊羊": {
+    "aliases": [
+      "主播羊羊"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Hudy": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "团团": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "露露": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "秘书": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "萧敏": {
+    "aliases": [
+      "女DJ"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "二号": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "乖秀": {
+    "aliases": [
+      "星空TV第一主播"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "易母": {
+    "aliases": [
+      "婶婶",
+      "易夫人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "助理": {
+    "aliases": [
+      "生活助理"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "郭长城": {
+    "aliases": [
+      "小郭"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郭长城二舅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老吴": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵处": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "汪徵": {
+    "aliases": [
+      "小汪"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李茜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赵云澜": {
+    "aliases": [
+      "云澜",
+      "令主",
+      "赵处",
+      "赵处长",
+      "领导"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "老太太": {
+    "aliases": [
+      "奶奶",
+      "那位大人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "斩魂使": {
+    "aliases": [
+      "大人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大庆": {
+    "aliases": [
+      "大黑猫",
+      "猫大爷",
+      "肥黑猫",
+      "黑猫"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林静": {
+    "aliases": [
+      "假和尚"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "肉瘤怪物": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈巍": {
+    "aliases": [
+      "巍",
+      "斩魂使",
+      "沈教授",
+      "沈老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老大爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "祝红": {
+    "aliases": [
+      "祝红姐",
+      "美女蛇"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "楚恕之": {
+    "aliases": [
+      "楚哥",
+      "老楚"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鬼面人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "桑赞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "朗哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鬼面": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵云澜的母亲": {
+    "aliases": [
+      "太后",
+      "妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "狐狸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "老李": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老赵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女娲": {
+    "aliases": [
+      "后土"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "共工": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "颛顼": {
+    "aliases": [
+      "北帝颛顼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蚩尤": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "炎黄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "判官": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "昆仑君": {
+    "aliases": [
+      "大荒山圣",
+      "山圣",
+      "昆仑"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "少年鬼王": {
+    "aliases": [
+      "小鬼王",
+      "少年",
+      "鬼王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "神农": {
+    "aliases": [
+      "神农氏"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "后羿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "盘古": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鬼王": {
+    "aliases": [
+      "大荒山圣",
+      "小鬼王",
+      "少年鬼王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "伏羲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小女警": {
+    "aliases": [
+      "女警"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "中年男人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "牛头马面": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

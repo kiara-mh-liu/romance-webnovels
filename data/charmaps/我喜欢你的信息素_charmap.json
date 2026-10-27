@@ -1,0 +1,185 @@
+{
+  "段嘉衍": {
+    "aliases": [
+      "嘉衍",
+      "嘉衍哥",
+      "小段",
+      "段哥",
+      "段指导",
+      "阿也"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "江祈念": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "物理老师": {
+    "aliases": [
+      "老封"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋意": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "路星辞": {
+    "aliases": [
+      "小路",
+      "星辞",
+      "班长",
+      "路哥",
+      "路总",
+      "路狗"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈越": {
+    "aliases": [
+      "老陈",
+      "陈总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "年级主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵敏君": {
+    "aliases": [
+      "赵老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "姜瑶": {
+    "aliases": [
+      "太太",
+      "姜姨",
+      "姜阿姨",
+      "路星辞妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "舒阿姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周行琛": {
+    "aliases": [
+      "小周",
+      "霍仔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杜许晨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈驰烈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "乔楠": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "付媛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "蒋主任": {
+    "aliases": [
+      "老蒋"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黑皮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾梨": {
+    "aliases": [
+      "狐狸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "学委": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "何老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "贺云深": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "副校长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "路绍洋": {
+    "aliases": [
+      "小洋",
+      "弟弟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "路绍洋二姑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "路泓川": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卫雪岚": {
+    "aliases": [
+      "卫小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "卫太太": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "路老太太": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

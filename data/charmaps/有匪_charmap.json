@@ -1,0 +1,525 @@
+{
+  "李公子": {
+    "aliases": [
+      "李大公子",
+      "李师兄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大师兄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周翡": {
+    "aliases": [
+      "周姑娘",
+      "周师姐",
+      "无常",
+      "阿翡"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李瑾容": {
+    "aliases": [
+      "大姑姑",
+      "大当家",
+      "姑姑",
+      "李大当家"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "孙先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周以棠": {
+    "aliases": [
+      "先生",
+      "周先生",
+      "姑父",
+      "甘棠先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "同明": {
+    "aliases": [
+      "同明大师",
+      "同明老和尚",
+      "师父",
+      "老和尚",
+      "老和尚同明"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢允": {
+    "aliases": [
+      "三公子",
+      "安之",
+      "端王",
+      "谢公子",
+      "谢大哥",
+      "霉霉"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "楚天权": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵明琛": {
+    "aliases": [
+      "明琛"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "鸣风老掌门": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鱼老": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "寇丹": {
+    "aliases": [
+      "鸣风楼主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李晟": {
+    "aliases": [
+      "李兄",
+      "李公子",
+      "李大公子",
+      "李缺德"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍连涛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "杨瑾": {
+    "aliases": [
+      "姓杨的南蛮",
+      "杨兄",
+      "杨大侠"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吴楚楚": {
+    "aliases": [
+      "吴将军之女",
+      "吴将军遗孤",
+      "吴小姐",
+      "姑娘",
+      "楚楚姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李妍": {
+    "aliases": [
+      "阿妍"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "冲云子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "康王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "朱晨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "朱莹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "丁魁": {
+    "aliases": [
+      "玄武主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "青龙主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "玄武主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "殷沛": {
+    "aliases": [
+      "殷公子",
+      "清晖真人",
+      "铁面魔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "冯飞花": {
+    "aliases": [
+      "白虎主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "童开阳": {
+    "aliases": [
+      "武曲",
+      "童大人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘有良": {
+    "aliases": [
+      "刘大统领",
+      "刘某",
+      "刘统领"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王老夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张晨飞": {
+    "aliases": [
+      "张妈",
+      "晨飞师兄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "霓裳夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "柳老爷": {
+    "aliases": [
+      "柳慧申"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姓邹的": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "曹宁": {
+    "aliases": [
+      "北端王",
+      "曹狗",
+      "曹胖子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李徵": {
+    "aliases": [
+      "老寨主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵毅": {
+    "aliases": [
+      "赵将军"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吕前辈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "闻将军": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈天枢": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "仇天玑": {
+    "aliases": [
+      "禄存星"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "殷夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林老夫子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆摇光": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谷天璇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "大当家": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "闻煜": {
+    "aliases": [
+      "闻将军"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "应何从": {
+    "aliases": [
+      "毒郎中"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "李老寨主": {
+    "aliases": [
+      "外公",
+      "老寨主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梁绍": {
+    "aliases": [
+      "梁公"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李瑾": {
+    "aliases": [
+      "姑姑",
+      "娘",
+      "李大当家"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "霍老堡主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "山川剑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "封无言": {
+    "aliases": [
+      "黑判官"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "木小乔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "建元帝赵渊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "曹仲昆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "冲霄道长": {
+    "aliases": [
+      "傻道长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "冲霄子": {
+    "aliases": [
+      "老道士"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吴夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小伙计": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "段九娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "祝宝山": {
+    "aliases": [
+      "大少爷",
+      "宝山",
+      "祝公子",
+      "祝大少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "祝老爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "祝宝山生母": {
+    "aliases": [
+      "夫人",
+      "妾氏",
+      "疯婆子",
+      "那疯娘",
+      "那疯子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "祝夫人": {
+    "aliases": [
+      "女菩萨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老仆妇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "甲辰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "邓甄": {
+    "aliases": [
+      "邓师兄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "马吉利": {
+    "aliases": [
+      "马叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李二爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霓裳班主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "明琛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林浩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张师伯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "赵师叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "猿老三": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "猴五娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林伯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

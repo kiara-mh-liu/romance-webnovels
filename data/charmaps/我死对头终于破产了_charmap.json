@@ -1,0 +1,645 @@
+{
+  "纪燃": {
+    "aliases": [
+      "亲亲小学弟",
+      "小学弟",
+      "小燃",
+      "小燃燃",
+      "新老板",
+      "祖宗",
+      "纪先生",
+      "纪大少爷",
+      "纪大爷",
+      "纪爸爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦满": {
+    "aliases": [
+      "Q",
+      "QM",
+      "q",
+      "小学弟",
+      "小满满",
+      "满满",
+      "独臂大侠",
+      "老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "岳文文": {
+    "aliases": [
+      "文文",
+      "满城第一可人儿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "跑腿小哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纪惟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纪国正": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "堂妹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "他妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "纪老夫人": {
+    "aliases": [
+      "奶奶",
+      "纪老太太",
+      "老太太",
+      "老夫人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈千琼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "律师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "赵清彤": {
+    "aliases": [
+      "女人",
+      "妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老管家": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女佣人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "瓜农": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "网警": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "一个小号罢辽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "经纪人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "管理员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "中年女人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "程鹏": {
+    "aliases": [
+      "鹏鹏"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "体育老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "看门的大叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "程鹏的小情儿": {
+    "aliases": [
+      "男孩",
+      "那男孩"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈安": {
+    "aliases": [
+      "小结巴"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "管家": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纪夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "纪棠": {
+    "aliases": [
+      "棠棠"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老板娘": {
+    "aliases": [
+      "阿姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "切斯特.肯内利": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾哲": {
+    "aliases": [
+      "妖怪首领"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘辰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纪父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "维修手": {
+    "aliases": [
+      "维修工"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秘书": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "许麟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾父": {
+    "aliases": [
+      "顾哲他爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纪燃奶奶": {
+    "aliases": [
+      "奶奶"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "泊车小弟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "莉莉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "服务员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "老胡": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "曲冉": {
+    "aliases": [
+      "女人",
+      "女员工"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "温笑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "助理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "纪爸爸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秃头男": {
+    "aliases": [
+      "小秃头"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秃头男的女神": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "夜店经理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦母": {
+    "aliases": [
+      "流水悠悠"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小男孩": {
+    "aliases": [
+      "男孩"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾承": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小胖子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "保姆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "美甲师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "纪燃的母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "大叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何随然": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "腰细活好会叫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "愿得1人心": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "我要毁灭这个世界!!!": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "妹妹热恋中": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "切斯特·肯内利": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小编": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "庄家": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "队友": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "教练": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "男生": {
+    "aliases": [
+      "那人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "男明星": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "摄影师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "男人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "礼仪部女孩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "纪燃的班主任": {
+    "aliases": [
+      "老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纪燃的父亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老邢": {
+    "aliases": [
+      "校警队队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纪燃高中班主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "纪燃初中班主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "小学弟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女生": {
+    "aliases": [
+      "小女友"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "护士": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "阿姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "丈夫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "院长": {
+    "aliases": [
+      "中年男人",
+      "秦满的叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "叔叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大婶": {
+    "aliases": [
+      "卖猪肉的小摊贩"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "纪老夫人的助理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纪惟的未婚妻": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦满高中班主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "班主任": {
+    "aliases": [
+      "灭绝师太"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "班主任的儿子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纪燃的堂妹": {
+    "aliases": [
+      "小堂妹"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "纪惟的生母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "修车厂老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "车手": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Tony": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦满的母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "灭绝师太": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小堂妹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "清清": {
+    "aliases": [
+      "清baby"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秃头男的老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈启": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老爷子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦董": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈千琼的律师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "纪国正的律师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "纪燃的律师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

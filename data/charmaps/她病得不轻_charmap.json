@@ -1,0 +1,157 @@
+{
+  "苏在在": {
+    "aliases": [
+      "在在",
+      "在在小仙女",
+      "在总",
+      "小仙女",
+      "很苏的小仙女",
+      "我在在辣",
+      "苏在在小仙女"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "女"
+  },
+  "张陆让": {
+    "aliases": [
+      "哥哥",
+      "大美人",
+      "张让让",
+      "我让让辣",
+      "让大爷",
+      "让让"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "叶真欣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "姜佳": {
+    "aliases": [
+      "姜佳不吃姜"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "关瀚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "筱筱": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小玉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宿管阿姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "班主任": {
+    "aliases": [
+      "九班的班主任",
+      "老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "年级主任": {
+    "aliases": [
+      "教导主任"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "英语老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "张陆礼": {
+    "aliases": [
+      "阿礼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张父": {
+    "aliases": [
+      "爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林茂": {
+    "aliases": [
+      "舅舅"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王南": {
+    "aliases": [
+      "南神"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "教官": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张陆让的教官": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李煜德": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小竹已": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "苏母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "苏父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "张母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张陆让的舅舅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢林楠": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

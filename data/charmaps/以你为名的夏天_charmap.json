@@ -1,0 +1,272 @@
+{
+  "盛夏": {
+    "aliases": [
+      "夏夏",
+      "女神",
+      "小盛夏"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "女"
+  },
+  "王潍": {
+    "aliases": [
+      "王老师",
+      "老王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "辛筱禾": {
+    "aliases": [
+      "筱禾",
+      "辛姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "杨临宇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张澍": {
+    "aliases": [
+      "宋江",
+      "澍哥",
+      "瘦猴",
+      "莲里小霸王",
+      "阿澍"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "侯骏岐": {
+    "aliases": [
+      "老侯"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王莲华": {
+    "aliases": [
+      "妈妈",
+      "母亲",
+      "盛书记"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "吴秋璇": {
+    "aliases": [
+      "阿璇"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郑冬柠": {
+    "aliases": [
+      "柠柠"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "盛明丰": {
+    "aliases": [
+      "书记",
+      "父亲",
+      "爸",
+      "爸爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "付婕": {
+    "aliases": [
+      "付老师",
+      "雪碧老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "卢囿泽": {
+    "aliases": [
+      "囿仔",
+      "囿泽",
+      "小白胖"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张苏瑾": {
+    "aliases": [
+      "姐",
+      "小瑾",
+      "苏瑾姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈梦瑶": {
+    "aliases": [
+      "梦瑶",
+      "瑶瑶"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王莲花": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "邹卫平": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周萱萱": {
+    "aliases": [
+      "萱萱"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "卢宥泽": {
+    "aliases": [
+      "卢少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李诗意": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "吴鹏程": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "韩笑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周应翔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卢囿泽的小叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赖意琳": {
+    "aliases": [
+      "老赖"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "齐修磊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秋璇": {
+    "aliases": [
+      "阿璇"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "柠柠": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老杜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陶之芝": {
+    "aliases": [
+      "之芝",
+      "芝芝姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "卢铮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卢琮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋江": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "李主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "黄毛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘会安": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "护士": {
+    "aliases": [
+      "婷姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "护工": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "李旭": {
+    "aliases": [
+      "李哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "岚岚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小麦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

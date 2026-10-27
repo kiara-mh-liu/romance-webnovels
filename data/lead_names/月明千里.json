@@ -1,0 +1,26 @@
+{
+  "昙摩罗伽": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "昙摩罗伽",
+      "罗伽",
+      "阿毗"
+    ]
+  },
+  "李瑶英": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "巴彦",
+      "李瑶英",
+      "贵主"
+    ]
+  }
+}

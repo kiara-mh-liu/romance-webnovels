@@ -1,0 +1,245 @@
+{
+  "楚殷": {
+    "aliases": [
+      "殷姐",
+      "殷殷",
+      "殷殷女神",
+      "钮钴禄·楚殷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陆缜": {
+    "aliases": [
+      "大少爷",
+      "小陆总",
+      "狗男人",
+      "缜哥",
+      "阿缜",
+      "陆大少爷",
+      "陆总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "楚秋秋": {
+    "aliases": [
+      "秋秋"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "楚母": {
+    "aliases": [
+      "楚夫人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "楚夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "付明萱": {
+    "aliases": [
+      "萱萱"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋兆霖": {
+    "aliases": [
+      "宋家小子",
+      "林子",
+      "霖霖",
+      "霖霖酱"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "英语老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "邢兰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "谭科": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "学习姬": {
+    "aliases": [
+      "系统"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "郑瑜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "楚实": {
+    "aliases": [
+      "哥哥",
+      "大少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾秋泽": {
+    "aliases": [
+      "秋泽哥",
+      "秋泽学长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梁月琪": {
+    "aliases": [
+      "梁大小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陆麟渊": {
+    "aliases": [
+      "小叔",
+      "陆先生",
+      "陆总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆老爷子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姜研": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "楚父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵煜雄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李锦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈父": {
+    "aliases": [
+      "陈伯伯",
+      "陈强父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈轩辕": {
+    "aliases": [
+      "轩辕",
+      "陈公子",
+      "陈强"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "韩初莹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈老": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "韩超": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵青瑶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋延川": {
+    "aliases": [
+      "哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "裴子寅": {
+    "aliases": [
+      "富二代同学"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏毓敏": {
+    "aliases": [
+      "陆缜母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "魏鹤鸣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王晓燕": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周助理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "特助": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "班长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "管家": {
+    "aliases": [
+      "老刘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "常静庚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

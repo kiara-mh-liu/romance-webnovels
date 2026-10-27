@@ -1,0 +1,295 @@
+{
+  "江落": {
+    "aliases": [
+      "江",
+      "江先生",
+      "江少爷",
+      "真神"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "杜歌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "连羌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "连秉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "连雪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦云": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "池尤": {
+    "aliases": [
+      "恶鬼",
+      "池先生",
+      "池少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "段子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "江平成": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "厨房的管事": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "闻人连": {
+    "aliases": [
+      "闻人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "殡葬店老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "叶寻": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "匡正": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "恶鬼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "葛无尘": {
+    "aliases": [
+      "我恁爹"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "花狸": {
+    "aliases": [
+      "顺着网线要你命"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "李小": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "池田": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "母亲": {
+    "aliases": [
+      "娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "池中业": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "人参娃娃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "冯厉": {
+    "aliases": [
+      "冯天师",
+      "天师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林警官": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "祁袁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "祁野": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "葛祝": {
+    "aliases": [
+      "清风道人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆有一": {
+    "aliases": [
+      "有一但没一"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "塞廖尔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卓仲秋": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "廖斯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "滕毕": {
+    "aliases": [
+      "死鬼",
+      "男人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "莉莎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "尸体": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宿命人": {
+    "aliases": [
+      "对手"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许识": {
+    "aliases": [
+      "许先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黑无常": {
+    "aliases": [
+      "黑哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宁修": {
+    "aliases": [
+      "书生",
+      "头颅",
+      "断头鬼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "人参精": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "纪鹞子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "成德大师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "乔师兄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "万老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卓正宇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "走尸": {
+    "aliases": [
+      "无头尸体",
+      "无头走尸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老板娘": {
+    "aliases": [
+      "女主人",
+      "妻子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小女孩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "池家人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "船长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

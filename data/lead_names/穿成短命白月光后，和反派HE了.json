@@ -1,0 +1,38 @@
+{
+  "幽无命": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [
+      "幽州王"
+    ],
+    "names": [
+      "侍卫",
+      "幽州世子",
+      "幽州王",
+      "幽州王大人",
+      "幽无命",
+      "幽盈月她哥",
+      "灭世魔王幽无命",
+      "王兄"
+    ]
+  },
+  "桑远远": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "傻果子",
+      "凤果",
+      "小桑果",
+      "幽夫人",
+      "桑儿",
+      "桑州王女",
+      "桑王女",
+      "桑远远"
+    ]
+  }
+}

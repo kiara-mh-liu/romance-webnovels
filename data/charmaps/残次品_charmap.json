@@ -1,0 +1,338 @@
+{
+  "林静恒": {
+    "aliases": [
+      "总长",
+      "林",
+      "林上将",
+      "林将军",
+      "林帅",
+      "统帅",
+      "静恒"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "洛德": {
+    "aliases": [
+      "亲卫",
+      "亲卫长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "格登": {
+    "aliases": [
+      "大秘书长",
+      "秘书长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林静姝": {
+    "aliases": [
+      "主人",
+      "格登夫人",
+      "静姝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "元帅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "爱德华总长": {
+    "aliases": [
+      "总长",
+      "老总长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "安克鲁": {
+    "aliases": [
+      "安将军"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "图兰": {
+    "aliases": [
+      "卫队长",
+      "图兰卫队长",
+      "第九卫队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "湛卢": {
+    "aliases": [
+      "机械手"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "陆必行": {
+    "aliases": [
+      "总长",
+      "陆少爷",
+      "陆总",
+      "陆总长",
+      "陆校长",
+      "陆老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "叶里夫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陆信": {
+    "aliases": [
+      "陆信将军",
+      "陆将军"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "安克鲁的副官": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "图兰卫队长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "周六": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "哈登博士": {
+    "aliases": [
+      "哈登"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "四代军官": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "伍尔夫": {
+    "aliases": [
+      "伍尔夫元帅",
+      "老元帅",
+      "老帅"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "薄荷": {
+    "aliases": [
+      "薄荷小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "托马斯杨": {
+    "aliases": [
+      "托马斯"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "泊松杨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王艾伦": {
+    "aliases": [
+      "王先生",
+      "王秘书长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "变色龙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "阿纳金": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "柳将军": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "静姝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "怀特": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "哈登": {
+    "aliases": [
+      "哈登博士"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "霍普": {
+    "aliases": [
+      "先知",
+      "拉德汗姆"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "拜耳": {
+    "aliases": [
+      "第十卫队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李弗兰": {
+    "aliases": [
+      "李将军",
+      "老李"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杜克": {
+    "aliases": [
+      "杜克将军"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "财政大臣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白银三": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "承影": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "劳拉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "林格尔": {
+    "aliases": [
+      "林格尔元帅"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "独眼鹰": {
+    "aliases": [
+      "亲爸爸",
+      "我父亲",
+      "爸",
+      "老陆"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "四哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "佩妮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "蜘蛛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "放假": {
+    "aliases": [
+      "播音员放假"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "胖姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "维塔斯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "黄静姝": {
+    "aliases": [
+      "静姝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "斗鸡": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "叶芙根尼娅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "凯莱亲王": {
+    "aliases": [
+      "阿瑞斯冯"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "劳拉格登": {
+    "aliases": [
+      "劳拉格登女士"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "研究院院长": {
+    "aliases": [
+      "研究院新任的负责人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "神秘人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

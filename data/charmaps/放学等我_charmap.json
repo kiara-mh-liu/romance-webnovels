@@ -1,0 +1,201 @@
+{
+  "王潞安": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "喻繁": {
+    "aliases": [
+      "-",
+      "繁繁"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "平头": {
+    "aliases": [
+      "平头男",
+      "平头老大"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "访琴": {
+    "aliases": [
+      "庄访琴"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "男生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈景深": {
+    "aliases": [
+      "s",
+      "景深",
+      "陈同学"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "左宽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吴偲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "庄访琴": {
+    "aliases": [
+      "庄老师",
+      "访琴"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "高石": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "妖妮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "章娴静": {
+    "aliases": [
+      "静姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "柯婷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "语文老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "胡庞": {
+    "aliases": [
+      "胡主任"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "丁霄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "丁霄妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "喻凯明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "朱旭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "季莲漪": {
+    "aliases": [
+      "妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "苗晨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈景深的妈妈": {
+    "aliases": [
+      "妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "物理老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "繁繁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "小呆子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "云姗": {
+    "aliases": [
+      "女人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "外婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "徐医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "汪月": {
+    "aliases": [
+      "汪月姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "奶奶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "王璐安": {
+    "aliases": [
+      "王潞安"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "罗理阳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "女孩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

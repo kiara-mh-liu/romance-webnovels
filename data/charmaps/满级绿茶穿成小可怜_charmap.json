@@ -1,0 +1,533 @@
+{
+  "林非鹿": {
+    "aliases": [
+      "五公主",
+      "五妹",
+      "公主",
+      "小五",
+      "小公主",
+      "小豆丁",
+      "小鹿",
+      "小鹿妹妹",
+      "鹿兒",
+      "黄姑娘"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "女"
+  },
+  "林母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "塑料姐妹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "蕭嵐": {
+    "aliases": [
+      "娘親",
+      "岚昭仪",
+      "岚贵人",
+      "嵐妃",
+      "嵐昭儀",
+      "嵐貴人",
+      "母妃",
+      "萧氏"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小女孩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林瞻遠": {
+    "aliases": [
+      "六皇子",
+      "林瞻仰"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "皇帝": {
+    "aliases": [
+      "林帝",
+      "父皇",
+      "陛下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林熙": {
+    "aliases": [
+      "三公主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "雲悠": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "青煙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "嬤嬤": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "徐才人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "靜嬪": {
+    "aliases": [
+      "靜嬪娘娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋驚瀾": {
+    "aliases": [
+      "殿下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "天冬": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "奚行疆": {
+    "aliases": [
+      "熊世子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林念知": {
+    "aliases": [
+      "皇長姐",
+      "皇长姐",
+      "長公主",
+      "长公主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "惠妃": {
+    "aliases": [
+      "惠妃娘娘",
+      "惠嫔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "嫻妃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林帝": {
+    "aliases": [
+      "朕",
+      "父皇",
+      "皇帝",
+      "陛下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "抱柚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "皇后": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "大皇子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阮貴妃": {
+    "aliases": [
+      "貴妃",
+      "阮氏"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "紀叔": {
+    "aliases": [
+      "影子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纪凉": {
+    "aliases": [
+      "纪先生",
+      "纪叔",
+      "纪大侠"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋惊澜": {
+    "aliases": [
+      "七皇子",
+      "宋国质子",
+      "小宋",
+      "小漂亮",
+      "殿下",
+      "陛下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "容珩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "云悠": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "青烟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "萧岚": {
+    "aliases": [
+      "岚妃",
+      "岚贵人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林景渊": {
+    "aliases": [
+      "四皇子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "娴妃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "静嫔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "谢敏儿": {
+    "aliases": [
+      "敏儿",
+      "淑女",
+      "谢小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林济文": {
+    "aliases": [
+      "二哥",
+      "二殿下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "奚贵妃": {
+    "aliases": [
+      "娘娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "梅妃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "奚貴妃": {
+    "aliases": [
+      "奚檀"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "松雨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "彭滿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "惜香": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "雨音": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "柳枝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "太后": {
+    "aliases": [
+      "太后娘娘",
+      "皇祖母"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林瞻远": {
+    "aliases": [
+      "六殿下",
+      "六皇子",
+      "小六"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林廷则": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林倾": {
+    "aliases": [
+      "太子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梅嬪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "太子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "謝婕妤": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "六皇子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林傾": {
+    "aliases": [
+      "太子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林廷": {
+    "aliases": [
+      "大殿下",
+      "大皇兄",
+      "太子",
+      "廷儿",
+      "廷哥哥",
+      "玉王",
+      "齐王",
+      "齐王殿下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阮贵妃": {
+    "aliases": [
+      "娘娘",
+      "母妃"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "杜景若": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋帝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "司相": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阮氏内亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘尹平": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梅氏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "阮相": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "武安侯": {
+    "aliases": [
+      "韦鸿琅"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "韦洛春": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "奚大将军": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孟扶疾": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "司妙然": {
+    "aliases": [
+      "太子妃"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "彭满": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "砚心": {
+    "aliases": [
+      "武痴砚心"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "官星然": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "雀音": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "即墨吾": {
+    "aliases": [
+      "即墨大侠"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆邵元": {
+    "aliases": [
+      "陆家长子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林景淵": {
+    "aliases": [
+      "四哥",
+      "景王",
+      "景王殿下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "牧停雲": {
+    "aliases": [
+      "王妃"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "牧夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "左都御史": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "听春": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "孙江": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "礼部尚书": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "司天监": {
+    "aliases": [
+      "官员"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "向园": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "Ashers",
+      "向园",
+      "向小姐",
+      "向总",
+      "向组长",
+      "向部长",
+      "园园",
+      "小园",
+      "小园妹子",
+      "小姑娘"
+    ]
+  },
+  "徐燕时": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "down",
+      "xys",
+      "徐先生",
+      "徐总",
+      "徐燕时",
+      "老大",
+      "老徐"
+    ]
+  }
+}

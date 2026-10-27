@@ -1,0 +1,208 @@
+{
+  "乐知时": {
+    "aliases": [
+      "Cheese1010",
+      "乐乐",
+      "混血甜心",
+      "知时"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "林蓉": {
+    "aliases": [
+      "蓉姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋煜": {
+    "aliases": [
+      "哥哥",
+      "宋煜哥哥",
+      "宋煜学长",
+      "小煜"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "乐奕": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋谨": {
+    "aliases": [
+      "叔叔",
+      "爸爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Olivia": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "蒋宇凡": {
+    "aliases": [
+      "小蒋"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "圆规": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "秦彦": {
+    "aliases": [
+      "秦彦哥哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老爷爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王谦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王杰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "我就是新世界的卡密": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈密": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "乐叔叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宿管阿姨": {
+    "aliases": [
+      "阿姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "橘子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "棉花糖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "张教授": {
+    "aliases": [
+      "张老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈方圆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈皮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小琪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周一": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "曲直": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "南嘉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈主管": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "店员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周成伟": {
+    "aliases": [
+      "周总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张斯耘": {
+    "aliases": [
+      "Monica",
+      "张小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林院长": {
+    "aliases": [
+      "副院长",
+      "老教授"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小陈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "王志": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐霖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

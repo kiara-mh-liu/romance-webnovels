@@ -1,0 +1,46 @@
+{
+  "书佳": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "书佳",
+      "佳佳",
+      "佳妹",
+      "佳妹儿",
+      "淡淡",
+      "舒服佳佳",
+      "舒淡淡",
+      "舒肤佳",
+      "蛤/蟆妹妹",
+      "阿佳西很快乐"
+    ]
+  },
+  "周荡": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "Landdroverdang",
+      "WAN",
+      "WAN神",
+      "WR.wan",
+      "WR丸神",
+      "Wan",
+      "wan",
+      "wan神",
+      "丸神",
+      "周荡",
+      "大魔王",
+      "荡哥",
+      "荡狗",
+      "荡神",
+      "荡荡",
+      "阿荡"
+    ]
+  }
+}

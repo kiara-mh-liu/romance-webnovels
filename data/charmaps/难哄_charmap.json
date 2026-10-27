@@ -1,0 +1,468 @@
+{
+  "温以凡": {
+    "aliases": [
+      "以凡姐",
+      "凡凡",
+      "小凡",
+      "小温",
+      "小霜降",
+      "温花瓶",
+      "温霜降",
+      "点点",
+      "阿降",
+      "霜降"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "钟思乔": {
+    "aliases": [
+      "乔乔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "房东": {
+    "aliases": [
+      "前房东"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "桑延": {
+    "aliases": [
+      "少年",
+      "延哥",
+      "桑学长",
+      "阿延",
+      "隔壁的男人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "调酒师": {
+    "aliases": [
+      "小何哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "服务员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "余卓": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何明博": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王琳琳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "苏浩安": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏恬": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "付壮": {
+    "aliases": [
+      "大壮"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "钱卫华": {
+    "aliases": [
+      "老师",
+      "老钱"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "大叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵媛冬": {
+    "aliases": [
+      "妈妈",
+      "母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郑可佳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "向朗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "男摊主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "奶奶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "大伯母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "大伯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "温良哲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "主治医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "温以凡的父亲": {
+    "aliases": [
+      "爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "段嘉许": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "眼镜男": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "男人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "桑父": {
+    "aliases": [
+      "桑荣"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黎萍": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "桑稚": {
+    "aliases": [
+      "只只"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈浅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "车雁琴": {
+    "aliases": [
+      "你大伯母",
+      "大伯母"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郑可鑫": {
+    "aliases": [
+      "弟弟",
+      "鑫鑫"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "温铭": {
+    "aliases": [
+      "哥哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "钱飞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "穆承允": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "桑延男同桌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "崔静语": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "温良贤": {
+    "aliases": [
+      "大伯"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郑叔叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宿管阿姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "章文虹": {
+    "aliases": [
+      "班主任"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "方梨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "甘鸿远": {
+    "aliases": [
+      "主任"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "父亲": {
+    "aliases": [
+      "你爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "甄玉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "桑延的母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张雨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈丽真": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "锡纸烫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郑可佳旁边的男生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "伤者": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "售票员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "数学老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "苏良贤": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "车兴德": {
+    "aliases": [
+      "大伯"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈骏文": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "司机": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小陈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "佳佳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "女民警": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈惜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林隼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郑霖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郭铃": {
+    "aliases": [
+      "郭家的姑娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈姨": {
+    "aliases": [
+      "女民警"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郭父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "温以凡的大伯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "民警": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "大壮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郭铃爸爸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "舞蹈老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "郑华源": {
+    "aliases": [
+      "郑叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "桑延的妹妹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "虎纹身男": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "桑荣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "卫骁": {
+    "aliases": [
+      "FTW.Quiet",
+      "Queit",
+      "Quiet",
+      "仙贼",
+      "卫小小",
+      "卫小小甜心",
+      "卫小畜生",
+      "卫小疯",
+      "卫浪浪",
+      "卫骁骁",
+      "双标卫",
+      "小疯子",
+      "老卫",
+      "花蝴蝶",
+      "骁哥",
+      "骁骁"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "毛豆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陆封": {
+    "aliases": [
+      "Close",
+      "LU",
+      "Lu",
+      "大醋王",
+      "大魔王",
+      "小Close",
+      "疯",
+      "队长",
+      "陆神",
+      "陆队"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宁哲涵": {
+    "aliases": [
+      "宁哥",
+      "小宁子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "越文乐": {
+    "aliases": [
+      "Le",
+      "乐神",
+      "小乐乐",
+      "老越",
+      "越乐乐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "汤神": {
+    "aliases": [
+      "汤臣"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "元泽": {
+    "aliases": [
+      "Marshal",
+      "元渣男",
+      "元老shi",
+      "元老师",
+      "元老狗",
+      "元老贼",
+      "元队",
+      "空骑",
+      "老元",
+      "阿泽"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "金成炫": {
+    "aliases": [
+      "小金",
+      "成炫",
+      "炫神",
+      "路痴花",
+      "金娇花"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老G": {
+    "aliases": [
+      "Gary",
+      "G大个",
+      "G宝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李赫然": {
+    "aliases": [
+      "娇花",
+      "李队",
+      "金娇花"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "晏江": {
+    "aliases": [
+      "Y1.Yan",
+      "晏神",
+      "晏队"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "菜哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白才": {
+    "aliases": [
+      "White",
+      "白哥",
+      "白白哥",
+      "白菜",
+      "老白",
+      "菜哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李淳": {
+    "aliases": [
+      "小淳同学"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "从逸": {
+    "aliases": [
+      "Night",
+      "逸神"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "辰风": {
+    "aliases": [
+      "老顾",
+      "辰哥",
+      "辰教练"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐天琪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "元老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢和": {
+    "aliases": [
+      "xiehe",
+      "河豚",
+      "荣光法神",
+      "谢河豚",
+      "谢神"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "傅黎": {
+    "aliases": [
+      "Close",
+      "Close超持久",
+      "傅队",
+      "分析帝",
+      "老傅"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "欧星": {
+    "aliases": [
+      "星哥",
+      "欧包人",
+      "欧怂包"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "月夜": {
+    "aliases": [
+      "小月月"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿睡": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "莫有钱": {
+    "aliases": [
+      "Close技术好",
+      "莫辉",
+      "莫队",
+      "辉哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "项六": {
+    "aliases": [
+      "六哥",
+      "老项"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "汤哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "GOQ教练": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "GOQ下路": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "GOQ上路": {
+    "aliases": [
+      "老牛"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Close": {
+    "aliases": [
+      "大魔王",
+      "小Close",
+      "陆封"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宣龙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "温韦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "汤臣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Otee": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "齐妹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "嘴哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Lewis": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Gary": {
+    "aliases": [
+      "傻大G",
+      "老G"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "VIVI": {
+    "aliases": [
+      "V总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "AA": {
+    "aliases": [
+      "A总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "Mo": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "CC": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "Dunn": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "小助理": {
+    "aliases": [
+      "助理"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "主持人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "Miller": {
+    "aliases": [
+      "M神"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "月夜夜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "晏神": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "莫队": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "傅神": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小宁子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周兴飞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

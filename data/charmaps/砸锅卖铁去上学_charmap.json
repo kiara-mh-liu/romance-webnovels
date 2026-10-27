@@ -1,0 +1,313 @@
+{
+  "卫三": {
+    "aliases": [
+      "向生活低头",
+      "暗中讨饭"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "应星决": {
+    "aliases": [
+      "帝国之星",
+      "帝国之火"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "习浩天": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鱼天荷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "路正辛": {
+    "aliases": [
+      "路指挥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宗政越人": {
+    "aliases": [
+      "宗政怨人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "金珂": {
+    "aliases": [
+      "金指挥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "应成河": {
+    "aliases": [
+      "成河"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "项明化": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "解语曼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "肖·伊莱": {
+    "aliases": [
+      "伊莱继承人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吉尔·伍德": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "高学林": {
+    "aliases": [
+      "塞缪尔主指挥高学林"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "廖如宁": {
+    "aliases": [
+      "干死你",
+      "廖少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍宣山": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "聂昊齐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "应月容": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "鱼青飞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "季慈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "公仪柳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姬初雨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "丁和美": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "应清道": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小酒井武藏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "昆莉·伊莱": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "山宫波刃": {
+    "aliases": [
+      "山宫双生子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "山宫勇男": {
+    "aliases": [
+      "山宫双生子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "公仪觉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍楚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "习乌通": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许真": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "井梯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "高唐银": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "鱼仆信": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "南飞竹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "路时白": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "季简": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "威拉德星主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孩子": {
+    "aliases": [
+      "小孩"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "星主夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "管家": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍剑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "南建直": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "山宫兄妹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "应游津": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "厉雀": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "中年男人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "起岸西": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "店主": {
+    "aliases": [
+      "老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "泰吴德": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李皮": {
+    "aliases": [
+      "李老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "师娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "管事大叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "校长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "黎泽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

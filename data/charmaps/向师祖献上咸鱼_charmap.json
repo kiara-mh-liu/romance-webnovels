@@ -1,0 +1,188 @@
+{
+  "廖停雁": {
+    "aliases": [
+      "停雁徒儿",
+      "师雁",
+      "廖师妹",
+      "廖师姐",
+      "徒儿"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "女"
+  },
+  "苏师兄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "洞阳真人": {
+    "aliases": [
+      "师父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "慈藏道君": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "司马焦": {
+    "aliases": [
+      "司马大佬",
+      "大佬",
+      "大魔王",
+      "小陛下",
+      "师祖",
+      "慈藏道君",
+      "祖宗",
+      "老祖宗",
+      "陛下",
+      "魔主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "师千缕": {
+    "aliases": [
+      "家主",
+      "师千缕同志",
+      "掌门"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "师真绪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "掌门": {
+    "aliases": [
+      "掌门大大"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "师祖": {
+    "aliases": [
+      "祖宗"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "领头大佬": {
+    "aliases": [
+      "班长",
+      "领头的女弟子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "大黑蛇": {
+    "aliases": [
+      "蛇蛇",
+      "领路大蛇"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "袁觞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "高僧": {
+    "aliases": [
+      "慈藏"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小黑蛇": {
+    "aliases": [
+      "大黑蛇"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "月初回": {
+    "aliases": [
+      "小公主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "师余香": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "司马莳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "司马萼": {
+    "aliases": [
+      "萼儿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "司马颜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "师雁": {
+    "aliases": [
+      "廖停雁"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "女"
+  },
+  "火焰": {
+    "aliases": [
+      "火苗"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "支浑氏主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "红螺": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "苏横林": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨树风": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "季无端": {
+    "aliases": [
+      "坞主",
+      "季长老",
+      "师父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黑蛇": {
+    "aliases": [
+      "丝丝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "季雨时": {
+    "aliases": [
+      "囝囝",
+      "季老师",
+      "季顾问",
+      "小季",
+      "小季同学",
+      "年轻人",
+      "盛晗"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林部长": {
+    "aliases": [
+      "领导"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋晴岚": {
+    "aliases": [
+      "宋队",
+      "小宋队",
+      "支队长",
+      "队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老于": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "寸头": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "段文": {
+    "aliases": [
+      "老段"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "汤其": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周明轩": {
+    "aliases": [
+      "老周"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李纯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "汤乐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "汪部长": {
+    "aliases": [
+      "汪局"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "齐朗": {
+    "aliases": [
+      "齐部",
+      "齐部长",
+      "齐队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢思安": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "汪晓骞": {
+    "aliases": [
+      "曾教授",
+      "汪部长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "齐部长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老周": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "季雨时父亲": {
+    "aliases": [
+      "父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "季雨时老师": {
+    "aliases": [
+      "老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纯儿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "汤融融": {
+    "aliases": [
+      "妹妹"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "Zoe": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "森田佑": {
+    "aliases": [
+      "森田"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Chuck": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "林新阑": {
+    "aliases": [
+      "九队队长",
+      "林队",
+      "林队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "季雨时的父亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "季旻越": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

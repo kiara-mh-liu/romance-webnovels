@@ -1,0 +1,350 @@
+{
+  "裴川": {
+    "aliases": [
+      "Satan",
+      "satan",
+      "小裴",
+      "小裴川",
+      "川哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小赵老师": {
+    "aliases": [
+      "赵老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈虎": {
+    "aliases": [
+      "小胖子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贝瑶": {
+    "aliases": [
+      "校花",
+      "瑶瑶"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赵芝兰": {
+    "aliases": [
+      "姑",
+      "婶子",
+      "赵女士",
+      "赵姨",
+      "赵阿姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "贝立材": {
+    "aliases": [
+      "叔叔",
+      "贝叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "方敏君": {
+    "aliases": [
+      "敏敏"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "方敏君的奶奶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "贝瑶她幺爸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "曾老师": {
+    "aliases": [
+      "曾明",
+      "老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "花婷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小贝军": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "外婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张婶子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈兰兰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赵秀": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李达": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "荣荣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "裴浩斌": {
+    "aliases": [
+      "爸",
+      "裴叔叔",
+      "裴警官"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵兰芝": {
+    "aliases": [
+      "贝瑶妈妈",
+      "赵阿姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "刘东": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "裴春丽": {
+    "aliases": [
+      "姑姑"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "蒋文娟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "尚梦娴": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "白玉彤": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李芳群": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陈菲菲": {
+    "aliases": [
+      "菲菲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "吴茉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "韩臻": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郑航": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "金子阳": {
+    "aliases": [
+      "金公子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "常雪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "丁文祥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "杨嘉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "季伟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "生物老师": {
+    "aliases": [
+      "老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "K": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卫琬": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "曹莉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈英骐": {
+    "aliases": [
+      "小胖子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "甄律师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王乾坤": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦冬妮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "单小麦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "楚巡": {
+    "aliases": [
+      "楚少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍旭": {
+    "aliases": [
+      "霍先生",
+      "霍少"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "成铮海": {
+    "aliases": [
+      "成前辈",
+      "成老"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵兴": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贝瑶外公": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贝军": {
+    "aliases": [
+      "小贝军"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵小苍": {
+    "aliases": [
+      "小苍",
+      "小苍表姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "邓菊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "女医生": {
+    "aliases": [
+      "医生",
+      "外国医生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "邵月": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "于上弦": {
+    "aliases": [
+      "上弦",
+      "于先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "高琼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

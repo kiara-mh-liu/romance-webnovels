@@ -1,0 +1,28 @@
+{
+  "云止风": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "云兄",
+      "云止风",
+      "云风"
+    ]
+  },
+  "宋南时": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "三师妹",
+      "宋仙子",
+      "宋南时",
+      "宋姑娘",
+      "师妹"
+    ]
+  }
+}

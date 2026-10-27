@@ -1,0 +1,249 @@
+{
+  "陆川": {
+    "aliases": [
+      "学长",
+      "小川",
+      "陆导"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈喋": {
+    "aliases": [
+      "喋妹",
+      "小丫头",
+      "灵灵",
+      "陈小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "夏樱": {
+    "aliases": [
+      "樱樱"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈舒媛": {
+    "aliases": [
+      "媛媛"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "闻梁": {
+    "aliases": [
+      "闻总",
+      "闻梁哥",
+      "阿梁"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林筌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈邵": {
+    "aliases": [
+      "哥",
+      "哥哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张嫂": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "肖轼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "齐丞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王云熙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "朱奇聪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "瞿董": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陈科": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李合启": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "冯致": {
+    "aliases": [
+      "冯导"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "方阮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "道具组负责人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "司机": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "傅挽梅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "闻怀远": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈云舒": {
+    "aliases": [
+      "太太"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "叶初卿": {
+    "aliases": [
+      "初卿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "姜现": {
+    "aliases": [
+      "姜总",
+      "姜现哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黄导": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "黄晟": {
+    "aliases": [
+      "黄导"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "瞿放": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "冉力鸣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李琮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林清野": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王棉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈建平": {
+    "aliases": [
+      "爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "薛牧": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋局": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "闻乾": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈老爷子": {
+    "aliases": [
+      "爷爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "曾黎雅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "Fanny": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "穆铮": {
+    "aliases": [
+      "穆总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈洲畅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "夏知许": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "夏知许",
+      "小太阳",
+      "知许"
+    ]
+  },
+  "许其琛": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "先生",
+      "叶涵",
+      "孙霖",
+      "季梦泽",
+      "小梦泽",
+      "梦泽",
+      "琛琛",
+      "许先生",
+      "许其琛",
+      "许小朋友"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "刑从连": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "刑从连",
+      "刑老板",
+      "刑警队长",
+      "刑队",
+      "刑队长",
+      "老大",
+      "那位"
+    ]
+  },
+  "林辰": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "林辰",
+      "林顾问",
+      "阿辰",
+      "阿辰哥哥"
+    ]
+  }
+}

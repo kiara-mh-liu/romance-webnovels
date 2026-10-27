@@ -1,0 +1,30 @@
+{
+  "云厘": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "云厘",
+      "厘厘",
+      "厘厘姐"
+    ]
+  },
+  "傅识则": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "傅识则",
+      "傅识折",
+      "夏夏小舅",
+      "小舅",
+      "小舅舅",
+      "阿则",
+      "高岭之花"
+    ]
+  }
+}

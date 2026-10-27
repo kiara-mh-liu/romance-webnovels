@@ -1,0 +1,157 @@
+{
+  "安折": {
+    "aliases": [
+      "小异种",
+      "小蘑菇"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "安泽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆沨": {
+    "aliases": [
+      "上校",
+      "审判者",
+      "审判者上校",
+      "审判者大人",
+      "某位陆姓军官",
+      "陆上校"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "灯塔研究员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "肖老板": {
+    "aliases": [
+      "老先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "诗人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍华德": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "霍森": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "范斯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "安东尼": {
+    "aliases": [
+      "黑鬼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "研究员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纪博士": {
+    "aliases": [
+      "纪伯兰博士"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "瑟兰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "柯林": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "那男孩": {
+    "aliases": [
+      "语文老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "博士": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "司南": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "莉莉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "哈伯德": {
+    "aliases": [
+      "AR137的队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孢子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "中将": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "蜂后": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "西贝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "爷爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "唐岚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "波利·琼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

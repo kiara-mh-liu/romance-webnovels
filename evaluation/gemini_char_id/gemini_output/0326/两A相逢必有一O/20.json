@@ -1,0 +1,67 @@
+{
+  "characters": [
+    {
+      "canonical_name": "简松意",
+      "gender": "男",
+      "aliases": [
+        "松哥",
+        "简大少爷",
+        "校霸"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "柏淮",
+      "gender": "男",
+      "aliases": [
+        "小柏教官",
+        "校草"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "简先生",
+      "gender": "男",
+      "aliases": [
+        "简爸爸"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "唐女士",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "老白",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "彭明洪",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "俞子国",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "杨岳",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "徐嘉行",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    }
+  ]
+}

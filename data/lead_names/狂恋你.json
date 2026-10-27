@@ -1,0 +1,37 @@
+{
+  "林清野": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "小少爷",
+      "林大佬",
+      "林少爷",
+      "林清野",
+      "清野",
+      "清野哥",
+      "这小子",
+      "野哥",
+      "队长"
+    ]
+  },
+  "许知喃": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "刺槐少女",
+      "喃喃",
+      "姑娘",
+      "小姐姐",
+      "师傅",
+      "平川之光",
+      "许知喃",
+      "阿喃"
+    ]
+  }
+}

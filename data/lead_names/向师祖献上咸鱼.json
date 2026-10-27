@@ -1,0 +1,36 @@
+{
+  "司马焦": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "司马大佬",
+      "司马焦",
+      "大佬",
+      "大魔王",
+      "小陛下",
+      "老祖宗",
+      "陛下",
+      "魔主"
+    ]
+  },
+  "廖停雁": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [
+      "师雁"
+    ],
+    "names": [
+      "停雁徒儿",
+      "师雁",
+      "廖停雁",
+      "廖师妹",
+      "廖师姐",
+      "徒儿"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "司南": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "司南",
+      "司小南",
+      "小司同志",
+      "白鹰教官"
+    ]
+  },
+  "周戎": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "周上校",
+      "周戎",
+      "周队长",
+      "戎哥"
+    ]
+  }
+}

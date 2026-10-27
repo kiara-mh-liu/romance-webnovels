@@ -1,0 +1,537 @@
+{
+  "祁醉": {
+    "aliases": [
+      "7神",
+      "Drunk",
+      "Drunk祁",
+      "runk",
+      "一队队长",
+      "前队长",
+      "战队某替补",
+      "教练",
+      "新任队长",
+      "新队长",
+      "某替补",
+      "毒舌祁",
+      "毒舌醉",
+      "电竞之光",
+      "监护人",
+      "祁",
+      "祁·FPS无敌王·少女杀手·群嘲毒舌王·电竞之光·同行职业生涯终结者·神之右手·单手solo王·醉",
+      "祁哥",
+      "祁少爷",
+      "祁杀神",
+      "祁神",
+      "祁翻译",
+      "祁老流氓",
+      "祁队",
+      "祁队长",
+      "神之右手",
+      "老板",
+      "队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卜那那": {
+    "aliases": [
+      "Banana",
+      "Banana同学",
+      "HOG-Banana",
+      "胖哥哥",
+      "胖子",
+      "芭娜娜",
+      "那那"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老凯": {
+    "aliases": [
+      "HOG-Kay",
+      "K a y"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "俞浅兮": {
+    "aliases": [
+      "俞哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "于炀": {
+    "aliases": [
+      "HOG-Youth",
+      "Youth",
+      "于队",
+      "于队长",
+      "小哥哥",
+      "小炀神",
+      "小队长",
+      "帝国狼犬",
+      "炀",
+      "炀炀",
+      "炀神",
+      "队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贺小旭": {
+    "aliases": [
+      "小旭哥",
+      "旭",
+      "经理",
+      "贺",
+      "贺经理"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "花落": {
+    "aliases": [
+      "Flower",
+      "Knight-Flower",
+      "花神",
+      "花花",
+      "花落队长",
+      "花醉",
+      "花队长",
+      "骑士团战队队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老孟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "soso": {
+    "aliases": [
+      "骑士团soso"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老赖": {
+    "aliases": [
+      "赖华"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赖华": {
+    "aliases": [
+      "教练",
+      "老赖",
+      "赖教练"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "朋友": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "花神": {
+    "aliases": [
+      "花队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "辛巴": {
+    "aliases": [
+      "无敌辛巴"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周峰": {
+    "aliases": [
+      "TGC-ZHOU",
+      "ZHOU",
+      "周哑巴",
+      "周大队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "TGC经理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "海啸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卡卡": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "德国小哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "理疗师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "TGC战队经理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "骑士团经理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "童养媳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "跟拍大哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "业火": {
+    "aliases": [
+      "FIRE战队队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "国内领队": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "翻译": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "罗峰": {
+    "aliases": [
+      "周峰"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "FIRE战队经理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "主持人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "韩国翻译": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "MURE": {
+    "aliases": [
+      "Are-MURE"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "裁判": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢辰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "爆流": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "祁醉爸爸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "祁醉妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "经理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "祁父": {
+    "aliases": [
+      "我爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "祁母": {
+    "aliases": [
+      "太后"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "男人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "少年": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小于炀": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "继父": {
+    "aliases": [
+      "丈夫",
+      "男人",
+      "那个人渣"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "妈妈": {
+    "aliases": [
+      "于炀妈妈",
+      "于炀母亲",
+      "卑微了一辈子的女人",
+      "母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "便利店老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "警察": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "许大伟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "于炀妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "于炀弟弟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐大伟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "前队长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "母狮战队经理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "助理": {
+    "aliases": [
+      "临时助理"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "解说A": {
+    "aliases": [
+      "解说员A"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "解说B": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "瑞典战队的队长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小护士": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "母狮战队队长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "花哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "祁醉大爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "解说员甲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "解说员乙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "TGC-Yeah": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "TGC-Caesar": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "护士": {
+    "aliases": [
+      "护士小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "护工": {
+    "aliases": [
+      "男护工"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "日本钢琴家": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "芭娜娜": {
+    "aliases": [
+      "小娜娜"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "Kay": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "周哑巴": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "解说甲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "解说乙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "导播": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "替补": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "作者": {
+    "aliases": [
+      "漫漫何其多"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "司机": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小胖子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小瘦子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小个子": {
+    "aliases": [
+      "小矮子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "酒桶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

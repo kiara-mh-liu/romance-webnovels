@@ -1,0 +1,284 @@
+{
+  "江添": {
+    "aliases": [
+      "哥",
+      "哦",
+      "小添",
+      "添哥",
+      "长白",
+      "长白山神树"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "季寰宇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杜承": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江鸥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "盛望": {
+    "aliases": [
+      "你再说一遍",
+      "小望",
+      "少爷",
+      "店庆",
+      "望仔",
+      "盛哥",
+      "盛大少爷",
+      "罐装",
+      "贴纸"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "老爷子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "丁老头": {
+    "aliases": [
+      "老人家",
+      "老头",
+      "老爷子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "外婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "高天扬": {
+    "aliases": [
+      "朴实无华高天扬",
+      "老高"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何进": {
+    "aliases": [
+      "老何"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋思锐": {
+    "aliases": [
+      "大宋"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孙阿姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小陈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "盛明阳": {
+    "aliases": [
+      "养生百科"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "家里阿姨": {
+    "aliases": [
+      "阿姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "八角螃蟹": {
+    "aliases": [
+      "螃蟹"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李誉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "史雨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "辣椒": {
+    "aliases": [
+      "黎佳"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赵巧娜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老毛": {
+    "aliases": [
+      "毛晓博"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "童子": {
+    "aliases": [
+      "于童"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老高": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "招财": {
+    "aliases": [
+      "语文老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "徐大嘴": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨菁": {
+    "aliases": [
+      "菁姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张鑫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "周思甜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赵蕊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "王泽琳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "赵曦": {
+    "aliases": [
+      "曦哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "老吴": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "徐主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "小辣椒": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "哑巴叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "邱文斌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林子": {
+    "aliases": [
+      "林哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卞晨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老板": {
+    "aliases": [
+      "密室老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贺诗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "楚哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林北庭": {
+    "aliases": [
+      "林子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "张朝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小陈叔叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

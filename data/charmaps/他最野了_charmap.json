@@ -1,0 +1,219 @@
+{
+  "苏邈邈": {
+    "aliases": [
+      "喵喵",
+      "小孩儿",
+      "小苏",
+      "苏喵喵",
+      "苏邈邈同学",
+      "邈邈",
+      "邈邈宝贝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "商彦": {
+    "aliases": [
+      "商少",
+      "商阎罗",
+      "师父",
+      "彦哥",
+      "彦爹",
+      "彦神"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吴泓博": {
+    "aliases": [
+      "吴胖子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "舒薇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "黄旗晟": {
+    "aliases": [
+      "黄老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "文素素": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "栾文泽": {
+    "aliases": [
+      "老栾"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "物理老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "齐文悦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "廖兰馨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李师杰": {
+    "aliases": [
+      "李老师",
+      "班主任"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "厉哲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "牛主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈婉芳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "薄屹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "商娴": {
+    "aliases": [
+      "娴姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "文叔叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "柜姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "顾翎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江如诗": {
+    "aliases": [
+      "二夫人",
+      "妈妈",
+      "江阿姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "骆晓君": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "商骁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏荷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "司机": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "院长嬷嬷": {
+    "aliases": [
+      "院长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "黎晴": {
+    "aliases": [
+      "学姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "叶淑晨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "苏毅清": {
+    "aliases": [
+      "苏董"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李玉轩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "商盛辉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏老太太": {
+    "aliases": [
+      "苏奶奶"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "苏宴": {
+    "aliases": [
+      "小少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小宋": {
+    "aliases": [
+      "助理"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

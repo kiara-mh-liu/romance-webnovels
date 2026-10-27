@@ -1,0 +1,32 @@
+{
+  "燕绥之": {
+    "role": "ml",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "实习生",
+      "燕大教授",
+      "燕大院长",
+      "燕教授",
+      "燕绥之",
+      "燕院长",
+      "院长"
+    ]
+  },
+  "顾晏": {
+    "role": "mc",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "顾同学",
+      "顾大律师",
+      "顾律师",
+      "顾晏",
+      "顾老师"
+    ]
+  }
+}

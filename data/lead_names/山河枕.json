@@ -1,0 +1,41 @@
+{
+  "卫韫": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "公孙先生",
+      "卫七郎",
+      "卫侯爷",
+      "卫怀瑜",
+      "卫韫",
+      "小七",
+      "小侯爷",
+      "王爷",
+      "镇北侯"
+    ]
+  },
+  "楚瑜": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "卫大夫人",
+      "卫府大夫人",
+      "卫楚氏",
+      "夫人",
+      "妾身",
+      "嫂嫂",
+      "嫂子",
+      "少夫人",
+      "怀瑜",
+      "昭华夫人",
+      "楚瑜",
+      "阿瑜"
+    ]
+  }
+}

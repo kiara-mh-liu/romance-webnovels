@@ -1,0 +1,1208 @@
+[
+  {
+    "id": 1000,
+    "title": "全世界都在等我们分手",
+    "genre": "bl",
+    "chapter": "63",
+    "sentence_idx": 105,
+    "hanlp_records": [
+      {
+        "character": "林水程",
+        "word": "走去"
+      },
+      {
+        "character": "林水程",
+        "word": "离开"
+      },
+      {
+        "character": "林水程",
+        "word": "走去"
+      },
+      {
+        "character": "林水程",
+        "word": "伸手"
+      },
+      {
+        "character": "林水程",
+        "word": "过去"
+      },
+      {
+        "character": "林水程",
+        "word": "握手"
+      },
+      {
+        "character": "林水程",
+        "word": "想"
+      },
+      {
+        "character": "傅落银",
+        "word": "冲"
+      },
+      {
+        "character": "傅雪",
+        "word": "认出"
+      }
+    ],
+    "target_role": "受",
+    "target_character": "林水程"
+  },
+  {
+    "id": 1001,
+    "title": "奶油味暗恋",
+    "genre": "bg",
+    "chapter": "46",
+    "sentence_idx": 26,
+    "hanlp_records": [
+      {
+        "character": "林兮迟",
+        "word": "跨年"
+      }
+    ],
+    "target_role": "female_lead",
+    "target_character": "林兮迟"
+  },
+  {
+    "id": 1002,
+    "title": "别来无恙",
+    "genre": "bl",
+    "chapter": "64",
+    "sentence_idx": 131,
+    "hanlp_records": [
+      {
+        "character": "顾拙言",
+        "word": "拒绝"
+      },
+      {
+        "character": "顾拙言",
+        "word": "道"
+      }
+    ],
+    "target_role": "攻",
+    "target_character": "顾拙言"
+  },
+  {
+    "id": 1003,
+    "title": "穿进赛博游戏后干掉BOSS成功上位",
+    "genre": "bg",
+    "chapter": "0",
+    "sentence_idx": 56,
+    "hanlp_records": [
+      {
+        "character": "隗辛",
+        "word": "翻到"
+      },
+      {
+        "character": "隗辛",
+        "word": "发现"
+      }
+    ],
+    "target_role": "female_lead",
+    "target_character": "隗辛"
+  },
+  {
+    "id": 1004,
+    "title": "不断作死后我成了白月光",
+    "genre": "bg",
+    "chapter": "107",
+    "sentence_idx": 41,
+    "hanlp_records": [
+      {
+        "character": "宁宁",
+        "word": "想"
+      }
+    ],
+    "target_role": "female_lead",
+    "target_character": "宁宁"
+  },
+  {
+    "id": 1005,
+    "title": "他最野了",
+    "genre": "bg",
+    "chapter": "83",
+    "sentence_idx": 94,
+    "hanlp_records": [
+      {
+        "character": "商彦",
+        "word": "对"
+      }
+    ],
+    "target_role": "male_lead",
+    "target_character": "商彦"
+  },
+  {
+    "id": 1006,
+    "title": "桃枝气泡",
+    "genre": "bg",
+    "chapter": "36",
+    "sentence_idx": 7,
+    "hanlp_records": [
+      {
+        "character": "江起淮",
+        "word": "以为"
+      }
+    ],
+    "target_role": "male_lead",
+    "target_character": "江起淮"
+  },
+  {
+    "id": 1007,
+    "title": "营业悖论[娱乐圈]",
+    "genre": "bl",
+    "chapter": "49",
+    "sentence_idx": 65,
+    "hanlp_records": [
+      {
+        "character": "裴听颂",
+        "word": "瞅"
+      },
+      {
+        "character": "裴听颂",
+        "word": "抓"
+      }
+    ],
+    "target_role": "攻",
+    "target_character": "裴听颂"
+  },
+  {
+    "id": 1008,
+    "title": "天涯客",
+    "genre": "bl",
+    "chapter": "0",
+    "sentence_idx": 73,
+    "hanlp_records": [
+      {
+        "character": "周子舒",
+        "word": "道"
+      }
+    ],
+    "target_role": "受",
+    "target_character": "周子舒"
+  },
+  {
+    "id": 1009,
+    "title": "掌中娇",
+    "genre": "bg",
+    "chapter": "53",
+    "sentence_idx": 75,
+    "hanlp_records": [
+      {
+        "character": "闻梁",
+        "word": "问"
+      },
+      {
+        "character": "闻梁",
+        "word": "拒绝"
+      }
+    ],
+    "target_role": "male_lead",
+    "target_character": "闻梁"
+  },
+  {
+    "id": 1010,
+    "title": "黎明前他会归来",
+    "genre": "bg",
+    "chapter": "0",
+    "sentence_idx": 77,
+    "hanlp_records": [
+      {
+        "character": "贝瑶",
+        "word": "想"
+      }
+    ],
+    "target_role": "female_lead",
+    "target_character": "贝瑶"
+  },
+  {
+    "id": 1011,
+    "title": "和男主同归于尽后",
+    "genre": "bg",
+    "chapter": "86",
+    "sentence_idx": 178,
+    "hanlp_records": [
+      {
+        "character": "薛妤",
+        "word": "来"
+      },
+      {
+        "character": "薛妤",
+        "word": "得罪"
+      }
+    ],
+    "target_role": "female_lead",
+    "target_character": "薛妤"
+  },
+  {
+    "id": 1012,
+    "title": "暗格里的秘密",
+    "genre": "bg",
+    "chapter": "64",
+    "sentence_idx": 22,
+    "hanlp_records": [
+      {
+        "character": "丁羡",
+        "word": "疼"
+      }
+    ],
+    "target_role": "female_lead",
+    "target_character": "丁羡"
+  },
+  {
+    "id": 1013,
+    "title": "可爱过敏原",
+    "genre": "bl",
+    "chapter": "86",
+    "sentence_idx": 143,
+    "hanlp_records": [
+      {
+        "character": "宋煜",
+        "word": "说话"
+      }
+    ],
+    "target_role": "攻",
+    "target_character": "宋煜"
+  },
+  {
+    "id": 1014,
+    "title": "小行星",
+    "genre": "bl",
+    "chapter": "86",
+    "sentence_idx": 70,
+    "hanlp_records": [
+      {
+        "character": "凌澈",
+        "word": "怕"
+      }
+    ],
+    "target_role": "攻",
+    "target_character": "凌澈"
+  },
+  {
+    "id": 1015,
+    "title": "全球进化后我站在食物链顶端",
+    "genre": "bl",
+    "chapter": "25",
+    "sentence_idx": 142,
+    "hanlp_records": [
+      {
+        "character": "唐寻安",
+        "word": "想"
+      },
+      {
+        "character": "唐寻安",
+        "word": "回答"
+      }
+    ],
+    "target_role": "攻",
+    "target_character": "唐寻安"
+  },
+  {
+    "id": 1016,
+    "title": "春枝秋雨",
+    "genre": "bg",
+    "chapter": "1",
+    "sentence_idx": 127,
+    "hanlp_records": [
+      {
+        "character": "梁嘉泓",
+        "word": "笑"
+      }
+    ],
+    "target_role": "male_lead",
+    "target_character": "梁嘉泓"
+  },
+  {
+    "id": 1017,
+    "title": "以你为名的夏天",
+    "genre": "bg",
+    "chapter": "34",
+    "sentence_idx": 108,
+    "hanlp_records": [
+      {
+        "character": "盛夏",
+        "word": "懵"
+      }
+    ],
+    "target_role": "female_lead",
+    "target_character": "盛夏"
+  },
+  {
+    "id": 1018,
+    "title": "死亡万花筒",
+    "genre": "bl",
+    "chapter": "91",
+    "sentence_idx": 12,
+    "hanlp_records": [
+      {
+        "character": "小茶",
+        "word": "盯"
+      },
+      {
+        "character": "林秋石",
+        "word": "盯"
+      },
+      {
+        "character": "林秋石",
+        "word": "看"
+      },
+      {
+        "character": "林秋石",
+        "word": "骂"
+      }
+    ],
+    "target_role": "受",
+    "target_character": "林秋石"
+  },
+  {
+    "id": 1019,
+    "title": "兼职无常后我红了",
+    "genre": "bl",
+    "chapter": "40",
+    "sentence_idx": 12,
+    "hanlp_records": [
+      {
+        "character": "兰菏",
+        "word": "厚着脸皮"
+      }
+    ],
+    "target_role": "受",
+    "target_character": "兰菏"
+  },
+  {
+    "id": 1020,
+    "title": "铜钱龛世",
+    "genre": "bl",
+    "chapter": "97",
+    "sentence_idx": 7,
+    "hanlp_records": [
+      {
+        "character": "薛闲",
+        "word": "招架"
+      }
+    ],
+    "target_role": "受",
+    "target_character": "薛闲"
+  },
+  {
+    "id": 1021,
+    "title": "偷风不偷月",
+    "genre": "bl",
+    "chapter": "116",
+    "sentence_idx": 11,
+    "hanlp_records": [
+      {
+        "character": "沈若臻",
+        "word": "忘"
+      },
+      {
+        "character": "项明章",
+        "word": "带"
+      }
+    ],
+    "target_role": "攻",
+    "target_character": "沈若臻"
+  },
+  {
+    "id": 1022,
+    "title": "偷偷藏不住",
+    "genre": "bg",
+    "chapter": "64",
+    "sentence_idx": 23,
+    "hanlp_records": [
+      {
+        "character": "桑稚",
+        "word": "抿"
+      },
+      {
+        "character": "桑稚",
+        "word": "憋"
+      },
+      {
+        "character": "桑稚",
+        "word": "翻"
+      }
+    ],
+    "target_role": "female_lead",
+    "target_character": "桑稚"
+  },
+  {
+    "id": 1023,
+    "title": "这该死的求生欲[穿书]",
+    "genre": "bl",
+    "chapter": "217",
+    "sentence_idx": 70,
+    "hanlp_records": [
+      {
+        "character": "江落",
+        "word": "落下"
+      }
+    ],
+    "target_role": "受",
+    "target_character": "江落"
+  },
+  {
+    "id": 1024,
+    "title": "穿成校草前男友[穿书]",
+    "genre": "bl",
+    "chapter": "19",
+    "sentence_idx": 18,
+    "hanlp_records": [
+      {
+        "character": "赢骄",
+        "word": "见"
+      },
+      {
+        "character": "赢骄",
+        "word": "陪"
+      }
+    ],
+    "target_role": "攻",
+    "target_character": "赢骄"
+  },
+  {
+    "id": 1025,
+    "title": "我是卷王穿越者的废物对照组",
+    "genre": "bl",
+    "chapter": "40",
+    "sentence_idx": 17,
+    "hanlp_records": [
+      {
+        "character": "谢无炽",
+        "word": "说话"
+      }
+    ],
+    "target_role": "攻",
+    "target_character": "谢无炽"
+  },
+  {
+    "id": 1026,
+    "title": "烈火浇愁",
+    "genre": "bl",
+    "chapter": "58",
+    "sentence_idx": 34,
+    "hanlp_records": [
+      {
+        "character": "宣玑",
+        "word": "呛"
+      },
+      {
+        "character": "宣玑",
+        "word": "咳"
+      },
+      {
+        "character": "宣玑",
+        "word": "死去活来"
+      }
+    ],
+    "target_role": "攻",
+    "target_character": "宣玑"
+  },
+  {
+    "id": 1027,
+    "title": "你是迟来的欢喜",
+    "genre": "bg",
+    "chapter": "64",
+    "sentence_idx": 94,
+    "hanlp_records": [
+      {
+        "character": "阮喻",
+        "word": "撑"
+      },
+      {
+        "character": "阮喻",
+        "word": "扶"
+      },
+      {
+        "character": "阮喻",
+        "word": "呕"
+      },
+      {
+        "character": "阮喻",
+        "word": "呕"
+      },
+      {
+        "character": "阮喻",
+        "word": "说"
+      }
+    ],
+    "target_role": "female_lead",
+    "target_character": "阮喻"
+  },
+  {
+    "id": 1028,
+    "title": "病名为你",
+    "genre": "bg",
+    "chapter": "10",
+    "sentence_idx": 24,
+    "hanlp_records": [
+      {
+        "character": "江妄",
+        "word": "勾起"
+      }
+    ],
+    "target_role": "male_lead",
+    "target_character": "江妄"
+  },
+  {
+    "id": 1029,
+    "title": "两A相逢必有一O",
+    "genre": "bl",
+    "chapter": "36",
+    "sentence_idx": 4,
+    "hanlp_records": [
+      {
+        "character": "柏淮",
+        "word": "放到"
+      },
+      {
+        "character": "简松意",
+        "word": "上前"
+      },
+      {
+        "character": "简松意",
+        "word": "摁住"
+      }
+    ],
+    "target_role": "受",
+    "target_character": "简松意"
+  },
+  {
+    "id": 1030,
+    "title": "你的雪人能活多久",
+    "genre": "bl",
+    "chapter": "43",
+    "sentence_idx": 1,
+    "hanlp_records": [
+      {
+        "character": "傅让夷",
+        "word": "找"
+      },
+      {
+        "character": "傅让夷",
+        "word": "找到"
+      }
+    ],
+    "target_role": "攻",
+    "target_character": "傅让夷"
+  },
+  {
+    "id": 1031,
+    "title": "奶油味暗恋",
+    "genre": "bg",
+    "chapter": "2",
+    "sentence_idx": 113,
+    "hanlp_records": [
+      {
+        "character": "许放",
+        "word": "啧"
+      },
+      {
+        "character": "许放",
+        "word": "道"
+      }
+    ],
+    "target_role": "male_lead",
+    "target_character": "许放"
+  },
+  {
+    "id": 1032,
+    "title": "薄雾［无限］",
+    "genre": "bl",
+    "chapter": "0",
+    "sentence_idx": 18,
+    "hanlp_records": [
+      {
+        "character": "季雨时",
+        "word": "身穿"
+      },
+      {
+        "character": "季雨时",
+        "word": "背"
+      }
+    ],
+    "target_role": "受",
+    "target_character": "季雨时"
+  },
+  {
+    "id": 1033,
+    "title": "穿进赛博游戏后干掉BOSS成功上位",
+    "genre": "bg",
+    "chapter": "196",
+    "sentence_idx": 24,
+    "hanlp_records": [
+      {
+        "character": "亚当",
+        "word": "说"
+      }
+    ],
+    "target_role": "male_lead",
+    "target_character": "亚当"
+  },
+  {
+    "id": 1034,
+    "title": "一级律师[星际]",
+    "genre": "bl",
+    "chapter": "142",
+    "sentence_idx": 5,
+    "hanlp_records": [
+      {
+        "character": "燕绥之",
+        "word": "清楚"
+      }
+    ],
+    "target_role": "受",
+    "target_character": "燕绥之"
+  },
+  {
+    "id": 1035,
+    "title": "暗格里的秘密",
+    "genre": "bg",
+    "chapter": "86",
+    "sentence_idx": 69,
+    "hanlp_records": [
+      {
+        "character": "周斯越",
+        "word": "惊醒"
+      },
+      {
+        "character": "周斯越",
+        "word": "坐"
+      },
+      {
+        "character": "周斯越",
+        "word": "看"
+      },
+      {
+        "character": "周斯越",
+        "word": "发呆"
+      }
+    ],
+    "target_role": "male_lead",
+    "target_character": "周斯越"
+  },
+  {
+    "id": 1036,
+    "title": "别来无恙",
+    "genre": "bl",
+    "chapter": "45",
+    "sentence_idx": 55,
+    "hanlp_records": [
+      {
+        "character": "庄凡心",
+        "word": "挤走"
+      },
+      {
+        "character": "庄凡心",
+        "word": "抱腿"
+      }
+    ],
+    "target_role": "受",
+    "target_character": "庄凡心"
+  },
+  {
+    "id": 1037,
+    "title": "老婆粉了解一下[娱乐圈]",
+    "genre": "bg",
+    "chapter": "89",
+    "sentence_idx": 115,
+    "hanlp_records": [
+      {
+        "character": "方白",
+        "word": "领"
+      },
+      {
+        "character": "方白",
+        "word": "过来"
+      },
+      {
+        "character": "方白",
+        "word": "说"
+      },
+      {
+        "character": "乔粉",
+        "word": "看见"
+      },
+      {
+        "character": "霍希",
+        "word": "买"
+      },
+      {
+        "character": "盛乔",
+        "word": "签完"
+      }
+    ],
+    "target_role": "male_lead",
+    "target_character": "霍希"
+  },
+  {
+    "id": 1038,
+    "title": "长风渡",
+    "genre": "bg",
+    "chapter": "122",
+    "sentence_idx": 88,
+    "hanlp_records": [
+      {
+        "character": "柳玉茹",
+        "word": "看"
+      },
+      {
+        "character": "洛子商",
+        "word": "站"
+      }
+    ],
+    "target_role": "female_lead",
+    "target_character": "柳玉茹"
+  },
+  {
+    "id": 1039,
+    "title": "荣光[电竞]",
+    "genre": "bl",
+    "chapter": "0",
+    "sentence_idx": 3,
+    "hanlp_records": [
+      {
+        "character": "卫骁",
+        "word": "闷哼"
+      }
+    ],
+    "target_role": "受",
+    "target_character": "卫骁"
+  },
+  {
+    "id": 1040,
+    "title": "陷入我们的热恋",
+    "genre": "bg",
+    "chapter": "60",
+    "sentence_idx": 7,
+    "hanlp_records": [
+      {
+        "character": "陈路周",
+        "word": "说话"
+      },
+      {
+        "character": "陈路周",
+        "word": "混"
+      },
+      {
+        "character": "陈路周",
+        "word": "刻"
+      },
+      {
+        "character": "陈路周",
+        "word": "耍"
+      },
+      {
+        "character": "陈路周",
+        "word": "留情面"
+      },
+      {
+        "character": "谷妍",
+        "word": "觉得"
+      }
+    ],
+    "target_role": "male_lead",
+    "target_character": "陈路周"
+  },
+  {
+    "id": 1041,
+    "title": "人渣反派自救系统",
+    "genre": "bl",
+    "chapter": "57",
+    "sentence_idx": 190,
+    "hanlp_records": [
+      {
+        "character": "洛冰河",
+        "word": "支撑"
+      }
+    ],
+    "target_role": "攻",
+    "target_character": "洛冰河"
+  },
+  {
+    "id": 1042,
+    "title": "第二十八年春",
+    "genre": "bg",
+    "chapter": "26",
+    "sentence_idx": 142,
+    "hanlp_records": [
+      {
+        "character": "陆怀征",
+        "word": "没"
+      }
+    ],
+    "target_role": "male_lead",
+    "target_character": "陆怀征"
+  },
+  {
+    "id": 1043,
+    "title": "你听得见",
+    "genre": "bg",
+    "chapter": "64",
+    "sentence_idx": 106,
+    "hanlp_records": [
+      {
+        "character": "林微夏",
+        "word": "走"
+      },
+      {
+        "character": "林微夏",
+        "word": "坐"
+      },
+      {
+        "character": "林微夏",
+        "word": "看"
+      }
+    ],
+    "target_role": "female_lead",
+    "target_character": "林微夏"
+  },
+  {
+    "id": 1044,
+    "title": "穿成短命白月光后，和反派HE了",
+    "genre": "bg",
+    "chapter": "0",
+    "sentence_idx": 1,
+    "hanlp_records": [
+      {
+        "character": "桑远远",
+        "word": "觉得"
+      }
+    ],
+    "target_role": "female_lead",
+    "target_character": "桑远远"
+  },
+  {
+    "id": 1045,
+    "title": "你别撒娇了",
+    "genre": "bg",
+    "chapter": "57",
+    "sentence_idx": 149,
+    "hanlp_records": [
+      {
+        "character": "常梨",
+        "word": "认"
+      }
+    ],
+    "target_role": "female_lead",
+    "target_character": "常梨"
+  },
+  {
+    "id": 1046,
+    "title": "他笑时风华正茂",
+    "genre": "bg",
+    "chapter": "0",
+    "sentence_idx": 174,
+    "hanlp_records": [
+      {
+        "character": "孟盛楠",
+        "word": "去"
+      },
+      {
+        "character": "孟盛楠",
+        "word": "拿完"
+      },
+      {
+        "character": "孟盛楠",
+        "word": "走"
+      },
+      {
+        "character": "孟盛楠",
+        "word": "下意识"
+      },
+      {
+        "character": "孟盛楠",
+        "word": "看"
+      }
+    ],
+    "target_role": "female_lead",
+    "target_character": "孟盛楠"
+  },
+  {
+    "id": 1047,
+    "title": "没有人像你",
+    "genre": "bg",
+    "chapter": "58",
+    "sentence_idx": 11,
+    "hanlp_records": [
+      {
+        "character": "阮眠",
+        "word": "依靠"
+      },
+      {
+        "character": "阮眠",
+        "word": "带起"
+      }
+    ],
+    "target_role": "female_lead",
+    "target_character": "阮眠"
+  },
+  {
+    "id": 1048,
+    "title": "除我之外，全员主角",
+    "genre": "bg",
+    "chapter": "129",
+    "sentence_idx": 65,
+    "hanlp_records": [
+      {
+        "character": "云止风",
+        "word": "道"
+      }
+    ],
+    "target_role": "male_lead",
+    "target_character": "云止风"
+  },
+  {
+    "id": 1049,
+    "title": "游戏加载中",
+    "genre": "bl",
+    "chapter": "115",
+    "sentence_idx": 107,
+    "hanlp_records": [
+      {
+        "character": "江斜",
+        "word": "靠"
+      },
+      {
+        "character": "江斜",
+        "word": "护"
+      }
+    ],
+    "target_role": "攻",
+    "target_character": "江斜"
+  },
+  {
+    "id": 1050,
+    "title": "回到仙尊少年时[穿书]",
+    "genre": "bl",
+    "chapter": "57",
+    "sentence_idx": 5,
+    "hanlp_records": [
+      {
+        "character": "谢识衣",
+        "word": "看"
+      },
+      {
+        "character": "谢识衣",
+        "word": "看"
+      }
+    ],
+    "target_role": "攻",
+    "target_character": "谢识衣"
+  },
+  {
+    "id": 1051,
+    "title": "嚣张",
+    "genre": "bl",
+    "chapter": "97",
+    "sentence_idx": 89,
+    "hanlp_records": [
+      {
+        "character": "林无隅",
+        "word": "看"
+      }
+    ],
+    "target_role": "攻",
+    "target_character": "林无隅"
+  },
+  {
+    "id": 1052,
+    "title": "女配不想让主角分手[穿书]",
+    "genre": "bg",
+    "chapter": "53",
+    "sentence_idx": 67,
+    "hanlp_records": [
+      {
+        "character": "沈挽情",
+        "word": "看到"
+      },
+      {
+        "character": "玄鸟",
+        "word": "一清二楚"
+      }
+    ],
+    "target_role": "female_lead",
+    "target_character": "沈挽情"
+  },
+  {
+    "id": 1053,
+    "title": "黎明前他会归来",
+    "genre": "bg",
+    "chapter": "61",
+    "sentence_idx": 113,
+    "hanlp_records": [
+      {
+        "character": "裴川",
+        "word": "提供"
+      }
+    ],
+    "target_role": "male_lead",
+    "target_character": "裴川"
+  },
+  {
+    "id": 1054,
+    "title": "残疾战神嫁我为妾后",
+    "genre": "bl",
+    "chapter": "115",
+    "sentence_idx": 29,
+    "hanlp_records": [
+      {
+        "character": "霍无咎",
+        "word": "顿"
+      },
+      {
+        "character": "霍无咎",
+        "word": "抬起"
+      },
+      {
+        "character": "霍无咎",
+        "word": "来"
+      },
+      {
+        "character": "霍无咎",
+        "word": "亲"
+      }
+    ],
+    "target_role": "攻",
+    "target_character": "霍无咎"
+  },
+  {
+    "id": 1055,
+    "title": "我的新郎逃婚了",
+    "genre": "bg",
+    "chapter": "40",
+    "sentence_idx": 119,
+    "hanlp_records": [
+      {
+        "character": "阮芷音",
+        "word": "撇眉"
+      }
+    ],
+    "target_role": "female_lead",
+    "target_character": "阮芷音"
+  },
+  {
+    "id": 1056,
+    "title": "全球进化后我站在食物链顶端",
+    "genre": "bl",
+    "chapter": "128",
+    "sentence_idx": 89,
+    "hanlp_records": [
+      {
+        "character": "陆言",
+        "word": "思考"
+      },
+      {
+        "character": "陆言",
+        "word": "跟"
+      }
+    ],
+    "target_role": "受",
+    "target_character": "陆言"
+  },
+  {
+    "id": 1057,
+    "title": "我只喜欢你的人设[娱乐圈]",
+    "genre": "bl",
+    "chapter": "27",
+    "sentence_idx": 93,
+    "hanlp_records": [
+      {
+        "character": "周自珩",
+        "word": "睁开"
+      },
+      {
+        "character": "周自珩",
+        "word": "迷"
+      },
+      {
+        "character": "周自珩",
+        "word": "皱"
+      }
+    ],
+    "target_role": "攻",
+    "target_character": "周自珩"
+  },
+  {
+    "id": 1058,
+    "title": "情敌每天都在变美[穿书]",
+    "genre": "bl",
+    "chapter": "73",
+    "sentence_idx": 57,
+    "hanlp_records": [
+      {
+        "character": "沈金台",
+        "word": "剪"
+      }
+    ],
+    "target_role": "受",
+    "target_character": "沈金台"
+  },
+  {
+    "id": 1059,
+    "title": "你再躲试试",
+    "genre": "bl",
+    "chapter": "28",
+    "sentence_idx": 10,
+    "hanlp_records": [
+      {
+        "character": "叶遥",
+        "word": "打量"
+      }
+    ],
+    "target_role": "受",
+    "target_character": "叶遥"
+  },
+  {
+    "id": 1060,
+    "title": "顶流夫妇有点甜",
+    "genre": "bg",
+    "chapter": "87",
+    "sentence_idx": 120,
+    "hanlp_records": [
+      {
+        "character": "温荔",
+        "word": "踮起"
+      },
+      {
+        "character": "温荔",
+        "word": "捧"
+      },
+      {
+        "character": "温荔",
+        "word": "摁"
+      },
+      {
+        "character": "温荔",
+        "word": "贴"
+      },
+      {
+        "character": "温荔",
+        "word": "堵住"
+      },
+      {
+        "character": "宋砚",
+        "word": "说话"
+      }
+    ],
+    "target_role": "male_lead",
+    "target_character": "宋砚"
+  },
+  {
+    "id": 1061,
+    "title": "我靠美颜稳住天下",
+    "genre": "bl",
+    "chapter": "19",
+    "sentence_idx": 54,
+    "hanlp_records": [
+      {
+        "character": "薛远",
+        "word": "守"
+      },
+      {
+        "character": "薛远",
+        "word": "看"
+      }
+    ],
+    "target_role": "攻",
+    "target_character": "薛远"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "周窈": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "周窈",
+      "周麻的小女儿",
+      "幺幺",
+      "幺幺姐姐"
+    ]
+  },
+  "陈许泽": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "十三",
+      "许泽",
+      "许泽哥",
+      "许泽哥哥",
+      "陈许泽"
+    ]
+  }
+}

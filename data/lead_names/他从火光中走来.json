@@ -1,0 +1,35 @@
+{
+  "南初": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "南初",
+      "南初姐姐",
+      "妹子",
+      "小丫头",
+      "小南初",
+      "小姑娘"
+    ]
+  },
+  "林陆骁": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "小陆",
+      "林指导",
+      "林教官",
+      "林队",
+      "林队长",
+      "林陆骁",
+      "陆骁",
+      "骁哥",
+      "骁爷"
+    ]
+  }
+}

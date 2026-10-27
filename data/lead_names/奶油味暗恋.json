@@ -1,0 +1,25 @@
+{
+  "林兮迟": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "林兮迟"
+    ]
+  },
+  "许放": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "屁大人",
+      "屁屁",
+      "许放",
+      "许放哥"
+    ]
+  }
+}

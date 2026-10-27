@@ -1,0 +1,296 @@
+{
+  "祝宁": {
+    "aliases": [
+      "狞猫",
+      "祝小姐"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "女"
+  },
+  "老杨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "机械母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "黎欣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小园": {
+    "aliases": [
+      "姜月"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "庄临": {
+    "aliases": [
+      "庄助"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍文溪": {
+    "aliases": [
+      "组长",
+      "霍组长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "初代机": {
+    "aliases": [
+      "初代",
+      "初代祝宁"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "普罗米修斯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "宣情": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "初灵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "曹玮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "付医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐萌": {
+    "aliases": [
+      "队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋知章": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "叶飞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈星乔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林晓风": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "祝遥": {
+    "aliases": [
+      "祝教授"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "柳柳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "山猫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大橘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "程莫非": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢家祖": {
+    "aliases": [
+      "谢部长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小天使": {
+    "aliases": [
+      "小机器人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "垃宝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "白澄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "裴书": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘年年": {
+    "aliases": [
+      "年年"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陆尧": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "安诗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李念川": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "张教练": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "列维": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "0056号": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "戚雪柳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "杜一琦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "兰姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小武": {
+    "aliases": [
+      "小男孩儿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "立峰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老赵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "楚清": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "刘瑜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "霍怀璎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陆鸢": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "苏何": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦云": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "三号机": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "安池": {
+    "aliases": [
+      "缅因"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小女孩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许梅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "鱼人": {
+    "aliases": [
+      "污染物"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "高自剑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

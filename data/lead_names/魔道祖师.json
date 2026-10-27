@@ -1,0 +1,36 @@
+{
+  "蓝忘机": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "含光君",
+      "大白菜",
+      "汪叽",
+      "蓝二公子",
+      "蓝二哥哥",
+      "蓝忘机"
+    ]
+  },
+  "魏无羡": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [
+      "魏婴"
+    ],
+    "names": [
+      "wifi",
+      "夷陵老祖",
+      "混小子",
+      "疯子",
+      "纸人羡",
+      "莫前辈",
+      "魏婴",
+      "魏无羡"
+    ]
+  }
+}

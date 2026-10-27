@@ -1,0 +1,165 @@
+{
+  "林折夏": {
+    "aliases": [
+      "夏哥",
+      "小林",
+      "胆小鬼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "迟曜": {
+    "aliases": [
+      "cy",
+      "哥哥",
+      "大哥",
+      "少年",
+      "曜哥",
+      "猫猫头",
+      "男朋友",
+      "迟某",
+      "迟狗"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林荷": {
+    "aliases": [
+      "妈",
+      "小荷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "魏叔": {
+    "aliases": [
+      "魏叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何阳": {
+    "aliases": [
+      "兄弟",
+      "大壮"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "魏平": {
+    "aliases": [
+      "魏叔",
+      "魏叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王爷爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈琳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "迟父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "迟母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "唐书萱": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老刘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐庭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈珊珊": {
+    "aliases": [
+      "sss"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老徐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "迟寒山": {
+    "aliases": [
+      "叔叔",
+      "迟叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Daniel": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "方槐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蓝小雪": {
+    "aliases": [
+      "小雪"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦蕾": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "门卫大爷": {
+    "aliases": [
+      "大爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林折夏的妈妈": {
+    "aliases": [
+      "我妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "魏叔叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白琴": {
+    "aliases": [
+      "阿姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

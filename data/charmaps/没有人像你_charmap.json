@@ -1,0 +1,280 @@
+{
+  "阮眠": {
+    "aliases": [
+      "眠眠",
+      "软绵绵",
+      "阮医生",
+      "阮老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "方如清": {
+    "aliases": [
+      "伯母",
+      "妈妈",
+      "母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "阮明科": {
+    "aliases": [
+      "阮眠的父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵应伟": {
+    "aliases": [
+      "赵叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵书阳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵书棠": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "段英": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李执": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈屹": {
+    "aliases": [
+      "CY",
+      "屹哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈平鸿": {
+    "aliases": [
+      "老人",
+      "陈老"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周海": {
+    "aliases": [
+      "周老师",
+      "老周"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江让": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吴严": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孟星阑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "梁熠然": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈云邈": {
+    "aliases": [
+      "沈老先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赵老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "李父": {
+    "aliases": [
+      "李叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "齐嘉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "盛欢": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "沈渝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张姨": {
+    "aliases": [
+      "阿姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈书逾": {
+    "aliases": [
+      "伯父",
+      "父亲",
+      "陈屹的父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "外公": {
+    "aliases": [
+      "老爷子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "外婆": {
+    "aliases": [
+      "老太太"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋景": {
+    "aliases": [
+      "伯母",
+      "妻子",
+      "母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "舅舅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孟甫平": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江津海": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林嘉卉": {
+    "aliases": [
+      "嘉卉",
+      "师姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "虞雾": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "何泽川": {
+    "aliases": [
+      "何同学",
+      "何总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋扬灵": {
+    "aliases": [
+      "宋医生",
+      "附院宋扬灵"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周自恒": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "杨星惢": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林立": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "周远": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周秀君": {
+    "aliases": [
+      "奶奶"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赵祺": {
+    "aliases": [
+      "赵老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋淮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵叔叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林川": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

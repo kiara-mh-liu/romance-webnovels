@@ -1,0 +1,28 @@
+{
+  "景辞": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "宝贝儿",
+      "小景",
+      "景神",
+      "景辞",
+      "辞哥"
+    ]
+  },
+  "赢骄": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "主角攻",
+      "赢骄",
+      "骄哥"
+    ]
+  }
+}

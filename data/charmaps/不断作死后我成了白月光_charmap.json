@@ -1,0 +1,343 @@
+{
+  "宁宁": {
+    "aliases": [
+      "宁宁姑娘",
+      "宁宁师妹",
+      "宁小道友",
+      "宁道长",
+      "小师妹",
+      "小师姐",
+      "师姐"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "女"
+  },
+  "裴寂": {
+    "aliases": [
+      "裴公子",
+      "裴小寂",
+      "裴师弟",
+      "裴道长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "承影": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "林浔": {
+    "aliases": [
+      "小师弟",
+      "小白龙",
+      "小皇子",
+      "林浔道长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孟诀": {
+    "aliases": [
+      "孟道长",
+      "江妄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郑薇绮": {
+    "aliases": [
+      "大师姐",
+      "郑师姐",
+      "郑道长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "裘白霜": {
+    "aliases": [
+      "溯风仙人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贺知洲": {
+    "aliases": [
+      "小贺",
+      "贺哥哥",
+      "贺师兄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏清寒": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "玄鸟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许曳": {
+    "aliases": [
+      "许公子",
+      "许小道长",
+      "许道长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "天羡子": {
+    "aliases": [
+      "天羡师叔",
+      "天羡长老",
+      "师尊",
+      "真霄剑尊"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "曲妃卿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "浩然门长老": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "万剑宗红裙女修": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "何效臣": {
+    "aliases": [
+      "何掌门",
+      "流明山掌门人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "万剑宗六师兄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "万剑宗四师姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小师妹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "系统": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "陈钊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "云端月": {
+    "aliases": [
+      "云师姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "石中灵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "白晔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "宋悠然": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "真霄剑尊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "容辞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "骆元明": {
+    "aliases": [
+      "城主",
+      "鸾城城主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鸾娘": {
+    "aliases": [
+      "城主夫人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "明空": {
+    "aliases": [
+      "明空小师傅"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江肆": {
+    "aliases": [
+      "天羡长老",
+      "少城主",
+      "师尊",
+      "迦兰城少城主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李忘生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "柳萤": {
+    "aliases": [
+      "柳姑娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "乔颜": {
+    "aliases": [
+      "乔姑娘",
+      "小狐狸",
+      "狐族少女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "祁寒": {
+    "aliases": [
+      "魔君"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "叶宗衡": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "真宵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "林浅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "纪云开": {
+    "aliases": [
+      "纪掌门"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小昭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "琴娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "浩然门掌门人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "晏清": {
+    "aliases": [
+      "晏清公子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "娘亲": {
+    "aliases": [
+      "母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "爹爹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "明净": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈露白": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "卖画的奶奶": {
+    "aliases": [
+      "老妪"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "阿卉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "悟静": {
+    "aliases": [
+      "小僧",
+      "小师傅"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢逾": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "永归小师傅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周倚眉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

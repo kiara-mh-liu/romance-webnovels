@@ -1,0 +1,332 @@
+{
+  "闻天和": {
+    "aliases": [
+      "天和",
+      "小闻总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "闻天岳": {
+    "aliases": [
+      "二哥",
+      "兄长",
+      "哥哥",
+      "天岳",
+      "天岳哥",
+      "闻总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小刘": {
+    "aliases": [
+      "司机"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "财务总监": {
+    "aliases": [
+      "Mecy",
+      "梅西梅总监"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "副总": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "总助": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "信贷经理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "支行行长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "投资人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "猫熊基金负责人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "康莱德基金负责人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "天和": {
+    "aliases": [
+      "二老板",
+      "宝宝",
+      "小裁缝",
+      "弟弟",
+      "闻天和"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "佟凯": {
+    "aliases": [
+      "佟",
+      "佟总",
+      "小凯",
+      "巴尔扎克"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "关越": {
+    "aliases": [
+      "关",
+      "关总",
+      "大老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "普罗": {
+    "aliases": [
+      "普罗米修斯"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "江子蹇": {
+    "aliases": [
+      "子蹇",
+      "江总",
+      "江英俊"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "方姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小金": {
+    "aliases": [
+      "金刚鹦鹉"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "天衡": {
+    "aliases": [
+      "闻天衡"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "天岳": {
+    "aliases": [
+      "二哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "面摊老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老板娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "Prometheus": {
+    "aliases": [
+      "P3",
+      "Pt3.0",
+      "普罗"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "闻元恺": {
+    "aliases": [
+      "父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "关正平": {
+    "aliases": [
+      "关叔叔",
+      "关正平叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吴舜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江潮生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白律师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "小周": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "马里奥": {
+    "aliases": [
+      "马总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "前台妹妹": {
+    "aliases": [
+      "前台"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "记者": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "记者助理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "Andy": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "小K": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "肖琴": {
+    "aliases": [
+      "肖总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "Johnny": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老埃德加": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梅西": {
+    "aliases": [
+      "财务长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "廖珊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "冯嵩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "洛奇": {
+    "aliases": [
+      "主管"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女教练": {
+    "aliases": [
+      "教练"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "爵磊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Gery": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张秋": {
+    "aliases": [
+      "秋姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "天和的大哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "闻天衡": {
+    "aliases": [
+      "大哥",
+      "天衡"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "学长": {
+    "aliases": [
+      "社长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "佟蔷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "埃德加": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "司徒静": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

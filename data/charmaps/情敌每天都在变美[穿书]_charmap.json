@@ -1,0 +1,296 @@
+{
+  "沈金台": {
+    "aliases": [
+      "哥哥",
+      "头花",
+      "小金",
+      "星光美人",
+      "李叙",
+      "沈先生",
+      "沈头花",
+      "沈金台先生",
+      "金台",
+      "金哥",
+      "钮祜禄金台"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "小爱": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "阎秋池": {
+    "aliases": [
+      "男主",
+      "财团太子爷",
+      "阎太子",
+      "阎总",
+      "阎牌坊"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白清泉": {
+    "aliases": [
+      "周璟",
+      "小白花",
+      "清泉",
+      "男主",
+      "白月光"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李美兰": {
+    "aliases": [
+      "兰姐",
+      "姐",
+      "经纪人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "沈小妹": {
+    "aliases": [
+      "小妹"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "柳琦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "阎太太": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小糖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "孙四海": {
+    "aliases": [
+      "孙导"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "威哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "萧扬": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "仇红": {
+    "aliases": [
+      "仇红导演"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蔡骏": {
+    "aliases": [
+      "影帝蔡骏",
+      "蔡老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "季风行": {
+    "aliases": [
+      "季总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郑思齐": {
+    "aliases": [
+      "太子殿下",
+      "太子瑛",
+      "思齐",
+      "郑思齐先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨李枝": {
+    "aliases": [
+      "娘娘",
+      "贺兰璧"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "袁薇薇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "阎铁峰": {
+    "aliases": [
+      "老阎"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵家二公子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋琛琛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张太太": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "阎耀轩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "单城": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孙导": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郭伟民": {
+    "aliases": [
+      "导演",
+      "总导演"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张奋": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王思怡": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "唐冶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "太子周瑛": {
+    "aliases": [
+      "太子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "文姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "高桥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨柳枝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林旭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郭瑞": {
+    "aliases": [
+      "郭导"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋微": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "刘会": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李叙": {
+    "aliases": [
+      "阿叙"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周璟": {
+    "aliases": [
+      "殿下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贺兰璧": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周瑛": {
+    "aliases": [
+      "太子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何在纯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陈放": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张总": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小齐": {
+    "aliases": [
+      "粉头小齐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

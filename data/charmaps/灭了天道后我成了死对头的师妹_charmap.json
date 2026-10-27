@@ -1,0 +1,398 @@
+{
+  "越良泽": {
+    "aliases": [
+      "丹水真君",
+      "小阿爹",
+      "越良",
+      "阿泽"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "铃萝": {
+    "aliases": [
+      "白狐"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "女"
+  },
+  "风天耀": {
+    "aliases": [
+      "阿耀",
+      "风少主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "子修": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "楚异": {
+    "aliases": [
+      "大师兄",
+      "小异",
+      "师兄",
+      "师哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "玉沧": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白骨魔": {
+    "aliases": [
+      "二十六魔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋圆圆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "左白": {
+    "aliases": [
+      "剑修至尊",
+      "左白真君",
+      "师尊",
+      "阿姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "风掌门": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "风云鸿": {
+    "aliases": [
+      "雪河的掌门人",
+      "风家尊者",
+      "风掌门"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "风夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "徐慎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "常霏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "琴鸢": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "于休": {
+    "aliases": [
+      "二师兄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "范堂主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秀满": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "洪茂": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "戒律堂管事": {
+    "aliases": [
+      "戒律堂的管事弟子",
+      "管事师兄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "殷文": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蛇妖": {
+    "aliases": [
+      "小二"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿楚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "琮秀": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "素商": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈师兄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "玉芝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "锦苑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "容弦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "大长老": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宗主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "方灿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "齐祥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦月": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "姜妙": {
+    "aliases": [
+      "月宫宫主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "慕须京": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "詹容": {
+    "aliases": [
+      "詹容师兄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "风堂主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "二掌教": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "崔火乌": {
+    "aliases": [
+      "岐山少主",
+      "崔少主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "云守息": {
+    "aliases": [
+      "三掌门",
+      "叄息真君",
+      "师父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "太初掌教": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "木河": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白藏": {
+    "aliases": [
+      "师哥",
+      "白藏真君"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "崔狩": {
+    "aliases": [
+      "岐山之主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "田蓉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "红姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "大狸猫": {
+    "aliases": [
+      "恩主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "四愁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "甘卯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "甘婷": {
+    "aliases": [
+      "郡主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "师父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "师兄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "左白真君": {
+    "aliases": [
+      "左白"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "喜婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "新郎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "新娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "姜俊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "丹水": {
+    "aliases": [
+      "丹水真君"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "怪慈仙首": {
+    "aliases": [
+      "师尊"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "长嬴": {
+    "aliases": [
+      "二师哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大师哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "三师哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "怪慈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "白狐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "巫旭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "岁雾": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

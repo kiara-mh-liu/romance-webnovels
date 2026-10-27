@@ -1,0 +1,33 @@
+{
+  "丁羡": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "丁羡",
+      "丁羡姐姐",
+      "丁老师",
+      "小师妹",
+      "羡羡"
+    ]
+  },
+  "周斯越": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "z师兄",
+      "周少爷",
+      "周师兄",
+      "周斯越",
+      "学长",
+      "斯越",
+      "老大",
+      "阿越"
+    ]
+  }
+}

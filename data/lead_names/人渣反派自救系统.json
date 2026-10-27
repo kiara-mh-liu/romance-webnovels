@@ -1,0 +1,30 @@
+{
+  "沈清秋": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "师尊",
+      "沈仙师",
+      "沈峰主",
+      "沈清秋",
+      "清秋师弟",
+      "绝世黄瓜"
+    ]
+  },
+  "洛冰河": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "冰河",
+      "洛冰河",
+      "混世魔王",
+      "阿洛"
+    ]
+  }
+}

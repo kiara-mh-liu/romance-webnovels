@@ -1,0 +1,229 @@
+{
+  "许知喃": {
+    "aliases": [
+      "刺槐少女",
+      "喃喃",
+      "姑娘",
+      "小姐姐",
+      "师傅",
+      "平川之光",
+      "阿喃"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林清野": {
+    "aliases": [
+      "小少爷",
+      "林大佬",
+      "林少爷",
+      "清野",
+      "清野哥",
+      "这小子",
+      "野哥",
+      "队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵茜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦棠": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "范历": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阮圆圆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "依依": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "季烟": {
+    "aliases": [
+      "贝斯手季烟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "关池": {
+    "aliases": [
+      "阿池",
+      "鼓手关池"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "十四": {
+    "aliases": [
+      "键盘手十四"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐振凡": {
+    "aliases": [
+      "振凡哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姜月": {
+    "aliases": [
+      "月月"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宿管阿姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈黎明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "路西河": {
+    "aliases": [
+      "路大哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "魏靖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈琳琳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林冠承": {
+    "aliases": [
+      "林总",
+      "爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "方侯宇": {
+    "aliases": [
+      "方叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许元汶": {
+    "aliases": [
+      "元汶",
+      "我爸爸",
+      "父亲",
+      "爸爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏遣": {
+    "aliases": [
+      "叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王启": {
+    "aliases": [
+      "王叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢安": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "老神棍": {
+    "aliases": [
+      "神棍",
+      "阿婆"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李焰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "傅雪茗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "时衡": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "司机": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卖菜阿姨": {
+    "aliases": [
+      "大妈",
+      "阿姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "谢敬": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "酒吧老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐教授": {
+    "aliases": [
+      "老徐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "校长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "寂白": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "寂小白",
+      "寂白",
+      "寂白小姐",
+      "小白姐",
+      "白白"
+    ]
+  },
+  "谢随": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "少年",
+      "爸爸",
+      "老爸",
+      "谢sui哥",
+      "谢随",
+      "随哥"
+    ]
+  }
+}

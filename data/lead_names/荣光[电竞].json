@@ -1,0 +1,49 @@
+{
+  "卫骁": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "FTW.Quiet",
+      "Queit",
+      "Quiet",
+      "仙贼",
+      "卫小小",
+      "卫小小甜心",
+      "卫小畜生",
+      "卫小疯",
+      "卫浪浪",
+      "卫骁",
+      "卫骁骁",
+      "双标卫",
+      "小疯子",
+      "老卫",
+      "花蝴蝶",
+      "骁哥",
+      "骁骁"
+    ]
+  },
+  "陆封": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [
+      "Close"
+    ],
+    "names": [
+      "Close",
+      "LU",
+      "Lu",
+      "大醋王",
+      "大魔王",
+      "小Close",
+      "队长",
+      "陆封",
+      "陆神",
+      "陆队"
+    ]
+  }
+}

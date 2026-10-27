@@ -1,0 +1,243 @@
+{
+  "绑匪": {
+    "aliases": [
+      "老大"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "同伴": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢池": {
+    "aliases": [
+      "小池",
+      "小谢池",
+      "崽崽",
+      "池",
+      "池池",
+      "谢哥",
+      "谢星阑"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女up主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "蒋桦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢星阑": {
+    "aliases": [
+      "他哥",
+      "副人格",
+      "哥",
+      "大哥",
+      "星星",
+      "星阑"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宿清": {
+    "aliases": [
+      "宿宿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈逸": {
+    "aliases": [
+      "影帝",
+      "沈逸爸爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纪星辰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "成洲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "任泽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "严镜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆闻": {
+    "aliases": [
+      "陆憨憨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "叶笑笑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "易和颂": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢扬": {
+    "aliases": [
+      "鬼谢扬"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "原野": {
+    "aliases": [
+      "原哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老人": {
+    "aliases": [
+      "老头"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鬼谢扬": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鬼谢池": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鬼何啸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "侍女": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老太婆": {
+    "aliases": [
+      "老妇人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "江朔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谷羽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢秋颖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "梁雯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郑栾": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梁真": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老妇人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "女巫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "僵尸": {
+    "aliases": [
+      "boss僵尸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "莲溪道长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周炆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "男婴": {
+    "aliases": [
+      "小鬼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "游景": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵锦华": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "胖厨师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "夏遥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "马恒": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姐姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

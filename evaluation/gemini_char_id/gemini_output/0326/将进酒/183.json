@@ -1,0 +1,129 @@
+{
+  "characters": [
+    {
+      "canonical_name": "罗牧",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "姚温玉",
+      "gender": "男",
+      "aliases": [
+        "姚元琢",
+        "元琢"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "乔天涯",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "梅老",
+      "gender": "男",
+      "aliases": [
+        "琴州梅老"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "孔岭",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "李剑霆",
+      "gender": "未知",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "薛修卓",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "江青山",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "潘蔺",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "海良宜",
+      "gender": "男",
+      "aliases": [
+        "海阁老"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "齐惠连",
+      "gender": "男",
+      "aliases": [
+        "齐太傅"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "费盛",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "沈泽川",
+      "gender": "男",
+      "aliases": [
+        "府君"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "高仲雄",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "萧驰野",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "太后",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "韩丞",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "海日古",
+      "gender": "未知",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "澹台虎",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    }
+  ]
+}

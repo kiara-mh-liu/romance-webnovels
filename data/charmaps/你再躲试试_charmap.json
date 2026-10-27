@@ -1,0 +1,94 @@
+{
+  "叶遥": {
+    "aliases": [
+      "叶同学",
+      "叶哥",
+      "叶子",
+      "小叶",
+      "遥遥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆寻": {
+    "aliases": [
+      "小陆",
+      "陆哥",
+      "陆大厨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "清秀男生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小胖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "文柯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "叶遥爸爸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "出租车师傅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王阿姨": {
+    "aliases": [
+      "王女士"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "王学": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆爷爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "严星": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "班长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "唐染": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "唐染",
+      "唐染妹妹",
+      "女孩",
+      "小姑娘",
+      "小小姐",
+      "小染",
+      "染染"
+    ]
+  },
+  "骆湛": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "小少爷",
+      "少爷",
+      "湛哥",
+      "男神",
+      "祖宗",
+      "许愿池",
+      "队长",
+      "骆小少爷",
+      "骆湛"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "杨昭": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "小昭",
+      "杨昭"
+    ]
+  },
+  "陈铭生": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "江名",
+      "阿名",
+      "陈铭生"
+    ]
+  }
+}

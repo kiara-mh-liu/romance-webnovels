@@ -1,0 +1,24 @@
+{
+  "孟盛楠": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "孟盛楠",
+      "楠楠"
+    ]
+  },
+  "池铮": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "哥哥",
+      "池铮"
+    ]
+  }
+}

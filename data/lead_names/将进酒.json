@@ -1,0 +1,34 @@
+{
+  "沈泽川": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "兰舟",
+      "君王",
+      "川儿",
+      "府君",
+      "沈兰舟",
+      "沈泽川"
+    ]
+  },
+  "萧驰野": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "侯爷",
+      "头狼",
+      "狼王",
+      "萧二公子",
+      "萧家人",
+      "萧策安",
+      "萧驰野",
+      "阿野"
+    ]
+  }
+}

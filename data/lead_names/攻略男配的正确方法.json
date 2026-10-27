@@ -1,0 +1,33 @@
+{
+  "李弱水": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "宿主",
+      "新娘",
+      "李弱水"
+    ]
+  },
+  "路之遥": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "小疯子",
+      "小路",
+      "男配",
+      "白衣公子",
+      "白衣男子",
+      "盲眼公子",
+      "盲眼男子",
+      "路之遥",
+      "路兄",
+      "路公子"
+    ]
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "韩渊": {
+    "aliases": [
+      "小师弟",
+      "小渊",
+      "韩马猴",
+      "魔龙",
+      "黑龙"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卞旭": {
+    "aliases": [
+      "玄武堂主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "唐轸": {
+    "aliases": [
+      "唐兄",
+      "唐先生",
+      "唐前辈",
+      "唐某",
+      "唐真人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李筠": {
+    "aliases": [
+      "二师兄",
+      "二师弟",
+      "后师兄",
+      "姓李的瘪三"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "水坑": {
+    "aliases": [
+      "大姑娘",
+      "姑娘",
+      "小师妹",
+      "小雀儿",
+      "彤鹤",
+      "水坑鸟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "游梁": {
+    "aliases": [
+      "剑修"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "严争鸣": {
+    "aliases": [
+      "严少爷",
+      "严掌门",
+      "公子",
+      "剑修",
+      "大师兄",
+      "扶摇派首徒",
+      "捞钱公子",
+      "掌门师兄",
+      "青年",
+      "首徒"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "程潜": {
+    "aliases": [
+      "二师兄",
+      "小友",
+      "小师兄",
+      "小师叔",
+      "小潜",
+      "师弟",
+      "幽潭长老",
+      "程公子",
+      "程前辈",
+      "程小友"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "童如": {
+    "aliases": [
+      "北冥君",
+      "师祖"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "六郎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "年大大": {
+    "aliases": [
+      "年明明"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "师祖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "韩木椿": {
+    "aliases": [
+      "师父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "三王爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "北冥君": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "木椿真人": {
+    "aliases": [
+      "师父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "紫鹏真人": {
+    "aliases": [
+      "紫鹏道友"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "雪青": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "大师兄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "韩潭": {
+    "aliases": [
+      "小师妹",
+      "水坑"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "顾岩雪": {
+    "aliases": [
+      "岛主",
+      "顾岛主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白嵇": {
+    "aliases": [
+      "白宫主",
+      "白老儿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周涵正": {
+    "aliases": [
+      "周大人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "唐尧": {
+    "aliases": [
+      "唐掌门"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "唐晚秋": {
+    "aliases": [
+      "唐真人",
+      "晚秋"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赭石水坑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "官差头领": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "天衍处的道士": {
+    "aliases": [
+      "修士",
+      "道人",
+      "道士"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李老板": {
+    "aliases": [
+      "管事的"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "年明明": {
+    "aliases": [
+      "年谷主",
+      "老胖子",
+      "谷主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "温雅真人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "小道童": {
+    "aliases": [
+      "童儿",
+      "道童"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赭石": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蒋鹏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐应知": {
+    "aliases": [
+      "朱雀塔主人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "店家小娘子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "马车中的年轻人": {
+    "aliases": [
+      "纨绔",
+      "锦衣公子",
+      "青年"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "两位老者": {
+    "aliases": [
+      "元神老者",
+      "老修士",
+      "须发皆白的老者"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "庄南西": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾岛主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "大长老": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨德成": {
+    "aliases": [
+      "杨长老",
+      "玄武堂大长老"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白虎山庄长老": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吴长天": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鸟妖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "妖王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "妖后": {
+    "aliases": [
+      "红云"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

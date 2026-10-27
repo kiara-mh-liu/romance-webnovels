@@ -1,0 +1,25 @@
+{
+  "徐正清": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "徐正清",
+      "水到渠正",
+      "班长"
+    ]
+  },
+  "简幸": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "幸幸",
+      "简幸"
+    ]
+  }
+}

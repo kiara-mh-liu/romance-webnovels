@@ -1,0 +1,34 @@
+{
+  "characters": [
+    {
+      "canonical_name": "孟婴宁",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "陈妄",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "陆之州",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "陆之桓",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "蒋格",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    }
+  ]
+}

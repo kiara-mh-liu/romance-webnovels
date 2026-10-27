@@ -1,0 +1,417 @@
+{
+  "柳玉茹": {
+    "aliases": [
+      "夫人",
+      "姑娘",
+      "娘子",
+      "月茹",
+      "柳夫人",
+      "柳小姐",
+      "柳老板",
+      "玉茹",
+      "顾夫人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "王大人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "说书先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾九思": {
+    "aliases": [
+      "九哥",
+      "九思",
+      "姑爷",
+      "小九思",
+      "少爷",
+      "成珏",
+      "郎君",
+      "顾侍郎",
+      "顾公子",
+      "顾大人",
+      "顾尚书",
+      "顾爱卿",
+      "顾郎"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾九思的母亲": {
+    "aliases": [
+      "女子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "王荣": {
+    "aliases": [
+      "王大人的儿子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "叶世安": {
+    "aliases": [
+      "世安",
+      "侄儿",
+      "叶大哥",
+      "叶爱卿",
+      "哥哥",
+      "小叶大人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈明": {
+    "aliases": [
+      "沈将军"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "洛子商": {
+    "aliases": [
+      "太傅",
+      "洛侍郎",
+      "洛公子",
+      "洛大人",
+      "洛太傅",
+      "洛某"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "范轩": {
+    "aliases": [
+      "天子",
+      "新帝",
+      "朕",
+      "父皇",
+      "皇帝",
+      "范大人",
+      "陛下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘行知": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江河": {
+    "aliases": [
+      "江世伯",
+      "江叔叔",
+      "舅舅"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "范玉": {
+    "aliases": [
+      "太子",
+      "殿下",
+      "玉儿",
+      "陛下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张凤祥": {
+    "aliases": [
+      "公公"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "木南": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江韶": {
+    "aliases": [
+      "江先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "廖燕礼": {
+    "aliases": [
+      "廖大人",
+      "廖尚书"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王公子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姬夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "叶韵": {
+    "aliases": [
+      "叶小姐",
+      "韵儿",
+      "韵姐儿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "望莱": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "傅宝元": {
+    "aliases": [
+      "傅大人",
+      "宝元"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦楠": {
+    "aliases": [
+      "秦刺史",
+      "秦大人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "印红": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "王厚纯": {
+    "aliases": [
+      "王善人",
+      "王老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王思远": {
+    "aliases": [
+      "永州知州",
+      "王大人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵九": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李玉昌": {
+    "aliases": [
+      "李大人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾朗华": {
+    "aliases": [
+      "公公",
+      "朗华",
+      "老爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江柔": {
+    "aliases": [
+      "夫人",
+      "婆婆",
+      "顾夫人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "苏婉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陆永": {
+    "aliases": [
+      "陆爱卿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "西凤": {
+    "aliases": [
+      "贵妃"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "杨辉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘善": {
+    "aliases": [
+      "刘公公"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "月娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周高朗": {
+    "aliases": [
+      "周大人",
+      "子清",
+      "望都留守",
+      "父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾锦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "司马南": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "韦达诚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梁王": {
+    "aliases": [
+      "王爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王善泉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨文昌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈寻": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾九思的父亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "管家": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "柳宣": {
+    "aliases": [
+      "柳老爷",
+      "老爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张月儿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "侍女": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "雪儿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦泗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王梅": {
+    "aliases": [
+      "王姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "钱三": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨主簿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "芸芸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "周烨": {
+    "aliases": [
+      "烨儿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "叶文": {
+    "aliases": [
+      "叔父",
+      "叶大人",
+      "叶御史"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李云裳": {
+    "aliases": [
+      "公主殿下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "周挽": {
+    "aliases": [
+      "周老师",
+      "嫂子",
+      "小同学",
+      "小周",
+      "小嫂子",
+      "挽挽"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陆西骁": {
+    "aliases": [
+      "阿骁",
+      "骁哥",
+      "骁爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周挽奶奶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郭湘菱": {
+    "aliases": [
+      "妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "奶奶": {
+    "aliases": [
+      "黄雪芬"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "姜彦": {
+    "aliases": [
+      "姜先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蒋帆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾梦": {
+    "aliases": [
+      "梦梦"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许怡璇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周军": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "沈岚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "黄屏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陆终岳": {
+    "aliases": [
+      "陆总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆老爷子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黄屏哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "叶叔": {
+    "aliases": [
+      "叶卓"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "季洁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "田烜跃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "主编": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "卢海": {
+    "aliases": [
+      "体育委员"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "心理医生": {
+    "aliases": [
+      "医生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

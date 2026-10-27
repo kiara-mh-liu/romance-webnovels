@@ -1,0 +1,32 @@
+{
+  "宁一宵": {
+    "role": null,
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "MsnF的创始人",
+      "Shaw",
+      "一宵",
+      "宁一宵",
+      "小宁"
+    ]
+  },
+  "苏洄": {
+    "role": null,
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "Eddy",
+      "小洄",
+      "小猫",
+      "小鸵鸟",
+      "苏先生",
+      "苏洄",
+      "苏老师"
+    ]
+  }
+}

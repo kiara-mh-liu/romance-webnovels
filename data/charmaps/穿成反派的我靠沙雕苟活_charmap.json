@@ -1,0 +1,135 @@
+{
+  "苏徊意": {
+    "aliases": [
+      "小少爷",
+      "小意",
+      "弟弟",
+      "徊意",
+      "苏助理",
+      "苏春笋"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "苏持": {
+    "aliases": [
+      "哥",
+      "大哥",
+      "老大",
+      "苏董"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏纪佟": {
+    "aliases": [
+      "爸",
+      "爸爸",
+      "纪佟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "于歆妍": {
+    "aliases": [
+      "夫人",
+      "妈",
+      "妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "苏珽": {
+    "aliases": [
+      "三哥",
+      "老三",
+      "老二",
+      "苏老三"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏简辰": {
+    "aliases": [
+      "二哥",
+      "老三",
+      "老二",
+      "苏老二"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "胡经理": {
+    "aliases": [
+      "男人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "聂亦鹄": {
+    "aliases": [
+      "聂先生",
+      "胡说"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孙河禹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周青成": {
+    "aliases": [
+      "小秦"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小秦": {
+    "aliases": [
+      "秦秘书"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纪董": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吴妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "佣人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陈部长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "林司机": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘钦凌": {
+    "aliases": [
+      "钦凌"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "刘贺成": {
+    "aliases": [
+      "刘叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

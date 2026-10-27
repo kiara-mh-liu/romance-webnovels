@@ -1,0 +1,29 @@
+{
+  "宋冉": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "冉冉",
+      "大女儿",
+      "宋冉",
+      "小冉",
+      "小宋冉",
+      "软软"
+    ]
+  },
+  "李瓒": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "李瓒",
+      "李警官",
+      "阿瓒"
+    ]
+  }
+}

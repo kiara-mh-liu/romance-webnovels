@@ -1,0 +1,31 @@
+{
+  "苏徊意": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "小少爷",
+      "小意",
+      "弟弟",
+      "徊意",
+      "苏助理",
+      "苏徊意",
+      "苏春笋"
+    ]
+  },
+  "苏持": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "大哥",
+      "老大",
+      "苏持",
+      "苏董"
+    ]
+  }
+}

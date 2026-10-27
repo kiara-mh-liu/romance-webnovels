@@ -1,0 +1,354 @@
+{
+  "南乙": {
+    "aliases": [
+      "南乙哥哥",
+      "学弟",
+      "小乙",
+      "小乙老师",
+      "小幽灵",
+      "恒刻贝斯手南乙",
+      "我的宝宝",
+      "我的男朋友",
+      "我的贝斯手"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "迟之阳": {
+    "aliases": [
+      "小阳",
+      "恒刻鼓手迟之阳"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦一隅": {
+    "aliases": [
+      "qyy",
+      "一隅",
+      "小鱼",
+      "小鱼老师",
+      "恒刻主唱秦一隅",
+      "秦小少爷",
+      "老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林逸青": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈善弘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "严霁": {
+    "aliases": [
+      "严老师",
+      "恒刻键盘手",
+      "洁癖工作狂"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "汪琦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿丘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蒋正": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "祁默": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李不言": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张子杰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈韫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "薛愉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "蒋甜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "外婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "舅舅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "艾桑": {
+    "aliases": [
+      "小男孩儿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "玉尼": {
+    "aliases": [
+      "玉尼老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李纾": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Uka": {
+    "aliases": [
+      "微笑哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "程澄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沙马赤尔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王承": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小留": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿满": {
+    "aliases": [
+      "小满"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王亮": {
+    "aliases": [
+      "亮哥",
+      "老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周淮": {
+    "aliases": [
+      "周老板",
+      "淮子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦一隅的妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许司": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "仇胜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "碎蛇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "赵楠": {
+    "aliases": [
+      "赵老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "阿迅": {
+    "aliases": [
+      "阿迅是迅速的迅"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "礼音": {
+    "aliases": [
+      "刺杀旦礼音"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "闽闽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "绣眼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "李归": {
+    "aliases": [
+      "鬼同志",
+      "鬼界第一鼓手"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "穗穗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "化妆师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "另一位化妆师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "化妆助理": {
+    "aliases": [
+      "助理",
+      "小助理"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "盐雨齐": {
+    "aliases": [
+      "双开门冰箱盐雨齐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "不靠谱健身搭子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "Kevin": {
+    "aliases": [
+      "总监",
+      "灯光组总监"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小林": {
+    "aliases": [
+      "助理"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "倪迟": {
+    "aliases": [
+      "倪迟了吗"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姚景": {
+    "aliases": [
+      "姚老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张阿姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张寻": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "殷律": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大成": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小泽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐翊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蒋叔叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "尼克": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "芮游": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

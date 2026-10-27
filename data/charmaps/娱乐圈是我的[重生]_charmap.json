@@ -1,0 +1,354 @@
+{
+  "许摘星": {
+    "aliases": [
+      "xzx",
+      "上天摘星星给你",
+      "大小姐",
+      "婵娟设计师",
+      "宝贝",
+      "小许老师",
+      "摘星",
+      "若若",
+      "许总",
+      "许董"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "岑风": {
+    "aliases": [
+      "cf",
+      "哥哥",
+      "爱豆",
+      "队长",
+      "风哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许父": {
+    "aliases": [
+      "三叔",
+      "父亲",
+      "爸爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "朱阿姨": {
+    "aliases": [
+      "朱姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小女孩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小女孩的妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "妈妈": {
+    "aliases": [
+      "母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许家二伯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "程佑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "曹菊梅": {
+    "aliases": [
+      "曹老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "尤桃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "吴志云": {
+    "aliases": [
+      "云叔",
+      "吴哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许延": {
+    "aliases": [
+      "哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵津津": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "洪霜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周明昱": {
+    "aliases": [
+      "周少",
+      "团欺",
+      "狗比周明昱"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "关清风": {
+    "aliases": [
+      "清风徐来"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "闻行": {
+    "aliases": [
+      "闻老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "群主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "郑珈蓝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "袁熙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "詹右": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宁思乐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "KK": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "Cheney": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黎阳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "安南": {
+    "aliases": [
+      "《丽人》主编"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "黄岩": {
+    "aliases": [
+      "黄氏那位太子爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "罗总": {
+    "aliases": [
+      "高层"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "余令美": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "岑建忠": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "助理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "安保人员": {
+    "aliases": [
+      "保安",
+      "安保"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "便衣": {
+    "aliases": [
+      "监视者"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "郭光头": {
+    "aliases": [
+      "光头",
+      "老郭"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "管理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "律师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "笑笑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许家四姑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "温亭亭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "应栩泽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "井向白": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "执行导演": {
+    "aliases": [
+      "导演"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "闻小可": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "萧晴": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "保姆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "施燃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "伏兴言": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "边奇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "五月追风": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "费老": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "场控组长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孟新": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何斯年": {
+    "aliases": [
+      "软萌老幺"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "总导演": {
+    "aliases": [
+      "导演"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "野人首领": {
+    "aliases": [
+      "首领"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "狗腿子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

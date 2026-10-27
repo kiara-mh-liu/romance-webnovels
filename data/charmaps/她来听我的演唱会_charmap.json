@@ -1,0 +1,193 @@
+{
+  "祝温书": {
+    "aliases": [
+      "小祝",
+      "小祝老师",
+      "小蚕",
+      "小蚕同学",
+      "祝老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张志豪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "令思渊": {
+    "aliases": [
+      "渊渊"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王小鹏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "校医": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "令思渊爸爸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "保姆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "原班主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "令琛": {
+    "aliases": [
+      "c",
+      "叔叔",
+      "爸爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "祝启森": {
+    "aliases": [
+      "小祝老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "应霏": {
+    "aliases": [
+      "霏霏"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "施雪儿": {
+    "aliases": [
+      "雪儿",
+      "雪儿老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "尹越泽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "令兴言": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卢梓彬": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卢梓熙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "刘浩毅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周思思": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "钟娅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "司机": {
+    "aliases": [
+      "周哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "肖阿姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "卢曼曼": {
+    "aliases": [
+      "曼曼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "钟老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "令琛的爸爸": {
+    "aliases": [
+      "他爸",
+      "爸爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小瑜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "爸爸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姨姥姥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小蚕": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "大堂经理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "服务员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

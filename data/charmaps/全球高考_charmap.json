@@ -1,0 +1,304 @@
+{
+  "老于": {
+    "aliases": [
+      "爸",
+      "舅舅"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Mike": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "游惑": {
+    "aliases": [
+      "A",
+      "A先生",
+      "主考官A",
+      "大考官",
+      "考官",
+      "考官A"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "于遥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "于闻": {
+    "aliases": [
+      "老于"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "001": {
+    "aliases": [
+      "001号监考官"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "154": {
+    "aliases": [
+      "154号监考官"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "922": {
+    "aliases": [
+      "大傻子",
+      "监考官922号"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵文途": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦究": {
+    "aliases": [
+      "001",
+      "A",
+      "秦哥",
+      "考官A"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老李": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "监考官A": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "078": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "021": {
+    "aliases": [
+      "干脆小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秃头": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纹身男": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大副": {
+    "aliases": [
+      "平头大副"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吴俐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "舒雪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈飞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黄瑞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "狄黎": {
+    "aliases": [
+      "小梨子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "死兔子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "周祺": {
+    "aliases": [
+      "小周"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "公爵": {
+    "aliases": [
+      "周祺男朋友"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵嘉彤": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "高齐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨舒": {
+    "aliases": [
+      "杨小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "道格拉斯": {
+    "aliases": [
+      "老管家"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张鹏翼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贺嘉嘉": {
+    "aliases": [
+      "嘉嘉"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "艾丽莎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "系统": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "赵鸿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "楚月": {
+    "aliases": [
+      "楚姐",
+      "楚老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "萨利": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "雪莉": {
+    "aliases": [
+      "假雪莉"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "A": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "马修": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "米尔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "沃克丽太太": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "沃克丽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "雪莉的母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小平头": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "荧光绿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Jonny": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Lee": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Yves": {
+    "aliases": [
+      "饥饿的Yves"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杜登·刘": {
+    "aliases": [
+      "老头",
+      "那个老人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "闻远": {
+    "aliases": [
+      "922"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

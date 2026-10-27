@@ -1,0 +1,238 @@
+{
+  "蒋丞": {
+    "aliases": [
+      "丞儿",
+      "丞哥",
+      "学霸",
+      "福娃丞丞"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "顾淼": {
+    "aliases": [
+      "二淼",
+      "淼淼女王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "顾飞": {
+    "aliases": [
+      "大飞",
+      "小兔子乖乖",
+      "花式帅",
+      "钢厂小霸王",
+      "顾瘸子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李保国": {
+    "aliases": [
+      "老爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王旭": {
+    "aliases": [
+      "九日",
+      "王九日",
+      "王九日队长",
+      "队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老徐": {
+    "aliases": [
+      "徐总",
+      "徐老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老鲁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "易静": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赵柯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "潘智": {
+    "aliases": [
+      "潘大爷",
+      "潘潘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赵柯的姐姐": {
+    "aliases": [
+      "女神",
+      "我姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李炎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘帆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈杰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许行之": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘立": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "顾飞妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "马尾蓝纸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "丞哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张齐齐": {
+    "aliases": [
+      "齐齐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "列车员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "王旭妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郭旭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卢晓斌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘校长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "文艺男生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小喇叭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "胡建": {
+    "aliases": [
+      "野猪头"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "油脸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "司机": {
+    "aliases": [
+      "师傅"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "娟儿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "店主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "周敬": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女主持人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "野猪头": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "李辉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "三狗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老袁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

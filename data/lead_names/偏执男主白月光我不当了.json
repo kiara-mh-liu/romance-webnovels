@@ -1,0 +1,31 @@
+{
+  "楚殷": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "楚殷",
+      "殷姐",
+      "殷殷",
+      "殷殷女神",
+      "钮钴禄·楚殷"
+    ]
+  },
+  "陆缜": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "小陆总",
+      "狗男人",
+      "缜哥",
+      "阿缜",
+      "陆大少爷",
+      "陆缜"
+    ]
+  }
+}

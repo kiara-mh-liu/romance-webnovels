@@ -1,0 +1,28 @@
+{
+  "沈括": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "括括",
+      "沈哥",
+      "沈括"
+    ]
+  },
+  "陆嫣": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "二小姐",
+      "小丫头",
+      "小嫣",
+      "闺女",
+      "陆嫣"
+    ]
+  }
+}

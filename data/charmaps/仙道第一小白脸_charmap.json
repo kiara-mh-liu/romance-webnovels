@@ -1,0 +1,284 @@
+{
+  "老三": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林疏": {
+    "aliases": [
+      "丹朱",
+      "宝宝",
+      "小傻子",
+      "小叫花子",
+      "少侠"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "大娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "仙人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "萧韶": {
+    "aliases": [
+      "凌凤箫",
+      "凤阳殿下",
+      "大小姐",
+      "小凤凰",
+      "玉素"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "萧无缺": {
+    "aliases": [
+      "无缺",
+      "果子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "果子": {
+    "aliases": [
+      "美人恩"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "青冥魔君": {
+    "aliases": [
+      "师尊",
+      "本君",
+      "魔君"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "月华": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "师兄": {
+    "aliases": [
+      "鬼师兄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "萧灵阳": {
+    "aliases": [
+      "灵阳"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "云岚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "灵素": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "上陵简": {
+    "aliases": [
+      "先生",
+      "大国师",
+      "大祭酒",
+      "孟简"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "长老": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "凌凤箫": {
+    "aliases": [
+      "凤阳殿下",
+      "大小姐",
+      "殿下",
+      "那位"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "大巫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "清圆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "梦先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "清卢": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "鹤长老": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "月华仙君": {
+    "aliases": [
+      "月华贼子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "盈盈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "萧瑄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周老将军": {
+    "aliases": [
+      "老将军"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "无归客": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "苍旻": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "越若鹤": {
+    "aliases": [
+      "越堂主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "折竹姑娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦道友": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "越堂主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "越不浑": {
+    "aliases": [
+      "老堂主",
+      "越前辈",
+      "越老堂主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "越若云": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "凌宝尘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "凌宝镜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "凌宝清": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "桃源君": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李鸡毛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李鸭毛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "师父": {
+    "aliases": [
+      "老头子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "碧麟真人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "丹鼎真人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "大小姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "猫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "姑娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "贵客": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老者": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

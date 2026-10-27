@@ -1,0 +1,235 @@
+{
+  "林语惊": {
+    "aliases": [
+      "小同桌",
+      "小林同学",
+      "小林老师",
+      "小语",
+      "惊爷",
+      "林妹",
+      "林小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林芷": {
+    "aliases": [
+      "妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "孟伟国": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "关向梅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "沈倦": {
+    "aliases": [
+      "jyzjbd",
+      "倦爷",
+      "八中大佬",
+      "哥哥",
+      "大佬",
+      "校霸",
+      "校霸沈倦",
+      "沈同学",
+      "沈老板",
+      "社会哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘福江": {
+    "aliases": [
+      "刘老师",
+      "班主任",
+      "老刘",
+      "老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李林": {
+    "aliases": [
+      "李林同志",
+      "李老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋志明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老李": {
+    "aliases": [
+      "司机"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "少年": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "傅明修": {
+    "aliases": [
+      "傅少爷",
+      "哥哥",
+      "男人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "拖把一号": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "拖把二号": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "拖把三号": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "狠人大哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何松南": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "程轶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆嘉珩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蒋寒": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "闻紫慧": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "于鹏飞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王恐龙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王一扬": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "马瞳瞳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宁远": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "洛清河": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "沈母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小软妹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林清宗": {
+    "aliases": [
+      "林爷爷",
+      "老爷子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林奶奶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "容怀": {
+    "aliases": [
+      "小唐僧",
+      "白面小唐僧"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾夏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "薛教练": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈家老爷子": {
+    "aliases": [
+      "小老头"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小蘑菇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

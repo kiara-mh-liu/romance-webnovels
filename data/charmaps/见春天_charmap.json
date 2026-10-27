@@ -1,0 +1,145 @@
+{
+  "外公": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "外婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "江渡": {
+    "aliases": [
+      "小江",
+      "捉刀客同学",
+      "林妹妹",
+      "江小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "王京京": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林海洋": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "魏清越": {
+    "aliases": [
+      "魏总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张晓蔷": {
+    "aliases": [
+      "俗不可耐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小许": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "小许老师": {
+    "aliases": [
+      "小许",
+      "许老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "班长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "张晓蔷的妈妈": {
+    "aliases": [
+      "阿姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "刘小乐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "魏振东": {
+    "aliases": [
+      "魏叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈慧明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "江渡的父亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "班主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王勇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "翁奶奶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李素华": {
+    "aliases": [
+      "王京京的妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "朱玉龙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "黄莺时": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老罗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李阿姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

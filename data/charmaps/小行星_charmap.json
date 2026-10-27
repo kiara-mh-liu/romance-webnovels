@@ -1,0 +1,184 @@
+{
+  "凌澈": {
+    "aliases": [
+      "哥哥",
+      "澈神"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许棠舟": {
+    "aliases": [
+      "宋摇",
+      "崽崽",
+      "糖粥粥",
+      "舟儿子",
+      "舟舟"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "黄千": {
+    "aliases": [
+      "黄哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小安": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "茉茉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "黄哥": {
+    "aliases": [
+      "黄千"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆承安": {
+    "aliases": [
+      "陆前辈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "米非": {
+    "aliases": [
+      "小米哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "夏月": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "夏星": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "司徒雅": {
+    "aliases": [
+      "雅姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "应宸": {
+    "aliases": [
+      "应影帝",
+      "影帝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "路嘉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "凌志": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小白": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "谢蕤": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "乌娜娜": {
+    "aliases": [
+      "娜娜"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许尉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "仇音": {
+    "aliases": [
+      "辣鸡"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾小山": {
+    "aliases": [
+      "顾老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "时芊宓": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "夏氏姐妹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦宝": {
+    "aliases": [
+      "宝宝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋摇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "颜星渊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "肖扬": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小安哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "丰成煜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "叶之凡": {
+    "aliases": [
+      "叶导"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

@@ -1,0 +1,749 @@
+{
+  "宋冉": {
+    "aliases": [
+      "冉冉",
+      "大女儿",
+      "女儿",
+      "宋",
+      "小冉",
+      "小宋冉",
+      "软软"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李瓒": {
+    "aliases": [
+      "azan",
+      "李警官",
+      "男人",
+      "阿瓒"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "司机": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "男人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "军士": {
+    "aliases": [
+      "阿瓒的同伴"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "萨辛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "班杰明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "罗战": {
+    "aliases": [
+      "军区政委"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "士兵A": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "士兵B": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "士兵C": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "士兵D": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨队": {
+    "aliases": [
+      "分队队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "伊桑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江林": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "袭击者": {
+    "aliases": [
+      "黑衣男子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘宇飞": {
+    "aliases": [
+      "乔宇飞"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小秋": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小冬": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "小春": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "沈蓓": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "本杰明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "教官": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "餐馆老板": {
+    "aliases": [
+      "老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "政府军军人": {
+    "aliases": [
+      "军人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "法国记者": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "意大利记者": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "日本记者": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "azan": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "外婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "父亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋央": {
+    "aliases": [
+      "央央",
+      "女儿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小夏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "丈夫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "英国维和兵": {
+    "aliases": [
+      "士兵"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "冉雨微": {
+    "aliases": [
+      "亲妈",
+      "冉妈",
+      "前妻",
+      "她妈妈",
+      "妈妈",
+      "母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋致诚": {
+    "aliases": [
+      "父亲",
+      "爸爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨慧伦": {
+    "aliases": [
+      "现任老婆",
+      "继母"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "卢韬": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "酒保": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "英国兵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "班长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孕妇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "冉池": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "舅舅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "舅妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈锋": {
+    "aliases": [
+      "指导员"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杰克逊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "军医": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "理发师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "部长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "罗俊峰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梁医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "何医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李父": {
+    "aliases": [
+      "父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "空姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "民警小甲": {
+    "aliases": [
+      "小甲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小甲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王翰": {
+    "aliases": [
+      "王某"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "朱亚楠": {
+    "aliases": [
+      "亚楠"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵元立": {
+    "aliases": [
+      "赵",
+      "赵某",
+      "赵某老师",
+      "赵老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小乙": {
+    "aliases": [
+      "民警小乙"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "王某": {
+    "aliases": [
+      "学生王某"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "主任": {
+    "aliases": [
+      "实验中学教导处主任",
+      "教导处主任"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "民警小丙": {
+    "aliases": [
+      "小丙"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小丁": {
+    "aliases": [
+      "民警小丁"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吴副队长": {
+    "aliases": [
+      "刑警吴副队长",
+      "吴副队"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "教导主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "主任丈夫": {
+    "aliases": [
+      "丈夫"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋冉父亲": {
+    "aliases": [
+      "父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王奶奶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张军医": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "所长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林淼安": {
+    "aliases": [
+      "林淼安上校"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小丙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "李清辰": {
+    "aliases": [
+      "伯父",
+      "李父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "编导": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "小a": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "小b": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "小c": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "林上校": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何山然": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "董主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "乔治": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "摩根": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "凯文": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小司机": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何塞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "军官": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "裴筱楠": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "管家阿姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小男孩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小女孩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "东国战事新闻官": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "中介": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "摊主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "粉衣少女": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小姑娘": {
+    "aliases": [
+      "小女孩"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "新郎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "新娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "乐师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "狙击手": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "短发姑娘": {
+    "aliases": [
+      "漂亮的姑娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "指挥官": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏克": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "艾伦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "记者": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "中年妇女": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "士兵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孩子": {
+    "aliases": [
+      "小孩"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "心理医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "护士": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "吴副处长": {
+    "aliases": [
+      "吴副处"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "仓迪王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王后": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "哈维": {
+    "aliases": [
+      "哈维少校",
+      "少校"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "亚裔女孩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "青年": {
+    "aliases": [
+      "恐怖分子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "少年": {
+    "aliases": [
+      "儿子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "妇女": {
+    "aliases": [
+      "母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "民警": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "爷爷奶奶": {
+    "aliases": [
+      "二老",
+      "老人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "外交官男友": {
+    "aliases": [
+      "男朋友"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老李": {
+    "aliases": [
+      "队长老李"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小赵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

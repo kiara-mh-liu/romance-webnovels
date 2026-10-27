@@ -1,0 +1,199 @@
+{
+  "路柏沅": {
+    "aliases": [
+      "R",
+      "Road",
+      "TTC·Road",
+      "哥",
+      "小路",
+      "路神",
+      "队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小白": {
+    "aliases": [
+      "庄亦白"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "教练": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Kan": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "简茸": {
+    "aliases": [
+      "Soft",
+      "TTC·Soft",
+      "小茸",
+      "小蓝毛",
+      "看我操作就行了",
+      "简神",
+      "艹耳"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "路妈": {
+    "aliases": [
+      "柏沅妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "丁哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "袁谦": {
+    "aliases": [
+      "谦哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Savior": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "rish": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "上单": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "打野": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Master": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Pine": {
+    "aliases": [
+      "P宝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "副教练": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "豆腐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "唐沁": {
+    "aliases": [
+      "唐沁姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "空空": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "XIU": {
+    "aliases": [
+      "修哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "石榴": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "阿牛": {
+    "aliases": [
+      "战虎大牛"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "悠悠": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "MFG教练": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "UU": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "岁岁主人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "面馆老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "PUD经理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "98k": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "解说甲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "解说乙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "解说丙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Jm": {
+    "aliases": [
+      "Jmroad"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "大牛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

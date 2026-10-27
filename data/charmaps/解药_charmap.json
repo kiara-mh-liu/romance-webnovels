@@ -1,0 +1,202 @@
+{
+  "程恪": {
+    "aliases": [
+      "小恪",
+      "少爷",
+      "恪哥",
+      "积哥",
+      "积家",
+      "程哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老爸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "程怿": {
+    "aliases": [
+      "小怿",
+      "程开心"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江予夺": {
+    "aliases": [
+      "三哥",
+      "刀疤",
+      "小江",
+      "江老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈庆": {
+    "aliases": [
+      "庆哥",
+      "总护法"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许丁": {
+    "aliases": [
+      "许哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "瘦猴儿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张大齐": {
+    "aliases": [
+      "大齐叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘天成": {
+    "aliases": [
+      "刘老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "光头": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "米粒儿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林煦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小男孩儿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "喵": {
+    "aliases": [
+      "喵富贵"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "卢茜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "大斌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "二秃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "司机": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "总护法": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "心理医生": {
+    "aliases": [
+      "大姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "茜姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "出狱脸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "程恪的母亲": {
+    "aliases": [
+      "妈",
+      "老妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "程恪的父亲": {
+    "aliases": [
+      "爸",
+      "老爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "罗姐": {
+    "aliases": [
+      "罗老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "慧慧": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "三岁半": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李大夫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老妈": {
+    "aliases": [
+      "妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "孙琴琴": {
+    "aliases": [
+      "小孙"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈大夫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "路母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "路无坷": {
+    "aliases": [
+      "妹妹"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "女"
+  },
+  "阿释": {
+    "aliases": [
+      "许婉柔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "沈屹西": {
+    "aliases": [
+      "屹哥",
+      "沈先生",
+      "沈老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蒋青": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许婉柔": {
+    "aliases": [
+      "阿释"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "于熙儿": {
+    "aliases": [
+      "小公主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "路智远": {
+    "aliases": [
+      "你爸",
+      "她爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "路无坷的奶奶": {
+    "aliases": [
+      "老太太"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "齐思铭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "奶奶": {
+    "aliases": [
+      "老太太"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "钟映淑": {
+    "aliases": [
+      "妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许知意": {
+    "aliases": [
+      "许教授"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "严盈盈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赵锦君": {
+    "aliases": [
+      "奶奶",
+      "老太太"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郭旭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "男人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨敞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨军浩": {
+    "aliases": [
+      "RIA的老板",
+      "杨总",
+      "杨敞他爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "邵司泽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张婶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "虎哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "韩兆宇": {
+    "aliases": [
+      "酒吧老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许浓浓": {
+    "aliases": [
+      "小外甥女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "杨敞他爸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "邵司泽的经理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

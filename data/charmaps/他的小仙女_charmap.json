@@ -1,0 +1,169 @@
+{
+  "安静": {
+    "aliases": [
+      "小仙女",
+      "小安静",
+      "静静"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "安玥": {
+    "aliases": [
+      "姐",
+      "姐姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陆美华": {
+    "aliases": [
+      "妈妈",
+      "安妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "安向逸": {
+    "aliases": [
+      "爸爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋斯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许嘉业": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周齐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李老师": {
+    "aliases": [
+      "女老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈述": {
+    "aliases": [
+      "老大",
+      "阿述",
+      "陈陈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐霖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "夏心雨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "尤妮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "杨琪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "余丽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郭娇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赵斯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李淑娟": {
+    "aliases": [
+      "李老师",
+      "李麻花"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "沈书君": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋朝英": {
+    "aliases": [
+      "宋妈妈",
+      "宋阿姨",
+      "陈述妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陆隔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纪沅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "夏季": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵嘉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "朱茜": {
+    "aliases": [
+      "茜茜"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "杨越": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许潇潇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "徐柠": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "娃娃脸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

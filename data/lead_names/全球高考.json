@@ -1,0 +1,27 @@
+{
+  "游惑": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "A先生",
+      "主考官A",
+      "大考官",
+      "游惑",
+      "考官"
+    ]
+  },
+  "秦究": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "秦哥",
+      "秦究"
+    ]
+  }
+}

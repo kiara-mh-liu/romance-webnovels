@@ -1,0 +1,33 @@
+{
+  "于好": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "于医生",
+      "于好",
+      "嫂子",
+      "小于",
+      "小于医生",
+      "少女"
+    ]
+  },
+  "陆怀征": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "少年",
+      "怀征",
+      "怀征哥",
+      "队长",
+      "陆小哥哥",
+      "陆怀征",
+      "陆队"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "丁汉白": {
+    "role": null,
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "丁五云",
+      "丁汉白",
+      "小丁",
+      "师哥",
+      "张斯年的徒弟",
+      "张斯年的高徒",
+      "汉白"
+    ]
+  },
+  "纪慎语": {
+    "role": null,
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "五师弟",
+      "小南蛮子",
+      "小纪",
+      "师弟",
+      "徒弟",
+      "慎语",
+      "珍珠",
+      "纪慎语",
+      "纪珍珠"
+    ]
+  }
+}

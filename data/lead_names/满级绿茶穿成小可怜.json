@@ -1,0 +1,32 @@
+{
+  "宋驚瀾": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "宋驚瀾"
+    ]
+  },
+  "林非鹿": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "五公主",
+      "五妹",
+      "公主",
+      "小五",
+      "小公主",
+      "小豆丁",
+      "小鹿",
+      "小鹿妹妹",
+      "林非鹿",
+      "鹿兒",
+      "黄姑娘"
+    ]
+  }
+}

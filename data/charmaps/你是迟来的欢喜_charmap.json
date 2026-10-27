@@ -1,0 +1,193 @@
+{
+  "阮喻": {
+    "aliases": [
+      "喻喻",
+      "姐姐",
+      "温香",
+      "阮姐",
+      "阮小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "沈明樱": {
+    "aliases": [
+      "明樱",
+      "沈女士"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许淮颂": {
+    "aliases": [
+      "哥",
+      "淮颂",
+      "许先生",
+      "许律",
+      "许律师",
+      "颂哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陶蓉": {
+    "aliases": [
+      "妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许怀诗": {
+    "aliases": [
+      "写诗人",
+      "妹妹"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "刘茂": {
+    "aliases": [
+      "刘律师",
+      "茂哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈晖": {
+    "aliases": [
+      "小陈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阮成儒": {
+    "aliases": [
+      "阮爸",
+      "阮爸爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阮妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赵轶": {
+    "aliases": [
+      "板寸头",
+      "赵大",
+      "车失轶"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "曲兰": {
+    "aliases": [
+      "妈妈",
+      "阮妈",
+      "阮妈妈",
+      "阿姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "何崇": {
+    "aliases": [
+      "何老师",
+      "傅崇"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "岑思思": {
+    "aliases": [
+      "思思"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李识灿": {
+    "aliases": [
+      "识灿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "岑荣慎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周俊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "吕胜蓝": {
+    "aliases": [
+      "吕小姐",
+      "吕律"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郑姗": {
+    "aliases": [
+      "郑总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "孙妙含": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "魏进": {
+    "aliases": [
+      "魏董"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "方臻": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "爸爸": {
+    "aliases": [
+      "叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许殷": {
+    "aliases": [
+      "许爸爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "怀诗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "导演": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

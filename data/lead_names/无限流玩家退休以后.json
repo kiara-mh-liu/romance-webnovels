@@ -1,0 +1,30 @@
+{
+  "叶迦": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "ace",
+      "叶哥",
+      "叶大少爷",
+      "叶迦",
+      "青年"
+    ]
+  },
+  "嵇玄": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "厉鬼",
+      "小男孩",
+      "嵇玄",
+      "男人",
+      "阿玄"
+    ]
+  }
+}

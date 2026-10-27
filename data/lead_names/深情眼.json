@@ -1,0 +1,39 @@
+{
+  "叶濛": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "叶姐姐",
+      "叶小姐",
+      "叶总",
+      "叶濛",
+      "姐姐",
+      "柠檬叶",
+      "濛濛"
+    ]
+  },
+  "李靳屿": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "J.",
+      "LJY",
+      "九门岭车神",
+      "哥哥",
+      "小少爷",
+      "小屿哥",
+      "小帅比",
+      "小混蛋",
+      "帅哥",
+      "李巴豆",
+      "李靳屿",
+      "靳屿"
+    ]
+  }
+}

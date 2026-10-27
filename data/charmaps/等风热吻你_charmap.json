@@ -1,0 +1,176 @@
+{
+  "唐心": {
+    "aliases": [
+      "唐欣"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "付雪梨": {
+    "aliases": [
+      "大梨子",
+      "小梨子",
+      "雪梨",
+      "雪梨姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "方总": {
+    "aliases": [
+      "投资人姓方"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "岑导": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "西西": {
+    "aliases": [
+      "助理西西"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "刘敬波": {
+    "aliases": [
+      "刘波",
+      "刘警官",
+      "刘队"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许星纯": {
+    "aliases": [
+      "班长",
+      "许队"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "马萱蕊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘波": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林锦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "明赫琪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老秦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "何录": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小方": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "朱夏": {
+    "aliases": [
+      "朱某"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "光头": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋一帆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢辞": {
+    "aliases": [
+      "辞哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姚静": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "Jony": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "付城麟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "司机": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "洪家睿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "主持人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "许呦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "付城鳞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈剪秋": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "江之行": {
+    "aliases": [
+      "阿行"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "导演": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

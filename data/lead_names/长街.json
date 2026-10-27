@@ -1,0 +1,30 @@
+{
+  "向芋": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "向小姐",
+      "向总助",
+      "向芋",
+      "嫂子",
+      "芋芋"
+    ]
+  },
+  "靳浮白": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "浮白",
+      "阿白",
+      "靳先生",
+      "靳哥",
+      "靳浮白"
+    ]
+  }
+}

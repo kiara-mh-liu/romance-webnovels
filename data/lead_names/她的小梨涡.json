@@ -1,0 +1,25 @@
+{
+  "许呦": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "许呦",
+      "阿拆"
+    ]
+  },
+  "谢辞": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "大佬",
+      "谢辞",
+      "阿辞"
+    ]
+  }
+}

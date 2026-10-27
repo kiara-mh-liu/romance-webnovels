@@ -1,0 +1,32 @@
+{
+  "时念念": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "小学霸",
+      "小朋友",
+      "念念",
+      "时妹妹",
+      "时小姐",
+      "时念念"
+    ]
+  },
+  "江妄": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "妄哥",
+      "校草",
+      "江妄",
+      "江总",
+      "男人",
+      "阿妄"
+    ]
+  }
+}

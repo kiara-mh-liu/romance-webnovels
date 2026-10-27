@@ -1,0 +1,33 @@
+{
+  "孟婴宁": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "你的婴宁",
+      "婴宁",
+      "孟婴宁",
+      "宁宁",
+      "小婴宁",
+      "小没良心的",
+      "狐狸"
+    ]
+  },
+  "陈妄": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "妄哥",
+      "小陈",
+      "比克大魔王",
+      "陈妄",
+      "陈妄哥",
+      "陈队"
+    ]
+  }
+}

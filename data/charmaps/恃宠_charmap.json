@@ -1,0 +1,266 @@
+{
+  "秦梵": {
+    "aliases": [
+      "二小姐",
+      "人间仙女",
+      "人间仙女秦梵",
+      "人间仙女秦梵小姐姐",
+      "仙女",
+      "仙女姐姐",
+      "太太",
+      "女施主",
+      "梵梵",
+      "梵梵姐",
+      "璨璨",
+      "秦仙女",
+      "秦小姐",
+      "秦老师",
+      "谢太太"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "蒋蓉": {
+    "aliases": [
+      "蒋副总",
+      "蒋姐",
+      "蒋经纪人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "徐妙园": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "谢砚礼": {
+    "aliases": [
+      "人形ATM",
+      "佛子",
+      "便宜老公",
+      "商界佛子",
+      "小友",
+      "小土狗",
+      "狗男人",
+      "砚礼",
+      "老公",
+      "谢佛子",
+      "谢商人",
+      "谢小和尚",
+      "谢总",
+      "谢男神",
+      "银蓝色的大狼狗"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋麟": {
+    "aliases": [
+      "宋导演"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "于州升": {
+    "aliases": [
+      "于总",
+      "于某"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "温秘书": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "制片人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "裴枫": {
+    "aliases": [
+      "裴导",
+      "裴枫导演"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小兔": {
+    "aliases": [
+      "助理小兔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林副总": {
+    "aliases": [
+      "林总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "花瑶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "方逾泽": {
+    "aliases": [
+      "方影帝",
+      "方老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姜漾": {
+    "aliases": [
+      "姜家大小姐",
+      "漾漾"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "邹雄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小周": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "懿慈大师": {
+    "aliases": [
+      "懿慈长老"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "云安": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "裴景卿": {
+    "aliases": [
+      "裴总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "程熹": {
+    "aliases": [
+      "程小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "婆婆大人": {
+    "aliases": [
+      "婆婆"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦老夫人": {
+    "aliases": [
+      "奶奶"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦临": {
+    "aliases": [
+      "二叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦夫人": {
+    "aliases": [
+      "妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦予芷": {
+    "aliases": [
+      "芷儿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "姜父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "程夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "容怀宴": {
+    "aliases": [
+      "容公子",
+      "容总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "管家": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "谢夫人": {
+    "aliases": [
+      "妈妈",
+      "婆婆",
+      "婆婆大人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "导演": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女跟拍导演": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "公关部经理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "裴导": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "宋麟导演": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "宋导": {
+    "aliases": [
+      "导演"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周秘书": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

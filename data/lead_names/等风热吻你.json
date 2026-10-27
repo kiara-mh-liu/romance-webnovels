@@ -1,0 +1,28 @@
+{
+  "付雪梨": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "付雪梨",
+      "大梨子",
+      "小梨子",
+      "雪梨",
+      "雪梨姐"
+    ]
+  },
+  "许星纯": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "班长",
+      "许星纯",
+      "许队"
+    ]
+  }
+}

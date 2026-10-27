@@ -1,0 +1,706 @@
+{
+  "all_characters": [
+    {
+      "character_name": "赵璲",
+      "character_gender": "男",
+      "character_aliases": [
+        "惠王爷",
+        "王爷"
+      ]
+    },
+    {
+      "character_name": "孔师傅",
+      "character_gender": "男",
+      "character_aliases": []
+    },
+    {
+      "character_name": "青霭",
+      "character_gender": "男",
+      "character_aliases": []
+    },
+    {
+      "character_name": "飞泉",
+      "character_gender": "男",
+      "character_aliases": []
+    },
+    {
+      "character_name": "姚黄",
+      "character_gender": "女",
+      "character_aliases": [
+        "王妃",
+        "新媳妇",
+        "女儿"
+      ]
+    },
+    {
+      "character_name": "皇上",
+      "character_gender": "男",
+      "character_aliases": []
+    },
+    {
+      "character_name": "皇后",
+      "character_gender": "女",
+      "character_aliases": []
+    },
+    {
+      "character_name": "姚震虎",
+      "character_gender": "男",
+      "character_aliases": []
+    },
+    {
+      "character_name": "姚麟",
+      "character_gender": "男",
+      "character_aliases": []
+    },
+    {
+      "character_name": "罗金花",
+      "character_gender": "女",
+      "character_aliases": [
+        "母亲"
+      ]
+    },
+    {
+      "character_name": "阿吉",
+      "character_gender": "女",
+      "character_aliases": []
+    },
+    {
+      "character_name": "曹公公",
+      "character_gender": "男",
+      "character_aliases": []
+    }
+  ],
+  "sentences": [
+    {
+      "sentence_index": 0,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 1,
+      "subject": [
+        "赵璲",
+        "孔师傅"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 2,
+      "subject": [
+        "赵璲",
+        "青霭"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 3,
+      "subject": [
+        "飞泉"
+      ],
+      "support": [
+        "赵璲"
+      ]
+    },
+    {
+      "sentence_index": 4,
+      "subject": [
+        "飞泉",
+        "赵璲",
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 5,
+      "subject": [
+        "飞泉",
+        "青霭",
+        "赵璲"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 6,
+      "subject": [],
+      "support": [
+        "赵璲"
+      ]
+    },
+    {
+      "sentence_index": 7,
+      "subject": [
+        "飞泉"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 8,
+      "subject": [
+        "飞泉"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 9,
+      "subject": [
+        "飞泉",
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 10,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 11,
+      "subject": [
+        "青霭",
+        "赵璲"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 12,
+      "subject": [
+        "飞泉",
+        "赵璲"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 13,
+      "subject": [
+        "赵璲"
+      ],
+      "support": [
+        "青霭",
+        "飞泉"
+      ]
+    },
+    {
+      "sentence_index": 14,
+      "subject": [
+        "姚黄"
+      ],
+      "support": [
+        "赵璲"
+      ]
+    },
+    {
+      "sentence_index": 15,
+      "subject": [
+        "姚黄",
+        "赵璲"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 16,
+      "subject": [
+        "姚黄",
+        "飞泉"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 17,
+      "subject": [
+        "飞泉"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 18,
+      "subject": [
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 19,
+      "subject": [
+        "赵璲",
+        "飞泉",
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 20,
+      "subject": [
+        "飞泉"
+      ],
+      "support": [
+        "赵璲"
+      ]
+    },
+    {
+      "sentence_index": 21,
+      "subject": [
+        "青霭",
+        "飞泉",
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 22,
+      "subject": [
+        "赵璲"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 23,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 24,
+      "subject": [
+        "赵璲",
+        "飞泉",
+        "青霭"
+      ],
+      "support": [
+        "姚黄"
+      ]
+    },
+    {
+      "sentence_index": 25,
+      "subject": [
+        "赵璲"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 26,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 27,
+      "subject": [
+        "姚震虎",
+        "姚麟",
+        "罗金花"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 28,
+      "subject": [
+        "罗金花"
+      ],
+      "support": [
+        "姚黄",
+        "赵璲"
+      ]
+    },
+    {
+      "sentence_index": 29,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 30,
+      "subject": [
+        "罗金花"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 31,
+      "subject": [
+        "罗金花"
+      ],
+      "support": [
+        "皇上",
+        "皇后",
+        "赵璲"
+      ]
+    },
+    {
+      "sentence_index": 32,
+      "subject": [
+        "罗金花"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 33,
+      "subject": [
+        "罗金花",
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 34,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 35,
+      "subject": [
+        "罗金花"
+      ],
+      "support": [
+        "姚黄"
+      ]
+    },
+    {
+      "sentence_index": 36,
+      "subject": [
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 37,
+      "subject": [
+        "罗金花"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 38,
+      "subject": [
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 39,
+      "subject": [
+        "姚黄"
+      ],
+      "support": [
+        "阿吉",
+        "罗金花"
+      ]
+    },
+    {
+      "sentence_index": 40,
+      "subject": [
+        "姚黄"
+      ],
+      "support": [
+        "罗金花"
+      ]
+    },
+    {
+      "sentence_index": 41,
+      "subject": [
+        "罗金花"
+      ],
+      "support": [
+        "姚黄"
+      ]
+    },
+    {
+      "sentence_index": 42,
+      "subject": [
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 43,
+      "subject": [
+        "罗金花"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 44,
+      "subject": [
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 45,
+      "subject": [
+        "罗金花"
+      ],
+      "support": [
+        "姚黄"
+      ]
+    },
+    {
+      "sentence_index": 46,
+      "subject": [
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 47,
+      "subject": [
+        "罗金花"
+      ],
+      "support": [
+        "姚黄"
+      ]
+    },
+    {
+      "sentence_index": 48,
+      "subject": [
+        "姚黄"
+      ],
+      "support": [
+        "赵璲"
+      ]
+    },
+    {
+      "sentence_index": 49,
+      "subject": [
+        "罗金花"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 50,
+      "subject": [
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 51,
+      "subject": [
+        "赵璲",
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 52,
+      "subject": [
+        "罗金花"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 53,
+      "subject": [
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 54,
+      "subject": [
+        "罗金花"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 55,
+      "subject": [
+        "赵璲",
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 56,
+      "subject": [
+        "罗金花"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 57,
+      "subject": [
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 58,
+      "subject": [
+        "罗金花"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 59,
+      "subject": [
+        "姚黄"
+      ],
+      "support": [
+        "罗金花"
+      ]
+    },
+    {
+      "sentence_index": 60,
+      "subject": [
+        "罗金花"
+      ],
+      "support": [
+        "姚黄"
+      ]
+    },
+    {
+      "sentence_index": 61,
+      "subject": [
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 62,
+      "subject": [
+        "罗金花"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 63,
+      "subject": [
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 64,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 65,
+      "subject": [
+        "姚黄"
+      ],
+      "support": [
+        "罗金花"
+      ]
+    },
+    {
+      "sentence_index": 66,
+      "subject": [
+        "姚黄"
+      ],
+      "support": [
+        "阿吉"
+      ]
+    },
+    {
+      "sentence_index": 67,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 68,
+      "subject": [
+        "曹公公"
+      ],
+      "support": [
+        "姚黄"
+      ]
+    },
+    {
+      "sentence_index": 69,
+      "subject": [
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 70,
+      "subject": [],
+      "support": []
+    },
+    {
+      "sentence_index": 71,
+      "subject": [
+        "姚黄"
+      ],
+      "support": [
+        "赵璲"
+      ]
+    },
+    {
+      "sentence_index": 72,
+      "subject": [
+        "曹公公",
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 73,
+      "subject": [
+        "曹公公"
+      ],
+      "support": [
+        "姚黄"
+      ]
+    },
+    {
+      "sentence_index": 74,
+      "subject": [
+        "阿吉"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 75,
+      "subject": [
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 76,
+      "subject": [
+        "阿吉"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 77,
+      "subject": [
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 78,
+      "subject": [
+        "阿吉"
+      ],
+      "support": [
+        "姚黄"
+      ]
+    },
+    {
+      "sentence_index": 79,
+      "subject": [
+        "姚黄"
+      ],
+      "support": [
+        "阿吉"
+      ]
+    },
+    {
+      "sentence_index": 80,
+      "subject": [
+        "姚黄"
+      ],
+      "support": []
+    },
+    {
+      "sentence_index": 81,
+      "subject": [
+        "阿吉",
+        "青霭"
+      ],
+      "support": []
+    }
+  ]
+}

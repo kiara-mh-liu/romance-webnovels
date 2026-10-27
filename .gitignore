@@ -12,10 +12,16 @@ __pycache__/
 .DS_Store
 core
 
-# Never publish full texts (copyright)
+# Novel texts and text-derived intermediates (copyright)
+text_data/
 data/full_texts/
-data/*_texts_*/
 *.txt.gz
 
-# Draft README, not published yet
+# Generated outputs (code/run_all.sh)
+output/
+
+# Editor temp files
+*.tmp
+
+# Draft README
 README.draft.md

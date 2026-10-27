@@ -1,0 +1,27 @@
+{
+  "江渡": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "小江",
+      "捉刀客同学",
+      "林妹妹",
+      "江小姐",
+      "江渡"
+    ]
+  },
+  "魏清越": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "魏总",
+      "魏清越"
+    ]
+  }
+}

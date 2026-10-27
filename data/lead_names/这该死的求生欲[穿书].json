@@ -1,0 +1,27 @@
+{
+  "江落": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "江先生",
+      "江少爷",
+      "江落",
+      "真神"
+    ]
+  },
+  "池尤": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "池先生",
+      "池少爷",
+      "池尤"
+    ]
+  }
+}

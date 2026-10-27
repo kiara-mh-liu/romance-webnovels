@@ -1,0 +1,37 @@
+{
+  "周京泽": {
+    "role": "mc",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "Z J Z",
+      "ZJZ",
+      "京泽",
+      "周京",
+      "周京泽",
+      "周大少",
+      "周教官",
+      "周爷",
+      "老大",
+      "舅舅"
+    ]
+  },
+  "许随": {
+    "role": "ml",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "一一",
+      "小许",
+      "许医生",
+      "许老师",
+      "许随",
+      "随宝",
+      "随随"
+    ]
+  }
+}

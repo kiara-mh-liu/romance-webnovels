@@ -1,0 +1,32 @@
+{
+  "许淮颂": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "淮颂",
+      "许先生",
+      "许律",
+      "许律师",
+      "许淮颂",
+      "颂哥"
+    ]
+  },
+  "阮喻": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "喻喻",
+      "姐姐",
+      "温香",
+      "阮喻",
+      "阮姐",
+      "阮小姐"
+    ]
+  }
+}

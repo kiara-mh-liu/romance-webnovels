@@ -1,0 +1,340 @@
+{
+  "简幸": {
+    "aliases": [
+      "幸幸",
+      "竹间"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "简茹": {
+    "aliases": [
+      "阿姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "简国胜": {
+    "aliases": [
+      "姥爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姥姥": {
+    "aliases": [
+      "丈母娘",
+      "奶奶",
+      "妈妈辈的女人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "男生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吕诚": {
+    "aliases": [
+      "爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许璐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦嘉铭": {
+    "aliases": [
+      "狗秦"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "吴单": {
+    "aliases": [
+      "蛋哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江泽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐正清": {
+    "aliases": [
+      "水到渠正",
+      "班长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐长林": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈西": {
+    "aliases": [
+      "陈大脸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林有乐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈烟白": {
+    "aliases": [
+      "大大大美女",
+      "幸运的幸",
+      "白烟的烟",
+      "竹间"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "庞彬": {
+    "aliases": [
+      "彬哥",
+      "老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小男生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "LYM": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐正清妈妈": {
+    "aliases": [
+      "徐正清的妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "徐正清爸爸": {
+    "aliases": [
+      "徐正清的爸爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "戴余年": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "监考老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "语文老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "周奇": {
+    "aliases": [
+      "班主任"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "数学老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "林佳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "竹间": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "蓝月": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "叔叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大伯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈博予": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郭福临": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江别深": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "英语老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "江阿姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "女人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "男人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "体委": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "徐班": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "易和唐": {
+    "aliases": [
+      "易校长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "rabbit": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "实习生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "徐正清的妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "风流才子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐正清女友": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "同事": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "胡医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "方振": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周璇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "吕安": {
+    "aliases": [
+      "平平"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "胡夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "徐夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "二爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "姥爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白烟": {
+    "aliases": [
+      "姐",
+      "白烟的烟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

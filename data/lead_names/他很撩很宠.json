@@ -1,0 +1,34 @@
+{
+  "宁蓁": {
+    "role": null,
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "宁蓁",
+      "小傻瓜",
+      "小同学",
+      "小菜鸡",
+      "蓁蓁"
+    ]
+  },
+  "陆执": {
+    "role": null,
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "小混蛋",
+      "小陆总",
+      "少年",
+      "执哥",
+      "阿执",
+      "陆少",
+      "陆执",
+      "陆神",
+      "高冷帝"
+    ]
+  }
+}

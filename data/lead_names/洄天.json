@@ -1,0 +1,32 @@
+{
+  "沈酌": {
+    "role": null,
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "SHEN监察",
+      "大监察官",
+      "沈博士",
+      "沈监察",
+      "沈酌",
+      "监察官"
+    ]
+  },
+  "白晟": {
+    "role": null,
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "S级",
+      "暴君",
+      "狼王",
+      "白先生",
+      "白晟",
+      "那个姓白的"
+    ]
+  }
+}

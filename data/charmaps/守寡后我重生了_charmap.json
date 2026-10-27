@@ -1,0 +1,353 @@
+{
+  "华阳": {
+    "aliases": [
+      "公主",
+      "盘盘",
+      "阿月"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈敬宗": {
+    "aliases": [
+      "四子",
+      "老四",
+      "陈家老四",
+      "驸马",
+      "驸马爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "安乐大长公主": {
+    "aliases": [
+      "姑母"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈廷鉴": {
+    "aliases": [
+      "公爹",
+      "老头子",
+      "老首辅",
+      "阁老",
+      "陈阁老",
+      "陈首辅",
+      "首辅大人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "婆婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈伯宗": {
+    "aliases": [
+      "大哥",
+      "大爷",
+      "状元郎",
+      "状元郎大哥",
+      "知府大人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "三哥": {
+    "aliases": [
+      "探花郎三哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "父皇": {
+    "aliases": [
+      "帝王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "豫王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "齐氏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "孙氏": {
+    "aliases": [
+      "妻子",
+      "婆母",
+      "母亲",
+      "长媳"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈孝宗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈继宗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈廷实": {
+    "aliases": [
+      "二叔",
+      "二弟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "朝云": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "朝月": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "罗玉燕": {
+    "aliases": [
+      "玉燕"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "珍儿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "俞秀": {
+    "aliases": [
+      "大夫人",
+      "大嫂"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "珠儿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "景顺帝": {
+    "aliases": [
+      "太子",
+      "父皇",
+      "皇上",
+      "皇帝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "马公公": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "戚皇后": {
+    "aliases": [
+      "皇后"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "太子": {
+    "aliases": [
+      "小主子",
+      "殿下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "曹礼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "湘王": {
+    "aliases": [
+      "王叔",
+      "王爷",
+      "藩王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "湘王妃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "吴润": {
+    "aliases": [
+      "吴公公"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "富贵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "项宝山": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周吉": {
+    "aliases": [
+      "侍卫统领"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王飞虎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林彦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卢达": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "太祖爷爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "成祖爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老太太": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "皇上": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "说书先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李东璧": {
+    "aliases": [
+      "先生",
+      "李太医",
+      "神医"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "方氏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陵原县君": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈家老太太": {
+    "aliases": [
+      "老太太"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "母后": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李太医": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "朝露": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "朝岚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈阁老": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "高阁老": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李正元": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈首辅": {
+    "aliases": [
+      "公爹",
+      "父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘守": {
+    "aliases": [
+      "锦衣卫指挥使"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "安乐长公主": {
+    "aliases": [
+      "姑母"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "大郎": {
+    "aliases": [
+      "大少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "婉宜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

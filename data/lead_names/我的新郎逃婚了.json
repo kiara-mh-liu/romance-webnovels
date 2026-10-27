@@ -1,0 +1,37 @@
+{
+  "程越霖": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "孙女婿",
+      "少年",
+      "男人",
+      "程学长",
+      "程崽",
+      "程越霖",
+      "霖哥"
+    ]
+  },
+  "阮芷音": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "嫂子",
+      "小音音",
+      "秦太太",
+      "芷音",
+      "芷音姐",
+      "阮副总",
+      "阮嘤嘤",
+      "阮小姐",
+      "阮芷音",
+      "音音"
+    ]
+  }
+}

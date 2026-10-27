@@ -1,0 +1,221 @@
+{
+  "乌行雪": {
+    "aliases": [
+      "公子",
+      "城主",
+      "大魔头",
+      "灵王",
+      "灵王大人",
+      "照夜城主",
+      "魔头"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "萧复暄": {
+    "aliases": [
+      "上仙",
+      "傀儡",
+      "天宿",
+      "天宿上仙",
+      "天宿大人",
+      "萧免"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "封非是": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "长老": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "封居燕": {
+    "aliases": [
+      "阿燕"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "灵王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "方储": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小童子": {
+    "aliases": [
+      "小不点",
+      "小傻子",
+      "童子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "天宿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "桑奉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梦姑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "或歌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "云骇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "花信": {
+    "aliases": [
+      "封薛礼",
+      "明无仙首"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "医梧生": {
+    "aliases": [
+      "先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "高娥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宁怀衫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "桑煜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "薛礼": {
+    "aliases": [
+      "封薛礼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "年轻女子": {
+    "aliases": [
+      "领头那位姑娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "掌柜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "断臂": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "花照亭": {
+    "aliases": [
+      "家主",
+      "花家家主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "客店掌柜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "胖子店小二": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "茶摊伙计": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "说书先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "堂倌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "散修": {
+    "aliases": [
+      "京观的守墓人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "封薛礼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "笑狐": {
+    "aliases": [
+      "随从"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "封殊兰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "封徽铭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "明无花": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "天宿上仙": {
+    "aliases": [
+      "萧复暄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "封家家主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

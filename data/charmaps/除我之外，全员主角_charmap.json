@@ -1,0 +1,351 @@
+{
+  "宋南时": {
+    "aliases": [
+      "三师妹",
+      "宋仙子",
+      "宋姑娘",
+      "师妹",
+      "师姐"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "女"
+  },
+  "老头": {
+    "aliases": [
+      "随身老爷爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江寂": {
+    "aliases": [
+      "大师兄",
+      "师兄",
+      "江小公子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "池述安": {
+    "aliases": [
+      "儿子",
+      "兄长",
+      "兔子",
+      "太子",
+      "妖族太子",
+      "黑兔子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "云止风": {
+    "aliases": [
+      "云兄",
+      "云风",
+      "大师兄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "妖皇": {
+    "aliases": [
+      "父皇"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "仙盟盟主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "郁椒椒": {
+    "aliases": [
+      "小师妹",
+      "椒椒"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "诸袖": {
+    "aliases": [
+      "二师妹",
+      "二师姐",
+      "师姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "师老头": {
+    "aliases": [
+      "师长老",
+      "老头"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小宗主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "师惜娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "女王蜂": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "三九峰的师弟": {
+    "aliases": [
+      "人族王夫"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "决明子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鬼卿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "犬二狗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "佛子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "本体": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "洛水": {
+    "aliases": [
+      "洛水师弟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "艳鬼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "万佛宗主持": {
+    "aliases": [
+      "主持"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "无量宗掌门": {
+    "aliases": [
+      "无量宗宗主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈病已": {
+    "aliases": [
+      "本体"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "柳老头": {
+    "aliases": [
+      "柳兄",
+      "柳先生",
+      "老头"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "石前辈": {
+    "aliases": [
+      "姓石的"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "万剑山长老": {
+    "aliases": [
+      "长老"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小医修": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老医修": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "不归剑尊": {
+    "aliases": [
+      "仙君",
+      "师尊",
+      "殷不归"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "叶黎州": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "叶秦州": {
+    "aliases": [
+      "大哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "忠叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "云家主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "驴兄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "黑兔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "爱猫人士": {
+    "aliases": [
+      "猫主人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小娃娃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "二黄": {
+    "aliases": [
+      "咪咪"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "男主人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大黄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "龟龟": {
+    "aliases": [
+      "影鬼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "小师妹": {
+    "aliases": [
+      "郁椒椒"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "二师姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "大师兄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "云魔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "妖族太子": {
+    "aliases": [
+      "兔兔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "殷不归": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "随从": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "芍药夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "慎先生": {
+    "aliases": [
+      "大黄",
+      "慎公子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "管事": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "下人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姜垣": {
+    "aliases": [
+      "姜姑娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周长老": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

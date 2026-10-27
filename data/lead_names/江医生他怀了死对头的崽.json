@@ -1,0 +1,34 @@
+{
+  "江叙": {
+    "role": null,
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "叙哥",
+      "江先生",
+      "江医生",
+      "江叙",
+      "江学霸",
+      "江老师",
+      "绒绒"
+    ]
+  },
+  "沈方煜": {
+    "role": null,
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "小沈",
+      "师哥",
+      "方煜",
+      "沈医生",
+      "沈教授",
+      "沈方煜",
+      "沈老师"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "characters": [
+    {
+      "canonical_name": "游惑",
+      "gender": "男",
+      "aliases": [
+        "考官",
+        "大考官"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "秦究",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "楚月",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "杨舒",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "于闻",
+      "gender": "男",
+      "aliases": [
+        "老于"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "吴俐",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "舒雪",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "萨利",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "雪莉",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    }
+  ]
+}

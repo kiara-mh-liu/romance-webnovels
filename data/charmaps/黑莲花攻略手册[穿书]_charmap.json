@@ -1,0 +1,208 @@
+{
+  "慕声": {
+    "aliases": [
+      "子期",
+      "小笙儿",
+      "慕公子",
+      "慕哥哥",
+      "慕子期",
+      "阿声",
+      "黑莲花"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "凌妙妙": {
+    "aliases": [
+      "凌小姐",
+      "凌虞",
+      "妙妙",
+      "柳拂衣",
+      "神女"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "女"
+  },
+  "暮容儿": {
+    "aliases": [
+      "娘",
+      "容娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "白怡蓉": {
+    "aliases": [
+      "二夫人",
+      "蓉姨娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "白瑾": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "慕瑶": {
+    "aliases": [
+      "姐姐",
+      "慕姐姐",
+      "瑶儿",
+      "阿姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "柳拂衣": {
+    "aliases": [
+      "拂衣",
+      "柳兄",
+      "柳公子",
+      "柳哥哥",
+      "柳大哥",
+      "柳方士",
+      "驸马爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "凌虞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郭修": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "水镜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "妙妙": {
+    "aliases": [
+      "凌妙妙"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "端阳帝姬": {
+    "aliases": [
+      "帝姬",
+      "殿下",
+      "端阳"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陶荧": {
+    "aliases": [
+      "怨灵",
+      "陶荧师父",
+      "黑影"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老头": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵沁茹": {
+    "aliases": [
+      "赵太妃",
+      "赵妃"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陶虞氏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "端阳": {
+    "aliases": [
+      "帝姬",
+      "端阳帝姬"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "圣童": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "李准": {
+    "aliases": [
+      "李兄",
+      "老爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "十娘子": {
+    "aliases": [
+      "十姨娘",
+      "夫人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "楚楚": {
+    "aliases": [
+      "小姐",
+      "李楚楚",
+      "楚楚小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "乳母": {
+    "aliases": [
+      "乳娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "厨娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "幻妖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "慕怀江": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "榴娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赵轻欢": {
+    "aliases": [
+      "赵公子",
+      "轻衣侯"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵太妃": {
+    "aliases": [
+      "太妃娘娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

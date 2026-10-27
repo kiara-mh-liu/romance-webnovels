@@ -1,0 +1,26 @@
+{
+  "傅闻夺": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "傅先生",
+      "傅少校",
+      "傅闻夺",
+      "维克多"
+    ]
+  },
+  "唐陌": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "唐唐",
+      "唐陌"
+    ]
+  }
+}

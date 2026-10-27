@@ -1,0 +1,318 @@
+{
+  "项明章": {
+    "aliases": [
+      "总裁",
+      "明章",
+      "项先生",
+      "项副总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秘书": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "楚喆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "楚识琛": {
+    "aliases": [
+      "小楚",
+      "小琛",
+      "楚总监",
+      "楚秘书",
+      "沈大少爷",
+      "清商"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "楚太太": {
+    "aliases": [
+      "伯母"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "彭昕": {
+    "aliases": [
+      "彭总监",
+      "昕哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "楚识绘": {
+    "aliases": [
+      "小绘",
+      "楚小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李藏秋": {
+    "aliases": [
+      "李叔叔",
+      "李总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李桁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈若臻": {
+    "aliases": [
+      "小琛",
+      "楚先生",
+      "楚秘书",
+      "楚识琛",
+      "沈少爷",
+      "沈总监",
+      "沈行长",
+      "清商"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白咏缇": {
+    "aliases": [
+      "伯母",
+      "咏缇"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "凌岂": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "雷律师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "冯函": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "茜姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "Alan": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "项行昭": {
+    "aliases": [
+      "爷爷",
+      "老爷子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "唐姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秀姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "齐叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈梨之": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "韩组长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "项琨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "项環": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "父亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "钱桦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦溪": {
+    "aliases": [
+      "秦总监"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张彻": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "张凯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "许辽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "关助理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "段昊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "星宇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周恪森": {
+    "aliases": [
+      "周副总",
+      "森叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姚企安": {
+    "aliases": [
+      "姚管家"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姚徵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "沈作润": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "项如绪": {
+    "aliases": [
+      "如绪"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "总经办人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "欧文": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孟焘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "胡秀山": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "翟沣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "项如纲": {
+    "aliases": [
+      "如纲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦小姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "大伯母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "姑父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孙医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "项珑": {
+    "aliases": [
+      "父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "壹号": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "如云": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "青姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

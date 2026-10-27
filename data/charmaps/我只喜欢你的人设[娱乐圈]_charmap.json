@@ -1,0 +1,738 @@
+{
+  "夏习清": {
+    "aliases": [
+      "Summer大触",
+      "Summer太太",
+      "S大",
+      "Tsing",
+      "Tsing_Summer",
+      "Tsing大",
+      "X姓小鲜肉",
+      "X姓网红小鲜肉",
+      "[恐怖分子]",
+      "习清",
+      "哥哥",
+      "太太",
+      "小叔叔",
+      "小玫瑰",
+      "恐怖分子",
+      "我老婆",
+      "老婆",
+      "艺术家"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周自珩": {
+    "aliases": [
+      "Renaissance",
+      "[道德标兵]",
+      "公子如珩",
+      "周家二公子",
+      "小周同学",
+      "小珩",
+      "演员周自珩",
+      "珩哥",
+      "珩总",
+      "珩珩",
+      "自珩",
+      "道德标兵",
+      "道德标杆"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许其琛": {
+    "aliases": [
+      "琛琛",
+      "许编"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蒋茵": {
+    "aliases": [
+      "嫂子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "主持人": {
+    "aliases": [
+      "MC",
+      "主MC",
+      "女主持人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "工作人员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "男人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "商思睿": {
+    "aliases": [
+      "HighFive商思睿",
+      "三三",
+      "思睿",
+      "睿睿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "岑涔": {
+    "aliases": [
+      "岑哥",
+      "我涔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "阮晓": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小杰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "导演": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "继母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "酒店小哥": {
+    "aliases": [
+      "小伙儿",
+      "工作人员"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "前台小姐": {
+    "aliases": [
+      "值班的女生",
+      "前台",
+      "前台的小姐姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈放": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小丫头": {
+    "aliases": [
+      "小可爱"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "年轻女人": {
+    "aliases": [
+      "小丫头妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "搭讪男": {
+    "aliases": [
+      "献媚对象",
+      "长椅上的男人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "男主演": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "夏知许": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "夏修泽": {
+    "aliases": [
+      "夏泽修",
+      "小泽",
+      "弟弟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "于芳月": {
+    "aliases": [
+      "夏修泽妈妈",
+      "妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "夏昀凯": {
+    "aliases": [
+      "公司老板",
+      "爸爸",
+      "董事长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小罗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林墨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "助理小罗": {
+    "aliases": [
+      "小罗"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "楚楚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "程松明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Shane": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "发型师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "特效化妆师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "杂志总监": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "化妆助理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "Shane的助理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "造型助理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "杂志主编": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "造型师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "总监": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "化妆师小姐姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "爸爸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵柯": {
+    "aliases": [
+      "吃瓜小木可",
+      "柯子",
+      "赵队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小师弟": {
+    "aliases": [
+      "小齐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "齐楷": {
+    "aliases": [
+      "小齐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "商思睿的助理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "节目编导": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "作者": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "节目组": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "化妆师": {
+    "aliases": [
+      "化妆师姐姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老四儿": {
+    "aliases": [
+      "老四"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "程哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "昆导": {
+    "aliases": [
+      "昆城"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "西装男": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小女孩": {
+    "aliases": [
+      "小演员"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "徐子曦": {
+    "aliases": [
+      "新人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "昆城": {
+    "aliases": [
+      "城城城子",
+      "导演",
+      "昆城导演",
+      "昆导"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "制片人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "男演员": {
+    "aliases": [
+      "女孩'父亲'",
+      "搭戏的男演员"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "习晖": {
+    "aliases": [
+      "舅舅"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "昆城导演": {
+    "aliases": [
+      "导演"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "钟鹤南": {
+    "aliases": [
+      "父亲",
+      "钟老先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "钟池": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "夏习清的母亲": {
+    "aliases": [
+      "妈妈",
+      "母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "魏旻": {
+    "aliases": [
+      "魏家小少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周自璟": {
+    "aliases": [
+      "哥哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Angelica": {
+    "aliases": [
+      "董事长助理",
+      "高个儿女人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "魏成": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大堂负责人": {
+    "aliases": [
+      "经理"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "老周": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "笑笑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "高坤": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江桐": {
+    "aliases": [
+      "桐桐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "飞哥": {
+    "aliases": [
+      "司机师傅",
+      "大哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "婆婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨博": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "刺青哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿杰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "副导演": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿龙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "高大的人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "戈雅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卡夫卡": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "保罗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋念": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "玲玲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "晓梦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "大姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林叔叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "夏习清的父亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江桐的母亲": {
+    "aliases": [
+      "女人",
+      "妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许编": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "阿明老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郭阳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "程启明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿奇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "习老爷子": {
+    "aliases": [
+      "外公"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "习昀凯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小叔叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋喻": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "乐乐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "主MC": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "另一个主持人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "司机": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周母": {
+    "aliases": [
+      "太太",
+      "母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周父": {
+    "aliases": [
+      "父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "伽拉忒亚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "皮格马利翁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿佛洛狄忒": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "王小小小全": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "造型师小姐姐": {
+    "aliases": [
+      "造型师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "助理": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "Thief": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "习鹤微": {
+    "aliases": [
+      "习老爷子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "红姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

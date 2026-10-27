@@ -1,0 +1,437 @@
+{
+  "贺兰瓷": {
+    "aliases": [
+      "吾妻",
+      "夫人",
+      "嫂子",
+      "小姐",
+      "小瓷",
+      "少夫人",
+      "新娘子",
+      "瓷瓷",
+      "臣妇",
+      "贺兰夫人",
+      "贺兰小姐",
+      "贺兰氏"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陆无忧": {
+    "aliases": [
+      "大人",
+      "夫君",
+      "新科陆状元",
+      "无忧公子",
+      "状元公",
+      "状元郎",
+      "陆公子",
+      "陆六元",
+      "陆大人",
+      "陆状元",
+      "陆讲官",
+      "陆霁安",
+      "霁安",
+      "霁安兄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "花未灵": {
+    "aliases": [
+      "未灵"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "慕凌": {
+    "aliases": [
+      "前皇孙",
+      "怀瑾太子后裔",
+      "慕公子",
+      "镇安王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "柳通判": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "怀瑾太子": {
+    "aliases": [
+      "太子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顺帝": {
+    "aliases": [
+      "圣上",
+      "父皇",
+      "萧怀琸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "楚总兵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大皇子": {
+    "aliases": [
+      "大殿下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "萧南清": {
+    "aliases": [
+      "三殿下",
+      "三皇子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "丽妃": {
+    "aliases": [
+      "丽贵妃",
+      "母妃"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "敬贵妃": {
+    "aliases": [
+      "敬妃"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许皇后": {
+    "aliases": [
+      "皇后",
+      "皇后娘娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "萧南洵": {
+    "aliases": [
+      "二殿下",
+      "二皇子",
+      "兄长",
+      "殿下",
+      "洵儿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贺兰谨": {
+    "aliases": [
+      "她爹",
+      "爹",
+      "老爷",
+      "贺兰大人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姚千雪": {
+    "aliases": [
+      "表姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "彭公公": {
+    "aliases": [
+      "彭应"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "镇安王": {
+    "aliases": [
+      "言将军"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卫国公": {
+    "aliases": [
+      "邓统领"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "永宁侯": {
+    "aliases": [
+      "郑统领"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大皇子妃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "萧南泊": {
+    "aliases": [
+      "大皇子",
+      "皇长子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "萧韶安": {
+    "aliases": [
+      "公主",
+      "韶安",
+      "韶安公主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "霜枝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "贺兰简": {
+    "aliases": [
+      "大舅子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林章": {
+    "aliases": [
+      "少彦",
+      "林兄",
+      "林公子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "丽贵妃": {
+    "aliases": [
+      "丽氏"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "二皇子": {
+    "aliases": [
+      "二殿下",
+      "她哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘公子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘大人": {
+    "aliases": [
+      "刘尚书"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "姚千雪的母亲": {
+    "aliases": [
+      "她姑姑",
+      "贺兰瓷她姑姑"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "于公子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "于大人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "圣上": {
+    "aliases": [
+      "她父皇"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女官": {
+    "aliases": [
+      "国字脸女官"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "御医": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "明神医": {
+    "aliases": [
+      "方士明神医"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐阁老": {
+    "aliases": [
+      "恩师",
+      "美髯公"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "青叶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "魏二小姐": {
+    "aliases": [
+      "魏小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "紫竹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "玉莲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "若颜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "未灵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李廷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "二殿下": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卫国公夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "康宁侯二小姐": {
+    "aliases": [
+      "魏二小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "巡按御史": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "夫子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "北狄小王子": {
+    "aliases": [
+      "少年人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贴身太监": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "韶安公主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "楚澜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "徐近时": {
+    "aliases": [
+      "徐阁老"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈一光": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王义全": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "平江伯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "玉娇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "齐川": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周宁安": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "程吏员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "青莲教教主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

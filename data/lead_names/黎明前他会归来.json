@@ -1,0 +1,29 @@
+{
+  "裴川": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "Satan",
+      "satan",
+      "小裴",
+      "小裴川",
+      "川哥",
+      "裴川"
+    ]
+  },
+  "贝瑶": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "校花",
+      "瑶瑶",
+      "贝瑶"
+    ]
+  }
+}

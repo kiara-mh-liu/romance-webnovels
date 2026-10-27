@@ -1,0 +1,360 @@
+{
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "客人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "先帝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "今上": {
+    "aliases": [
+      "二皇子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宁亲王": {
+    "aliases": [
+      "六皇子",
+      "宁王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "钟贵妃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小钟妃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "太祖皇帝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宁王妃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "黔安王": {
+    "aliases": [
+      "宁王世子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "钟宛": {
+    "aliases": [
+      "大哥",
+      "小钟宛",
+      "归远",
+      "钟少爷",
+      "钟才子"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "郁小王爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郁赦": {
+    "aliases": [
+      "世子",
+      "主子",
+      "子宥",
+      "小子宥",
+      "归远",
+      "郁子宥",
+      "郁小王爷",
+      "郁王"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "冯管家": {
+    "aliases": [
+      "老人家"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宣瑞": {
+    "aliases": [
+      "大哥",
+      "王爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "崇安帝": {
+    "aliases": [
+      "二皇子",
+      "今上",
+      "圣上",
+      "皇上",
+      "皇伯父",
+      "皇兄",
+      "皇帝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宣从心": {
+    "aliases": [
+      "从心",
+      "小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宣琼": {
+    "aliases": [
+      "五殿下",
+      "五皇子",
+      "琼儿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林思": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宣瑜": {
+    "aliases": [
+      "小宣瑜",
+      "小殿下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宣昕": {
+    "aliases": [
+      "五皇子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宁王": {
+    "aliases": [
+      "宁王爷",
+      "父王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "严平山": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老太监": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小内侍": {
+    "aliases": [
+      "小太监"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郁王爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "管事": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "仆役": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郁妃": {
+    "aliases": [
+      "娘娘",
+      "郁妃娘娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宣琼的随从": {
+    "aliases": [
+      "侍从"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小太监": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小丫头": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宣璟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "汤钦": {
+    "aliases": [
+      "老太监"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "二皇子妃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "安国长公主": {
+    "aliases": [
+      "公主",
+      "长公主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郁慕诚": {
+    "aliases": [
+      "大哥",
+      "王爷",
+      "郁王",
+      "郁王爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "史宏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郁妃娘娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老太医": {
+    "aliases": [
+      "太医"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "史老太傅": {
+    "aliases": [
+      "老太傅"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "汤铭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "太医": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "少卿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "皇帝": {
+    "aliases": [
+      "皇兄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "淑妃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郁王": {
+    "aliases": [
+      "郁幕诚"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郁赦生母": {
+    "aliases": [
+      "那个女人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "太后": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "王妃": {
+    "aliases": [
+      "宁王王妃"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "史今": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "校书太监": {
+    "aliases": [
+      "太监"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孙阁老": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "长公主": {
+    "aliases": [
+      "安国长公主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郁幕诚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

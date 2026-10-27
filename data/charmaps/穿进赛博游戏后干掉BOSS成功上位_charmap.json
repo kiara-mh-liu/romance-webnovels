@@ -1,0 +1,289 @@
+{
+  "隗辛": {
+    "aliases": [
+      "233",
+      "剥夺者",
+      "富婆",
+      "矛头蝮",
+      "辛辛",
+      "黑蛇"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "女"
+  },
+  "张妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "何康时": {
+    "aliases": [
+      "猎隼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "瓦列里": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老头": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏蓉": {
+    "aliases": [
+      "无光的灰烬"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "谢甘青": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郁奇文": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "元潞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "方治": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "剥夺者233号": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "代行者": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "大爷": {
+    "aliases": [
+      "夜跑的大爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "便利店店主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "舒旭尧": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "亚当": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "唐冠": {
+    "aliases": [
+      "唐先生",
+      "白鸽"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李莞然": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋听双": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "人面鬼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "伊甸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "刺蔷薇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "银面": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "归零": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "夜蝉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "琥珀": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "季宣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Ghost": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "夏娃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "于寒雪": {
+    "aliases": [
+      "剥夺者9908号"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "奥格斯": {
+    "aliases": [
+      "777号",
+      "剥夺者777号"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "柳叶刀": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卫鲤": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "金环": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "习凉": {
+    "aliases": [
+      "乌稍"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "萨曼托": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "钟信鸥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "哈里曼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "天使": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黑曜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蒋玫玫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "安君浩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "安元勋": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "琥珀黑曜": {
+    "aliases": [
+      "黑曜"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "门涅托": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陈知秋": {
+    "aliases": [
+      "陈博士"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "雷尼尔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "龙博士": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "迪伦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林新霁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孟菁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "贺高谊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

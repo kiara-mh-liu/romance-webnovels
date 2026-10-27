@@ -1,0 +1,233 @@
+{
+  "孟听": {
+    "aliases": [
+      "听听",
+      "小老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "舒兰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "舒爸爸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江忍": {
+    "aliases": [
+      "忍哥",
+      "江少",
+      "江总",
+      "骏阳太子爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老江总": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贺俊明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "方谭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "舒杨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "樊惠茵": {
+    "aliases": [
+      "樊老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "赵暖橙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "关小叶": {
+    "aliases": [
+      "班长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "彭波": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何翰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张依依": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "付文飞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "护士长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "舒志桐": {
+    "aliases": [
+      "爸",
+      "舒爸爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "唐晓丽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "洪辉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈羽晴": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "刘小怡": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "曾玉洁": {
+    "aliases": [
+      "妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "孟听的外公": {
+    "aliases": [
+      "外公"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孟听的外婆": {
+    "aliases": [
+      "外婆"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "徐迦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋琴琴": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "文生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "付老师": {
+    "aliases": [
+      "老付",
+      "语文老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "校长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "司机师傅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "邹盛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李逸龙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "负责人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "闻睿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "高义": {
+    "aliases": [
+      "高叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杜栋梁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "江季显": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋欢欢": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈烁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江奶奶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "兰姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

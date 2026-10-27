@@ -1,0 +1,29 @@
+{
+  "玄悯": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "小师父",
+      "年轻和尚",
+      "玄悯",
+      "秃驴"
+    ]
+  },
+  "薛闲": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "姓薛的",
+      "孽障",
+      "祖宗",
+      "薛小少爷",
+      "薛闲"
+    ]
+  }
+}

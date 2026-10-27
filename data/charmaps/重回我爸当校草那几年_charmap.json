@@ -1,0 +1,210 @@
+{
+  "陆嫣": {
+    "aliases": [
+      "二小姐",
+      "小丫头",
+      "小嫣",
+      "闺女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小贩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陆臻": {
+    "aliases": [
+      "你爸",
+      "大少爷",
+      "父亲",
+      "老爸",
+      "陆大少爷",
+      "陆少"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "舒梦绯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "沈括": {
+    "aliases": [
+      "括括",
+      "沈叔",
+      "沈哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梁庭": {
+    "aliases": [
+      "梁叔",
+      "梁庭叔",
+      "梁庭叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "施雅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "齐玉嬛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "莹莹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "梁亭": {
+    "aliases": [
+      "梁亭叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆简": {
+    "aliases": [
+      "陆总",
+      "陆简叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孟知宁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李婶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "叶迦淇": {
+    "aliases": [
+      "迦淇哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦皓": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "简瑶": {
+    "aliases": [
+      "嫂子",
+      "简爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "钟恺": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "叶叔叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "乔楠": {
+    "aliases": [
+      "贝斯手"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "爆炸头": {
+    "aliases": [
+      "鼓手"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李阿姨": {
+    "aliases": [
+      "保姆"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "沈建寻": {
+    "aliases": [
+      "沈叔",
+      "沈爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐淼淼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陶嘉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许盼阳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "曹志达": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "奥菲娜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "杨晏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "辅导员": {
+    "aliases": [
+      "老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陆小嫣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "苏珊": {
+    "aliases": [
+      "苏珊女士"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "吴钰琪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "乔笙笙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

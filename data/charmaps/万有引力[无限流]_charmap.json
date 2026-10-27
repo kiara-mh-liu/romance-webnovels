@@ -1,0 +1,2296 @@
+{
+  "李银航": {
+    "aliases": [
+      "小银行",
+      "李bank",
+      "李同学",
+      "立方舟",
+      "银航",
+      "银航小改改"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "班长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "中年化学老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "主妇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "丈夫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女儿": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "司机": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蘑菇": {
+    "aliases": [
+      "DM1",
+      "NPC蘑菇头"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "南舟": {
+    "aliases": [
+      "南先生",
+      "南哥",
+      "南极星",
+      "南老师",
+      "大佬",
+      "大魔王",
+      "宝贝儿",
+      "小人鱼",
+      "小纸人",
+      "小船",
+      "恶魔",
+      "猫猫",
+      "立方舟",
+      "立方舟-南舟",
+      "童话朋友",
+      "罗堰",
+      "舟",
+      "舟舟",
+      "黑发青年"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵光禄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江舫": {
+    "aliases": [
+      "Joker",
+      "圣子",
+      "小儿子",
+      "小洛多卡先生",
+      "江同学",
+      "洛多卡",
+      "洛多卡蒙托洛卡",
+      "琴师",
+      "老大",
+      "舫哥",
+      "苹果树先生",
+      "苹果树女士",
+      "银发青年"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "兔子皮卡": {
+    "aliases": [
+      "兔子",
+      "皮卡"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "吴玉凯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢洋洋": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "南极星": {
+    "aliases": [
+      "宠物",
+      "小东西",
+      "小宠物",
+      "小家伙",
+      "小怪物",
+      "小蜜袋鼯",
+      "小鼯鼠",
+      "蜜袋鼯",
+      "邵明哲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "张颐": {
+    "aliases": [
+      "永生-张颐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "调酒师小姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "耳钉男": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋海凝": {
+    "aliases": [
+      "女孩",
+      "宋",
+      "年轻姑娘",
+      "海凝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "狼NPC": {
+    "aliases": [
+      "狼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "“南舟”": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "眼球": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "哥哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "妹妹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "樵夫": {
+    "aliases": [
+      "樵夫NPC",
+      "父亲",
+      "爸爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "继母": {
+    "aliases": [
+      "金发少女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郑星河": {
+    "aliases": [
+      "小郑",
+      "男尸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "父亲": {
+    "aliases": [
+      "樵夫"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "锡兵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大灰狼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林之淞": {
+    "aliases": [
+      "小林",
+      "林小弟",
+      "蝉纹"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢什么": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "女巫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "江舫父亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小鸟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦亚东": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "英格尔": {
+    "aliases": [
+      "小鸟",
+      "沉默的小鸟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "为英格尔哭泣的孩子": {
+    "aliases": [
+      "小孩子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "母亲": {
+    "aliases": [
+      "妻子",
+      "江女士"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "曲老板": {
+    "aliases": [
+      "曲金沙"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小美人鱼": {
+    "aliases": [
+      "人鱼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "车洁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "夏玉实": {
+    "aliases": [
+      "夏姑娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小人鱼": {
+    "aliases": [
+      "小美人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "苹果树女士": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "男A": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "男B": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大脑的主人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "狙击手": {
+    "aliases": [
+      "伏击枪手",
+      "持枪者"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "隐藏男人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女音": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "刘骁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "母鸡店长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "姜虹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "暴躁男": {
+    "aliases": [
+      "人高马大的男人",
+      "粗暴男"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "幻影匕首原主": {
+    "aliases": [
+      "匕首男"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孙国境": {
+    "aliases": [
+      "为首的肌肉男",
+      "男人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "罗阁": {
+    "aliases": [
+      "魂斗罗1号"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "齐天允": {
+    "aliases": [
+      "狗头军师",
+      "魂斗罗2号"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "铁翼男": {
+    "aliases": [
+      "男人",
+      "鸟人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "洪龙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏良浩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈江洋": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈美冰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "邵倩": {
+    "aliases": [
+      "队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "易水歌": {
+    "aliases": [
+      "人偶脑袋",
+      "傀儡师易水歌"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢相玉": {
+    "aliases": [
+      "小谢",
+      "谢先生",
+      "谢老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "岑副总工": {
+    "aliases": [
+      "岑副工"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "莫工": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "肌肉男": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小跟班": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "储晓钢": {
+    "aliases": [
+      "平安-储晓钢"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "钟晓奎": {
+    "aliases": [
+      "九鼎-钟晓奎"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "裁判": {
+    "aliases": [
+      "白髯苍苍的裁判",
+      "老者",
+      "老裁判"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "青年": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈夙峰": {
+    "aliases": [
+      "小孩儿",
+      "队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "虞退思": {
+    "aliases": [
+      "虞哥",
+      "虞律",
+      "虞律师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈夙夜": {
+    "aliases": [
+      "哥哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈洁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "健身教练": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "瘦猴": {
+    "aliases": [
+      "侯清"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏美萤": {
+    "aliases": [
+      "少女",
+      "朝晖-苏美萤",
+      "粉毛少女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "蜘蛛男": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "A": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "B": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "C": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "肉山": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "魏成化": {
+    "aliases": [
+      "大个子",
+      "老魏",
+      "肉山"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "任良骥": {
+    "aliases": [
+      "蜘蛛男"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "隐身男": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "眼镜男": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王华藏": {
+    "aliases": [
+      "复制眼镜男",
+      "眼镜男",
+      "那位眼镜先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "艾实": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈偲偲": {
+    "aliases": [
+      "女友",
+      "女孩"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "男青年": {
+    "aliases": [
+      "专职奶妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "房永年": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "镜男": {
+    "aliases": [
+      "精英男"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小个子青年": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "劳哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "精英男": {
+    "aliases": [
+      "眼镜男"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小个子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周澳": {
+    "aliases": [
+      "副队",
+      "周副队",
+      "编钟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贺银川": {
+    "aliases": [
+      "勾践",
+      "贺队",
+      "贺队长",
+      "队长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "唐宋": {
+    "aliases": [
+      "唐先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "元明清": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "盛宜民": {
+    "aliases": [
+      "对方队长",
+      "老盛"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "策划组": {
+    "aliases": [
+      "节目组",
+      "诸组",
+      "转播室",
+      "转播组"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "策划组的头": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "副组长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆比方": {
+    "aliases": [
+      "奔马",
+      "小陆"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梁漱": {
+    "aliases": [
+      "军医",
+      "宫灯"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "亚当": {
+    "aliases": [
+      "元明清"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "曲金沙": {
+    "aliases": [
+      "曲老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "范吉": {
+    "aliases": [
+      "飞熊"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "全睿思": {
+    "aliases": [
+      "逐日"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "石高寒": {
+    "aliases": [
+      "飞燕"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "服务员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "韩梅梅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李雷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "曹树光": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "马小裴": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "邵明哲": {
+    "aliases": [
+      "南极星"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "导游": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "降头师": {
+    "aliases": [
+      "大师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "司仪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "师兄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "男人": {
+    "aliases": [
+      "变态男",
+      "父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "媳妇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小女孩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "师父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "值班警察": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "瘦猴降头师": {
+    "aliases": [
+      "瘦猴",
+      "降头师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "砂楚": {
+    "aliases": [
+      "二徒弟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "巴坤": {
+    "aliases": [
+      "大徒弟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "颂帕": {
+    "aliases": [
+      "坤颂帕",
+      "师爷",
+      "帕颂"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "基思": {
+    "aliases": [
+      "基思牧师",
+      "牧师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "雪莱公爵": {
+    "aliases": [
+      "公爵",
+      "公爵先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "立方舟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "潜导": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "船长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小船员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "坛中男人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "海员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "马来客人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "看管船只的小哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "南舟的母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "南舟的妹妹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "永无": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "苹果树先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "占叻": {
+    "aliases": [
+      "影子杀手",
+      "怪物"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "坤颂帕": {
+    "aliases": [
+      "神"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "小红": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "服务生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "卞星文": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黄工": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "总导演": {
+    "aliases": [
+      "导演"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "总负责人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "导演": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "中年男子": {
+    "aliases": [
+      "男人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "学长": {
+    "aliases": [
+      "接引人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "唐先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "工长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "沈秋燕": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "佘": {
+    "aliases": [
+      "余"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘荣瑞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孙若微": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "林祥君": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "神父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "神": {
+    "aliases": [
+      "祂"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "小耗子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "朝晖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "荷官": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "叠码仔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "如梦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "莫总工": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小明的爸爸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小明的姐姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈夙峰的哥哥": {
+    "aliases": [
+      "哥哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "戴学林": {
+    "aliases": [
+      "弟弟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "戴学斌": {
+    "aliases": [
+      "哥哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小组长": {
+    "aliases": [
+      "信息组组长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "高维": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "策略组组长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "监听部": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "大叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "虞哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "策略组": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "虹霓": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "文嘉胜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姜正平": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "成梨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张永吉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姐姐": {
+    "aliases": [
+      "女儿",
+      "小明的姐姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "爱人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "队员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "基思牧师": {
+    "aliases": [
+      "基思",
+      "基思先生",
+      "基思小同志",
+      "牧师",
+      "牧师大人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "华偲偲": {
+    "aliases": [
+      "小华"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "班杭": {
+    "aliases": [
+      "耳钉男"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "关俊良": {
+    "aliases": [
+      "俊良",
+      "关哥",
+      "大哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵黎瑞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "公爵": {
+    "aliases": [
+      "世袭的小公爵",
+      "公爵先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "雪莱": {
+    "aliases": [
+      "公爵先生",
+      "小公爵",
+      "少年巫师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "燕尾服": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "罗德医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "燕尾服执事": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏青窈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "爸爸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "执事": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "被附身的关俊良": {
+    "aliases": [
+      "“关俊良”"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "佛拉士": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "老康": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "报信人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "访客": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "阿米": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "阚博文": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "博尔赫斯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "耶稣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "哈里斯": {
+    "aliases": [
+      "哈里斯执事"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "牧师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小公爵": {
+    "aliases": [
+      "公爵"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "队友": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "主管": {
+    "aliases": [
+      "主管先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "高维测试员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "研究员A": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "研究员B": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "主管先生": {
+    "aliases": [
+      "主管"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赞助商先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "主策划": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "高维人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "南舟的爸爸": {
+    "aliases": [
+      "爸爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "南舟的妈妈": {
+    "aliases": [
+      "妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "银航": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "盒中的南舟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "盒中的江舫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "【南舟】": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "【江舫】": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "少女": {
+    "aliases": [
+      "学生",
+      "绘画少女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "{江舫}": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "{南舟}": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "原南舟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "原江舫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江舫的下属": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "南舟_NPC": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "\"南舟\"": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "游戏内南舟": {
+    "aliases": [
+      "{南舟}",
+      "“南舟”",
+      "他",
+      "你",
+      "我"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "游戏内江舫": {
+    "aliases": [
+      "{江舫}",
+      "他",
+      "你",
+      "我"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "本体南舟": {
+    "aliases": [
+      "【南舟】",
+      "乙方",
+      "南舟",
+      "真正的南舟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "本体江舫": {
+    "aliases": [
+      "【江舫】",
+      "江舫",
+      "真正的江舫"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "列车管理员": {
+    "aliases": [
+      "甲方"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "乘务员": {
+    "aliases": [
+      "NPC",
+      "检票员"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "沙盒中的南舟": {
+    "aliases": [
+      "“南舟”"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "玩家A": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "玩家B": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "NPC": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "邪神": {
+    "aliases": [
+      "神明"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "胖子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "罗堰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "兔女郎荷官": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "列车员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "麦丁森": {
+    "aliases": [
+      "米基麦丁森",
+      "麦丁森先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "皮卡": {
+    "aliases": [
+      "钢铁兔子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "侍者": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卢璐露": {
+    "aliases": [
+      "慢跑爱好者",
+      "铿锵小玫瑰"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "楚微": {
+    "aliases": [
+      "门面妹子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陆栗子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "麦丁森先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女声": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "钢铁兔子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "大爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老警员": {
+    "aliases": [
+      "老警官",
+      "警官"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "上级": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "老人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老警官": {
+    "aliases": [
+      "老警员"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "院长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "主治医师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "护士": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小周": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "楚纠": {
+    "aliases": [
+      "主治医师",
+      "主治医生",
+      "医生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏大爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老板娘": {
+    "aliases": [
+      "老太太"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小工": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "旅舍老板娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "僧侣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "学弟": {
+    "aliases": [
+      "男生",
+      "矮个子学弟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "健身教练小申": {
+    "aliases": [
+      "小申"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "为首的男人": {
+    "aliases": [
+      "男人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "胡力": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "副社长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "系统": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "老头": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鬼": {
+    "aliases": [
+      "鬼鬼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "宿管阿姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "江舫的父亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "建筑系的南舟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "室友甲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "室友乙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "室友丙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "副教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "郁旻": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "刘硕琪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "左嘉明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "常山河": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "窦教练": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "美国女孩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "管理员": {
+    "aliases": [
+      "外国女人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宿管老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "克鲁茨先生": {
+    "aliases": [
+      "父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江女士": {
+    "aliases": [
+      "母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "兔女郎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "刺青师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "二老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "卡宾先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "物理老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "戒酒中心工作人员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王尚月": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "张海": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "曾强": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "葛燕飞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "李隽星": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "莫朝勇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "方冕": {
+    "aliases": [
+      "石油"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "支荀": {
+    "aliases": [
+      "导演"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "林奇兵": {
+    "aliases": [
+      "先锋"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刺猬头": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女队员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "松鼠服务生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "顺风": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "南山": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "苏堤": {
+    "aliases": [
+      "永生-苏堤"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "中年男人": {
+    "aliases": [
+      "大哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "锤子男": {
+    "aliases": [
+      "姓鲁的队长锤子男",
+      "队长",
+      "鲁队"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "熊似的男人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "窥视者": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黑熊男": {
+    "aliases": [
+      "熊男"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "壁虎男": {
+    "aliases": [
+      "袁哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "冰锄女": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "机械女音": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "熊男": {
+    "aliases": [
+      "李哥",
+      "熊男李哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "壁虎游墙男": {
+    "aliases": [
+      "壁虎男"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "青铜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "半身女": {
+    "aliases": [
+      "彭姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "碎身男人": {
+    "aliases": [
+      "半脸男人",
+      "碎冰冰"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "高寒": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李哥": {
+    "aliases": [
+      "熊男"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "彭姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "南舟的父母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "小母鸡NPC": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "青铜众人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "苹果脸少女": {
+    "aliases": [
+      "甜品店的店主",
+      "苹果脸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "苹果脸少女的妹妹": {
+    "aliases": [
+      "小姑娘"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "彩色蘑菇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "作者": {
+    "aliases": [
+      "漫画家永无"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "DM": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "兔子": {
+    "aliases": [
+      "钢铁兔子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "女皇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小谢": {
+    "aliases": [
+      "谢相玉"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "仲老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "前台小姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "富二代": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "雇主": {
+    "aliases": [
+      "宿主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "凸肚腩大叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "干尸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "独腿锡兵": {
+    "aliases": [
+      "独腿锡兵NPC"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "江舫的母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "年轻少女": {
+    "aliases": [
+      "女孩"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "金发少女": {
+    "aliases": [
+      "NPC",
+      "少女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "安徒生": {
+    "aliases": [
+      "安徒生老爷子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "圣母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "公主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "马良": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "琴师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "海凝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

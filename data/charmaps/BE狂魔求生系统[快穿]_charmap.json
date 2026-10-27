@@ -1,0 +1,303 @@
+{
+  "郁宁": {
+    "aliases": [
+      "Nathan"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "南柯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "店长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "房东": {
+    "aliases": [
+      "公寓的主人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "养母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "女同事": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "上司": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "女孩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许其琛": {
+    "aliases": [
+      "先生",
+      "叶涵",
+      "孙霖",
+      "季梦泽",
+      "小梦泽",
+      "小祖宗",
+      "小许",
+      "梦泽",
+      "琛琛",
+      "许先生",
+      "许小朋友"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "陈安平": {
+    "aliases": [
+      "陈导"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林然": {
+    "aliases": [
+      "林老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白翊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈焕": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "0901": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "李芸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "瞿清": {
+    "aliases": [
+      "瞿编"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小小": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "黄毛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "牧遥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "8号": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小苍": {
+    "aliases": [
+      "余苍"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宁铮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "齐萌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "地中海": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林念之": {
+    "aliases": [
+      "林小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "云妞": {
+    "aliases": [
+      "小丫头"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张大娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋沅言": {
+    "aliases": [
+      "小少爷",
+      "小祖宗",
+      "少爷",
+      "慕汝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "伙房大姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋沅言的母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋太太": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋老爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢老爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何雁茵": {
+    "aliases": [
+      "何小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "房东太太": {
+    "aliases": [
+      "房东"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "Anna": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "苏凛": {
+    "aliases": [
+      "苏医生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆暄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "班长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "副班长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "方雅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "夏知许": {
+    "aliases": [
+      "小太阳",
+      "小许",
+      "林然",
+      "知许"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈放": {
+    "aliases": [
+      "放哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "夏妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "数学老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "英语老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "许其琛的同桌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

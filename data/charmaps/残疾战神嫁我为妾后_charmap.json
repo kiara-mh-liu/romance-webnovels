@@ -1,0 +1,767 @@
+{
+  "靖王 (原身)": {
+    "aliases": [
+      "靖王殿下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "皇上": {
+    "aliases": [
+      "后主",
+      "圣上",
+      "天子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍无咎": {
+    "aliases": [
+      "主上",
+      "主儿",
+      "主子",
+      "他们将军",
+      "他家将军",
+      "北梁霸王",
+      "叛将",
+      "大将军",
+      "大梁战神",
+      "夫人",
+      "定北侯",
+      "将军",
+      "战神",
+      "残废",
+      "王爷",
+      "皇后",
+      "老攻",
+      "霍二爷",
+      "霍大将军",
+      "霍夫人",
+      "霍将军",
+      "霍战神",
+      "靖王",
+      "靖王殿下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江随舟": {
+    "aliases": [
+      "主子",
+      "五弟",
+      "五皇弟",
+      "亲王",
+      "南景秦王",
+      "夫君",
+      "新帝",
+      "本王",
+      "殿下",
+      "江氏",
+      "江舜恒",
+      "王爷",
+      "皇上",
+      "皇帝陛下",
+      "老五",
+      "讲师",
+      "那人",
+      "那位殿下",
+      "那位靖王",
+      "那公子",
+      "霍夫人",
+      "靖王",
+      "靖王殿下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小侍女": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "太监": {
+    "aliases": [
+      "男子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孟潜山": {
+    "aliases": [
+      "傻太监",
+      "大公公",
+      "太监",
+      "小太监",
+      "潜山公公"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周府医": {
+    "aliases": [
+      "府医"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "景朝定北侯": {
+    "aliases": [
+      "他父亲",
+      "父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "景灵帝": {
+    "aliases": [
+      "灵帝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍无咎的叔父": {
+    "aliases": [
+      "他叔父",
+      "叔父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "景后主": {
+    "aliases": [
+      "后主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江随舟的父亲": {
+    "aliases": [
+      "父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江随舟的母亲": {
+    "aliases": [
+      "母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "江随舟的弟弟": {
+    "aliases": [
+      "弟弟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "齐旻": {
+    "aliases": [
+      "大司徒",
+      "太常令",
+      "齐大人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "靖王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江舜恒": {
+    "aliases": [
+      "后主",
+      "景幽帝",
+      "狗皇帝",
+      "皇上",
+      "皇帝",
+      "陛下",
+      "龙椅上那位"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "庞绍": {
+    "aliases": [
+      "叔父",
+      "国舅爷",
+      "大司徒",
+      "大将军",
+      "庞大人",
+      "庞老儿",
+      "老爷",
+      "舅父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍玉衍": {
+    "aliases": [
+      "太子",
+      "太子殿下",
+      "梁太子",
+      "殿下",
+      "霍大哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "万户": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "将领": {
+    "aliases": [
+      "万户",
+      "武将"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "昭元帝": {
+    "aliases": [
+      "先皇",
+      "北梁的新帝",
+      "叔父",
+      "皇上",
+      "陛下",
+      "霍无咎的叔父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "魏楷": {
+    "aliases": [
+      "小厮"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李长宁": {
+    "aliases": [
+      "老大夫"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "娄钺": {
+    "aliases": [
+      "她爹",
+      "娄大将军",
+      "娄将军",
+      "楼将军"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "娄婉君": {
+    "aliases": [
+      "娄小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李晟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "定北侯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小太监": {
+    "aliases": [
+      "那太监"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍无咎的父亲": {
+    "aliases": [
+      "他父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍玉衍的父亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍无咎的大伯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍姝": {
+    "aliases": [
+      "姝儿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "原主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "季攸": {
+    "aliases": [
+      "上司",
+      "季尚书",
+      "礼部尚书"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "后主": {
+    "aliases": [
+      "君王",
+      "昭元帝",
+      "景帝",
+      "景幽帝",
+      "江舜恒",
+      "皇上",
+      "皇帝",
+      "臃肿的胖子",
+      "陛下"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小厮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杜公子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "聂淙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老妪": {
+    "aliases": [
+      "聂淙的祖母"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "为首的地痞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "书生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "父皇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孙远": {
+    "aliases": [
+      "小厮"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "桃枝": {
+    "aliases": [
+      "侍女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "顾夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "太子殿下": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张大人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "纪泓承": {
+    "aliases": [
+      "大傻个",
+      "姓纪的",
+      "纪大人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾长筠": {
+    "aliases": [
+      "顾夫人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐渡": {
+    "aliases": [
+      "徐夫人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "灵帝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈悌": {
+    "aliases": [
+      "陈大人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "南景后主": {
+    "aliases": [
+      "皇上"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍无咎叔父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍无咎叔父之子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "妖妃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "先帝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "军师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "太医": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "内侍": {
+    "aliases": [
+      "公公",
+      "小太监"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大太监": {
+    "aliases": [
+      "殿上太监",
+      "那太监"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "景帝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刑部侍郎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "舅父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈李氏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦柳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "门房": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦叔宝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "世子夫人": {
+    "aliases": [
+      "夫人",
+      "安国公世子才娶的妻子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "安国公世子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刑部官员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "红衣公子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "侍女": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "靖王殿下": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老大夫": {
+    "aliases": [
+      "大夫",
+      "江湖骗子",
+      "老头"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徒弟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大夫徒弟": {
+    "aliases": [
+      "徒弟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "庞太后": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "吴千帆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老侯爷": {
+    "aliases": [
+      "侯爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陛下": {
+    "aliases": [
+      "圣上",
+      "皇上"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "跪伏刑部官员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "旁侧刑部官员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "太祖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "太宗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵敦庭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "六品官": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "将军": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "属下": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "官员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "侍从": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "太子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "庞枞": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍老侯爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "景幽帝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "娄将军": {
+    "aliases": [
+      "娄钺"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "唐癸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "好友": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏州知府": {
+    "aliases": [
+      "岭南总督"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "豪绅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "礼部尚书": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍伯父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "方兆和": {
+    "aliases": [
+      "前任苏州知府",
+      "岭南总督"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "庞炜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "聂尧": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老宦官": {
+    "aliases": [
+      "旁边的太监",
+      "那老太监"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "北梁新帝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "先皇帝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "兵卒": {
+    "aliases": [
+      "来报的人",
+      "那将士"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

@@ -1,0 +1,286 @@
+word,primary,tags,observable_from_outside,notes
+说,speech,speech,yes,
+想,interiority-cognition,interiority-cognition,no,
+笑,smiling,smiling,yes,
+问,speech,speech,yes,
+觉得,interiority-cognition,interiority-cognition,no,
+走,motion,motion,yes,
+知道,interiority-cognition,interiority-cognition,no,
+站,motion,lack-of-motion;motion,yes,position in space
+听,perception,perception,no,
+让,other,other;relational,ambiguous,"it's like a passive verb construct ""allows smb to"""
+发现,interiority-cognition,interiority-cognition,no,
+看到,perception,perception,no,看到 is more perception-associated than 看 or other more visible kinds of looking like 凝望
+说话,speech,speech,yes,
+带,other,other,ambiguous,"can be ""bring"" or ""with a particular air"""
+愣,exterior-cognition,exterior-cognition,yes,
+抱,intimacy-affection,intimacy-affection;physical-contact,yes,"mostly romantic, sometimes holding other things in one's arms, or holding feelings like 抱有希望 (less common)"
+看见,perception,perception,no,same as 看到
+想到,interiority-cognition,interiority-cognition,no,
+靠,motion,intimacy-affection;motion,yes,mostly leaning against a thing while standing - less commonly intimacy
+想起,interiority-cognition,interiority-cognition,no,
+感觉,interiority-emotion,interiority-cognition;interiority-emotion,no,
+抬头,general-gesture,general-gesture,yes,
+低头,general-gesture,general-gesture,yes,
+伸手,limb-movement,limb-movement,yes,
+打开,other,other,yes,physical or digital/abstract movement....
+放,object-manipulation,object-manipulation,yes,
+点头,general-gesture,general-gesture,yes,
+听到,perception,perception,no,
+点点头,general-gesture,general-gesture,yes,
+开口,speech,speech,yes,
+起身,motion,motion,yes,
+拉,limb-movement,limb-movement;physical-contact,yes,can be pulling things or people
+问道,speech,speech,yes,
+找,interiority-cognition,interiority-cognition;motion,ambiguous,can be cognitively looking for something or physical searching
+听见,perception,perception,no,
+吃,eating-drinking,eating-drinking,yes,
+抬手,limb-movement,limb-movement,yes,
+回答,speech,speech,yes,
+明白,interiority-cognition,interiority-cognition,no,
+以为,interiority-cognition,interiority-cognition,no,
+扫,looking,looking;object-manipulation,yes,almost always a way of looking
+反应,interiority-cognition,interiority-cognition,no,
+瞥,looking,looking,yes,
+翻,limb-movement,limb-movement;motion,yes,flip through something or over a wall
+沉默,speech,speech,yes,
+捏,limb-movement,intimacy-affection;limb-movement,yes,depends on where ig
+嗯,speech,speech,yes,
+收回,looking,limb-movement;looking,yes,eyes >= hands >> thoughts
+挑,facial-expression,facial-expression;object-manipulation,yes,
+揉,intimacy-affection,intimacy-affection;limb-movement,yes,"usually intimate, sometimes rubbing one's temples, etc."
+开,other,other,ambiguous,could be too many things
+准备,interiority-cognition,interiority-cognition,no,
+回到,motion,motion,yes,"going back home, etc."
+拿出,object-manipulation,object-manipulation,yes,
+给,other,other,ambiguous,pretty abstract
+接,object-manipulation,object-manipulation;other,yes,"usually accepting some sort of thing, but could be abstract"
+躺,motion,lack-of-motion;motion,yes,
+睡,eating-drinking,eating-drinking;lack-of-motion,yes,added to eating/drinking lol... physical needs?
+停,lack-of-motion,lack-of-motion,yes,"often suggests a movement, which as stopped. kinda hard to categorize."
+撑,motion,general-gesture;motion,yes,ranges from flipping over walls to umbrellas to holding chin. primarily tagged motion in space because it's often propping oneself up on something.
+怕,interiority-emotion,interiority-emotion,no,
+松,interiority-emotion,interiority-emotion;lack-of-motion,ambiguous,relief or loosen grip/collars
+扯,smiling,limb-movement;smiling,yes,"often a way to describe smiling, also sometimes tugging sleeves and things"
+抬,limb-movement,limb-movement;looking,yes,usually not 抬头 which is usually its own token
+回来,motion,motion,yes,
+打断,speech,speech,yes,
+睁开,looking,looking,yes,"suggests a state that involved eyes shut, eg sleeping or passing out lol"
+跑,motion,motion,yes,most interesting example of IRL gender not corresponding to romance gender coding. MLs don't run because running is not very in-control.
+提,object-manipulation,object-manipulation;speech,yes,"about half and half between ""mention"" and holding something"
+在,motion,motion;other,yes,hard to say what this is.....
+按,limb-movement,limb-movement,yes,ranges from press a button to press smb down
+亲,intimacy-affection,intimacy-affection,yes,
+吸,eating-drinking,eating-drinking,ambiguous,could also be smoking
+抽,limb-movement,facial-expression;limb-movement;object-manipulation,yes,
+摇头,general-gesture,general-gesture,yes,
+勾,smiling,limb-movement;smiling,yes,hand movement included in limb movement for now
+拎,limb-movement,limb-movement,yes,
+抓住,limb-movement,limb-movement,yes,
+握住,physical-contact,intimacy-affection;physical-contact,yes,
+递给,object-manipulation,object-manipulation,yes,
+压,intimacy-affection,intimacy-affection;limb-movement;physical-contact,yes,primarily kind abstract. topping or just pressing down on smth.
+松开,lack-of-motion,lack-of-motion,yes,negative movement... implies a hold.
+垂下,looking,looking,yes,
+垂,looking,looking,yes,
+闭上,general-gesture,general-gesture,yes,
+犹豫,interiority-cognition,interiority-cognition,ambiguous,
+眨,facial-expression,facial-expression,yes,
+示意,general-gesture,general-gesture,yes,
+找到,other,other,yes,
+跳,other,other,ambiguous,"could be the person or any smaller sized thing, like heartbeat or eyelid"
+喊,speech,speech,yes,
+停下,lack-of-motion,lack-of-motion,yes,same thing as before - maybe make a new category for these later on
+摇摇头,general-gesture,general-gesture,yes,
+吻,intimacy-affection,intimacy-affection,yes,
+趴,motion,motion,yes,posture is position in space...?
+记得,interiority-cognition,interiority-cognition,no,
+帮,other,other;relational,yes,"""help"" but is often used in conjunction with other actions. relational."
+放到,object-manipulation,object-manipulation,yes,
+忍住,interiority-emotion,interiority-emotion,no,
+思考,interiority-cognition,interiority-cognition,no,
+过来,motion,motion,yes,
+见到,perception,perception,no,
+回过神,interiority-cognition,interiority-cognition,ambiguous,same as 愣 in that you can kind of tell..? but also not necessarily.
+扔,object-manipulation,object-manipulation,yes,
+跟着,motion,motion;relational,yes,following
+出声,perception,perception,yes,
+心想,interiority-cognition,interiority-cognition,no,
+搭,limb-movement,intimacy-affection;limb-movement,yes,
+出现,motion,motion,yes,
+收拾,object-manipulation,object-manipulation,yes,
+确定,interiority-cognition,interiority-cognition,no,
+送,motion,motion,yes,"most frequently to see someone home (relational, like 跟 or 帮), also to give"
+怀疑,interiority-cognition,interiority-cognition;relational,no,Changed from yes to no in adjudication (agreement/adjudication.csv).
+感受,interiority-cognition,interiority-cognition,no,
+对上,looking,looking,yes,
+碰,physical-contact,intimacy-affection;physical-contact,yes,hard to separate physical contact from limb movement. i think one focuses more on the touch itself whereas the latter focuses on a motionality...
+瞪,looking,looking,yes,
+扭头,general-gesture,general-gesture,yes,
+仰头,general-gesture,general-gesture,yes,
+退,motion,motion,yes,
+轻笑,smiling,smiling,yes,
+牵,intimacy-affection,intimacy-affection;object-manipulation;smiling,yes,smiling or holding hands/object
+垂眸,looking,looking,yes,
+观察,interiority-cognition,interiority-cognition,no,
+夹,eating-drinking,eating-drinking,yes,
+感到,interiority-cognition,interiority-cognition,no,
+抵,physical-contact,physical-contact,yes,"same situation as 按 - pressing self, pressing other, against person, against wall, etc."
+担心,interiority-emotion,interiority-emotion,no,
+忘,interiority-cognition,interiority-cognition,no,
+躲,motion,motion;relational,yes,"or ""avoid"" which is abstract/relational"
+摁,object-manipulation,object-manipulation;physical-contact,yes,wow a lot of these are super versatile
+端,object-manipulation,object-manipulation,yes,
+吓,interiority-emotion,interiority-emotion,no,"may or may not be a ""shake"".... also this describes both scaring someone and getting scared"
+上前,motion,motion,yes,
+捧,object-manipulation,object-manipulation,yes,
+丢,object-manipulation,object-manipulation,yes,
+爬,motion,motion,yes,
+倚,motion,motion,yes,
+喘,general-gesture,general-gesture,yes,
+有种,other,other,no,
+收到,relational,relational,yes,usually receiving messages
+回忆,interiority-cognition,interiority-cognition,no,
+回神,interiority-cognition,interiority-cognition,no,
+搂,intimacy-affection,intimacy-affection,yes,
+捂,physical-contact,physical-contact,yes,interesting difference in usage - holding one's own wounds/head/body vs holding someone else's
+惊,interiority-emotion,interiority-emotion,no,
+捂住,physical-contact,physical-contact,yes,
+按住,object-manipulation,object-manipulation;physical-contact,yes,
+拉住,physical-contact,physical-contact,yes,
+哦,speech,speech,yes,
+下意识,interiority-cognition,interiority-cognition,no,
+缩,general-gesture,general-gesture,yes,
+决定,interiority-cognition,interiority-cognition,no,
+试图,interiority-cognition,interiority-cognition,no,
+勾起,smiling,smiling,yes,
+点开,object-manipulation,object-manipulation,yes,
+插,general-gesture,general-gesture;object-manipulation,yes,almost exclusively hands-in-pockets for straight romance MLs
+整理,object-manipulation,object-manipulation,yes,
+压低,speech,speech,yes,since it's almost always voice
+挑眉,facial-expression,facial-expression,yes,
+戳,physical-contact,physical-contact,yes,
+揽,intimacy-affection,intimacy-affection,yes,
+偏,general-gesture,general-gesture,yes,turning head
+掐,object-manipulation,object-manipulation;physical-contact,yes,
+相信,interiority-cognition,interiority-cognition,no,
+进来,motion,motion,yes,
+扬,facial-expression,facial-expression;limb-movement;smiling,yes,often smiling or brows
+睁大,looking,looking,yes,
+琢磨,interiority-cognition,interiority-cognition,no,
+冷笑,smiling,smiling,yes,
+哄,intimacy-affection,intimacy-affection;relational,yes,
+习惯,interiority-cognition,interiority-cognition,no,
+立,motion,motion,yes,
+清楚,interiority-cognition,interiority-cognition,no,
+回想,interiority-cognition,interiority-cognition,no,
+脱,object-manipulation,object-manipulation,yes,
+生气,interiority-emotion,interiority-emotion,no,"DESPITE being interiority, this is associated with MLs"
+哭,exterior-emotion,exterior-emotion,yes,
+注视,looking,looking,yes,
+缓,interiority-cognition,interiority-cognition;lack-of-motion,ambiguous,can be abstract state or actual
+呆,exterior-cognition,exterior-cognition;motion,yes,
+醒来,eating-drinking,eating-drinking,yes,"ig part of daily things,,,, but naturally you would find yourself waking up more than any other person"
+愣住,exterior-cognition,exterior-cognition,yes,
+抹,limb-movement,limb-movement;object-manipulation,yes,wipe object -> object manipulation; wipe face/eyes -> limb movement
+安慰,relational,relational;speech,yes,
+侧过,motion,motion,yes,
+啧,speech,speech,yes,
+迟疑,exterior-cognition,exterior-cognition,yes,
+陷入,other,interiority-cognition;other,ambiguous,"indicates ""sinking"" into a state. depends on the state, whether physical or mental, whether it's observable."
+想象,interiority-cognition,interiority-cognition,no,
+憋,interiority-cognition,interiority-cognition,no,same as 忍……？
+挣扎,interiority-cognition,interiority-cognition;physical-contact,ambiguous,
+学,relational,relational,yes,
+张,speech,general-gesture;speech,yes,
+扣,object-manipulation,object-manipulation,yes,
+放开,physical-contact,object-manipulation;physical-contact,yes,"implies physical contact, often a person instead of a thing"
+画,object-manipulation,object-manipulation,yes,
+看清,perception,perception,no,
+觉,interiority-cognition,interiority-cognition,no,
+含,other,other,yes,could be abstract or eyes/mouth
+俯身,motion,motion,yes,
+侧,motion,motion,yes,
+逗,relational,intimacy-affection;relational,yes,
+嗤笑,smiling,smiling,yes,
+打电话,relational,eating-drinking;relational,yes,
+睨,looking,looking,yes,
+疑惑,interiority-cognition,interiority-cognition,no,
+打字,object-manipulation,eating-drinking;object-manipulation,yes,
+刷,eating-drinking,eating-drinking,yes,mostly digital things. could be a subcategory later.
+咽,eating-drinking,eating-drinking;speech,ambiguous,
+举起,object-manipulation,limb-movement;object-manipulation,yes,
+后退,motion,motion,yes,
+望去,looking,looking,yes,
+搭理,relational,relational,yes,
+瞅,looking,looking,yes,
+叼,eating-drinking,eating-drinking,yes,"feels similar to 啧 to me in that it's a slightly ""indecency"" coded word"
+翻出,object-manipulation,object-manipulation,yes,
+掀,object-manipulation,looking;object-manipulation,yes,
+眨眨眼,looking,looking,yes,
+下楼,motion,motion,yes,
+记,interiority-cognition,interiority-cognition,no,
+哭笑不得,interiority-emotion,interiority-emotion,no,
+裹,motion,motion;object-manipulation,yes,"could be for someone else or just ""wear"" or ""wrapped in"" (posture/state of being)"
+搁,object-manipulation,object-manipulation,yes,
+失笑,smiling,smiling,yes,
+无语,interiority-emotion,interiority-emotion,ambiguous,
+睁,looking,eating-drinking;looking,yes,"""widened her eyes"" vs opened ones eyes from sleeping"
+跑到,motion,motion,yes,
+闻到,perception,perception,no,
+反驳,speech,speech,yes,
+挑起,facial-expression,facial-expression;object-manipulation;smiling,yes,
+弹,object-manipulation,object-manipulation;physical-contact,yes,
+气,interiority-emotion,interiority-emotion,no,this has different signs from 生气 though i think
+摩挲,limb-movement,intimacy-affection;limb-movement,yes,
+仰起,motion,motion,yes,
+凝视,looking,looking,yes,
+发来,object-manipulation,object-manipulation,yes,"texting - i can see this being POV-constrained though, since there is 来"
+任,lack-of-motion,lack-of-motion,ambiguous,"to ""allow"" the other party to do stuff to one. this is interesting. often intimacy even though not technically."
+扑,motion,motion;physical-contact,yes,
+垂眼,looking,looking,yes,
+拉到,physical-contact,object-manipulation;physical-contact,yes,
+搂住,intimacy-affection,intimacy-affection,yes,
+捏住,physical-contact,physical-contact,yes,
+拦,relational,motion;relational,yes,abstract...?
+嗤,speech,speech,yes,
+低笑,smiling,smiling,yes,
+捞,limb-movement,intimacy-affection;limb-movement,yes,
+弯下腰,motion,motion,yes,
+瞄,looking,looking,yes,
+拎起,object-manipulation,object-manipulation,yes,
+掀起,looking,looking;object-manipulation,yes,
+抚,limb-movement,intimacy-affection;limb-movement,yes,
+直,motion,motion,yes,
+一言不发,speech,speech,yes,"definitely plays into the brooding ML stereotype, but this happens much less frequently than smiling lol"
+跑去,motion,motion,yes,
+惊讶,interiority-emotion,interiority-emotion,no,
+哼笑,smiling,smiling,yes,
+生怕,interiority-emotion,interiority-emotion,no,
+走来,motion,motion,yes,
+害怕,interiority-emotion,interiority-emotion,no,
+假装,interiority-cognition,interiority-cognition,no,
+嘀咕,speech,speech,yes,
+把玩,limb-movement,limb-movement,yes,no specific goal of manipulation so ig doesn't count?
+见,interiority-cognition,interiority-cognition,no,
+抿,general-gesture,eating-drinking;general-gesture,yes,
+回头,general-gesture,general-gesture,yes,
+转头,general-gesture,general-gesture,yes,
+打算,interiority-cognition,interiority-cognition,no,
+蹲,motion,motion,yes,
+眯,looking,looking,yes,
+陪,relational,relational,yes,
+仰,general-gesture,general-gesture,yes,
+思索,interiority-cognition,interiority-cognition,no,
+希望,interiority-emotion,interiority-emotion,no,
+试探,interiority-cognition,interiority-cognition;other,ambiguous,
+洗漱,eating-drinking,eating-drinking,yes,
+感叹,speech,speech,yes,
+解开,object-manipulation,object-manipulation,yes,
+语,speech,speech,yes,usually 不语/silence
+抱起,physical-contact,physical-contact,yes,
+扒,object-manipulation,motion;object-manipulation,yes,
+猜测,interiority-cognition,interiority-cognition,no,
+算了,other,other,no,
+站直,motion,motion,yes,
+教,relational,relational,yes,

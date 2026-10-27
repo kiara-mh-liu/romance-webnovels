@@ -1,0 +1,176 @@
+{
+  "时洛": {
+    "aliases": [
+      "Evil",
+      "Free-Luo",
+      "Luo",
+      "Whisper",
+      "小时神",
+      "时哥",
+      "时少爷",
+      "时崽",
+      "时神",
+      "洛哥",
+      "洛洛",
+      "痞时",
+      "突击"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵峰": {
+    "aliases": [
+      "赵经理"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贼猛贼强": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "余邃": {
+    "aliases": [
+      "Free-Whisper",
+      "Whisper",
+      "余少爷",
+      "余渣男",
+      "余神",
+      "少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Puppy": {
+    "aliases": [
+      "Free-Puppy"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周火": {
+    "aliases": [
+      "周经理",
+      "经理",
+      "经理·周"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宸火": {
+    "aliases": [
+      "Evil",
+      "Free-Fire",
+      "英俊宸火"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老乔": {
+    "aliases": [
+      "Free-Qiao",
+      "乔神",
+      "教练·老乔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "圣剑的经理": {
+    "aliases": [
+      "经理"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "瓦瓦": {
+    "aliases": [
+      "Awa",
+      "奶瓦"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾乾": {
+    "aliases": [
+      "老顾",
+      "顾队"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "信然": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "ROD": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "数据分析师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "跟拍小哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "季岩寒": {
+    "aliases": [
+      "季神"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "顾队": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "季岩寒的岳丈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老顾": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "队医": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "司机": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "主持人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "Amaze": {
+    "aliases": [
+      "老A"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "天使剑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "Rod": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

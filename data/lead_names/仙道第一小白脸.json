@@ -1,0 +1,29 @@
+{
+  "林疏": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "丹朱",
+      "宝宝",
+      "小傻子",
+      "小叫花子",
+      "少侠",
+      "林疏"
+    ]
+  },
+  "萧韶": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "小凤凰",
+      "玉素",
+      "萧韶"
+    ]
+  }
+}

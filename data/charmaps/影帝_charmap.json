@@ -1,0 +1,136 @@
+{
+  "耿天": {
+    "aliases": [
+      "耿哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江池": {
+    "aliases": [
+      "小池",
+      "江小鲜肉",
+      "江老师",
+      "祝小池"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "任海川": {
+    "aliases": [
+      "任导",
+      "任老头子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "叶阑": {
+    "aliases": [
+      "叶哥",
+      "叶影帝",
+      "叶老师",
+      "叶阑哥",
+      "大影帝",
+      "大老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "余欣悦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小李": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "老金": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李伟力": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "岑雯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "安亚": {
+    "aliases": [
+      "安亚姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "童一哲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姜颖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "副导演": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "叶华权": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "余辛泽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "俞白一": {
+    "aliases": [
+      "一姐",
+      "俞影后"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "高层": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "制片人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "俞熙嘉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "尹杰鸿": {
+    "aliases": [
+      "尹导"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "竹静": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老戏骨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "叶絮": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "叶絮",
+      "絮絮"
+    ]
+  },
+  "梁嘉泓": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "梁嘉泓",
+      "梁嘉红",
+      "梁总"
+    ]
+  }
+}

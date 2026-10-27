@@ -1,0 +1,35 @@
+{
+  "叶少阳": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "Moonlight",
+      "TH-Sunshine",
+      "叶先生",
+      "叶少阳",
+      "天桓烈阳",
+      "少阳",
+      "烈阳",
+      "阳哥",
+      "阳阳"
+    ]
+  },
+  "池朔": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "MOON",
+      "Sunshine",
+      "打野8号",
+      "朔月",
+      "池朔",
+      "池队"
+    ]
+  }
+}

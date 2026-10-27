@@ -1,0 +1,37 @@
+{
+  "桑延": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "少年",
+      "延哥",
+      "桑学长",
+      "桑延",
+      "阿延",
+      "隔壁的男人"
+    ]
+  },
+  "温以凡": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "以凡姐",
+      "凡凡",
+      "小凡",
+      "小温",
+      "小霜降",
+      "温以凡",
+      "温花瓶",
+      "温霜降",
+      "点点",
+      "阿降",
+      "霜降"
+    ]
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "江叙": {
+    "aliases": [
+      "叙哥",
+      "江先生",
+      "江医生",
+      "江学霸",
+      "江老师",
+      "绒绒"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈方煜": {
+    "aliases": [
+      "小沈",
+      "师哥",
+      "方煜",
+      "沈",
+      "沈医生",
+      "沈教授",
+      "沈老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "于桑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "崔教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "护士长": {
+    "aliases": [
+      "张姐",
+      "张芳"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "钟蓝": {
+    "aliases": [
+      "钟医生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "姨妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "丽丽": {
+    "aliases": [
+      "丽丽妹妹"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "王建成": {
+    "aliases": [
+      "王医生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江母": {
+    "aliases": [
+      "亲妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "唐可": {
+    "aliases": [
+      "唐医生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "崔主任": {
+    "aliases": [
+      "崔教授"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "Dr.Kenn": {
+    "aliases": [
+      "Kenn"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "望琴": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李胜": {
+    "aliases": [
+      "李医生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "望琴的丈夫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "章澄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "任渺": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "任渺的父亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "任瀚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "林倩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "汪骏": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "葛城": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黄斌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨蕊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "司机": {
+    "aliases": [
+      "红头发司机",
+      "红头发大叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "警官": {
+    "aliases": [
+      "大块头警官"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "司机太太": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "康康": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "康康奶奶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李亚雷": {
+    "aliases": [
+      "亚雷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍成春": {
+    "aliases": [
+      "成春"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "艾伯特": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贝克先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "笑笑": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "于桑的女友": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

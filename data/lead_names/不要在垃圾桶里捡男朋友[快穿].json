@@ -1,0 +1,28 @@
+{
+  "段书绝": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "段书绝"
+    ]
+  },
+  "池小池": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "云弟",
+      "大公子",
+      "娄小池",
+      "小池",
+      "池先生",
+      "池小池",
+      "纯阳"
+    ]
+  }
+}

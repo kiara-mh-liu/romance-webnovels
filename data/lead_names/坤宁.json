@@ -1,0 +1,40 @@
+{
+  "姜雪宁": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "东家姑娘",
+      "二姑娘",
+      "姜二姑娘",
+      "姜雪宁",
+      "娘娘",
+      "宁二",
+      "宁二姑娘",
+      "宁姐儿",
+      "宁宁",
+      "皇后",
+      "皇后娘娘",
+      "雪宁"
+    ]
+  },
+  "谢危": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "太子太师",
+      "少师大人",
+      "帝师",
+      "谢先生",
+      "谢危",
+      "谢大人",
+      "谢少师",
+      "谢居安"
+    ]
+  }
+}

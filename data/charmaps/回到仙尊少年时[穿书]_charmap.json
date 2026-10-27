@@ -1,0 +1,266 @@
+{
+  "言卿": {
+    "aliases": [
+      "小师弟",
+      "少城主",
+      "燕兄",
+      "燕卿",
+      "燕小公子",
+      "燕道友",
+      "魇",
+      "魔种"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "微生妆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "谢识衣": {
+    "aliases": [
+      "仙尊",
+      "夫人",
+      "少城主夫人",
+      "幺幺",
+      "渡微",
+      "玉清峰主",
+      "谢幺幺",
+      "谢应",
+      "首席师兄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "兰溪泽": {
+    "aliases": [
+      "徐如清"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "魔神": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "七公公": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "慕容墨天": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "镜如尘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "镜如玉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "微生星阑": {
+    "aliases": [
+      "微生家主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "微生念烟": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "天枢": {
+    "aliases": [
+      "天枢师尊"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "乐湛": {
+    "aliases": [
+      "乐湛仙尊",
+      "仙人",
+      "宗主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "席朝云": {
+    "aliases": [
+      "太上长老",
+      "彩玉峰峰主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "聪明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "殷无妄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白潇潇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "燕见水": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿虎": {
+    "aliases": [
+      "赵大虎"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿花": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "紫霄仙尊": {
+    "aliases": [
+      "紫霄老头",
+      "紫霄老贼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蝙蝠": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "不得志": {
+    "aliases": [
+      "黑大蝠"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "紫霄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "道祖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "衡白": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "虞心": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "扶城": {
+    "aliases": [
+      "扶城太上长老",
+      "扶城长老"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "明泽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "弈秋": {
+    "aliases": [
+      "弈秋师姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赵星渊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "颜乐心": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "南斗帝君": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老头": {
+    "aliases": [
+      "魇",
+      "魔种"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小少爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "君如星": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦长熙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "谢应": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "淮明子": {
+    "aliases": [
+      "殷无妄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "初璇夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "白子谦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "柳以蕊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "金明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

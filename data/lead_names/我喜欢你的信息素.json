@@ -1,0 +1,34 @@
+{
+  "段嘉衍": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "嘉衍",
+      "嘉衍哥",
+      "小段",
+      "段哥",
+      "段嘉衍",
+      "段指导",
+      "阿也"
+    ]
+  },
+  "路星辞": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "小路",
+      "星辞",
+      "班长",
+      "路哥",
+      "路总",
+      "路星辞",
+      "路狗"
+    ]
+  }
+}

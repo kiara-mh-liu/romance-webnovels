@@ -1,0 +1,256 @@
+{
+  "林朝夕": {
+    "aliases": [
+      "女生",
+      "小女生",
+      "朝夕宝贝",
+      "林同学",
+      "林朝夕同学"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "女"
+  },
+  "裴之": {
+    "aliases": [
+      "男生",
+      "裴之同学",
+      "裴之小同学",
+      "裴哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老林": {
+    "aliases": [
+      "父亲",
+      "爸",
+      "爸爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老张": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "解然": {
+    "aliases": [
+      "老师",
+      "解老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陈楚": {
+    "aliases": [
+      "陈楚同学"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘志远": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "万阳": {
+    "aliases": [
+      "万老师",
+      "带队老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "刘教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆志浩": {
+    "aliases": [
+      "小陆同学",
+      "小陆同志",
+      "老陆同志"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "冯教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "章亮": {
+    "aliases": [
+      "章亮小学霸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陈成成": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "安德鲁·怀尔斯": {
+    "aliases": [
+      "怀尔斯先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "费马": {
+    "aliases": [
+      "费马先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张叔平": {
+    "aliases": [
+      "中年人",
+      "张副校长",
+      "张老师",
+      "老张"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈有光": {
+    "aliases": [
+      "阿光"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "尹晓琳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "花卷": {
+    "aliases": [
+      "花卷小同学"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "纪老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阿光": {
+    "aliases": [
+      "小光头"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梅老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "包小萌": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "女领导": {
+    "aliases": [
+      "女士"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "裴之母亲": {
+    "aliases": [
+      "阿姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "裴之的母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "食堂主管阿姨": {
+    "aliases": [
+      "阿姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "张小草": {
+    "aliases": [
+      "张小草同学"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "面点师傅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王风": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陆明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "马萍萍": {
+    "aliases": [
+      "马老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李姝": {
+    "aliases": [
+      "李老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "郑天明": {
+    "aliases": [
+      "天哥",
+      "郑马特"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张大爷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老虎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "狮子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

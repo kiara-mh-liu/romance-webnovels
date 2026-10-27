@@ -1,0 +1,161 @@
+{
+  "祝知希": {
+    "aliases": [
+      "坏兔子",
+      "坏蛋",
+      "宝宝",
+      "小天使",
+      "小少爷",
+      "小希",
+      "小希老师",
+      "小疯子",
+      "小祝",
+      "小祝同学",
+      "少爷",
+      "知希",
+      "知希学长",
+      "祝二少爷",
+      "老婆",
+      "花蝴蝶",
+      "醉兔子",
+      "醉鬼"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "男"
+  },
+  "祝则然": {
+    "aliases": [
+      "哥",
+      "大祝",
+      "大舅哥",
+      "我哥",
+      "祝总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老祝": {
+    "aliases": [
+      "他爸",
+      "父亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梁苡恩": {
+    "aliases": [
+      "小恩"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李峤": {
+    "aliases": [
+      "峤哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "傅让夷": {
+    "aliases": [
+      "fry",
+      "俏寡夫",
+      "傅同学",
+      "傅大教授",
+      "傅教授",
+      "傅老师",
+      "傅让夷教授",
+      "外出挖土的廿廿",
+      "大教授",
+      "小傅",
+      "小傅老师",
+      "廿廿",
+      "廿廿要平安",
+      "活爹",
+      "狗狗博士",
+      "策展人先生",
+      "评委大人",
+      "醋溜大老公"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周铭": {
+    "aliases": [
+      "周馆长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "余蘅": {
+    "aliases": [
+      "余蘅同学",
+      "傲娇怪"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "小杨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孙琦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王老馆长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老周": {
+    "aliases": [
+      "导师",
+      "馆长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小羽": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老太太": {
+    "aliases": [
+      "小老太太"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "肖响": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贺雪尧": {
+    "aliases": [
+      "雪尧",
+      "雪尧哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "雪球": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

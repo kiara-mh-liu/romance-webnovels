@@ -1,0 +1,201 @@
+{
+  "云厘": {
+    "aliases": [
+      "厘厘",
+      "厘厘姐"
+    ],
+    "is_first_person_narrator": true,
+    "gender": "女"
+  },
+  "何小姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "傅正初": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦海丰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "方语宁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "傅识则": {
+    "aliases": [
+      "F",
+      "efe",
+      "傅识折",
+      "夏夏小舅",
+      "小舅",
+      "小舅舅",
+      "阿则",
+      "高岭之花"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "夏从声": {
+    "aliases": [
+      "夏夏",
+      "老姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "邓初琦": {
+    "aliases": [
+      "琦琦姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老板": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "云野": {
+    "aliases": [
+      "我弟",
+      "我弟弟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨芳": {
+    "aliases": [
+      "妈",
+      "我妈",
+      "母亲"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "舅姥姥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "徐青宋": {
+    "aliases": [
+      "徐总",
+      "青宋哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林晚音": {
+    "aliases": [
+      "傅识则外甥女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "何佳梦": {
+    "aliases": [
+      "何梦佳"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "云永昌": {
+    "aliases": [
+      "爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "知不了": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "费水": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "尹昱呈": {
+    "aliases": [
+      "尹同学"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈任然": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卢宇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "efe": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "岑贺丰": {
+    "aliases": [
+      "蓝毛"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "唐琳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "尹云祎": {
+    "aliases": [
+      "歪歪"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "江渊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈今平": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "外婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "外公": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林井然": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "张妍忻": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "周迢": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

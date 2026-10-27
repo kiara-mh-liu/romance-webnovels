@@ -1,0 +1,190 @@
+{
+  "堂倌": {
+    "aliases": [
+      "九味居的小个子堂倌"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "更夫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘三样": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "书生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "僧人": {
+    "aliases": [
+      "和尚",
+      "大师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆廿七": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "玄悯": {
+    "aliases": [
+      "僧人",
+      "和尚",
+      "国师",
+      "大师",
+      "小师父",
+      "年轻和尚",
+      "秃驴"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "薛闲": {
+    "aliases": [
+      "姓薛的",
+      "孽障",
+      "祖宗",
+      "薛小少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆十九": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘老头": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江世宁": {
+    "aliases": [
+      "江小少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘诩": {
+    "aliases": [
+      "刘师爷",
+      "师爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "石头张": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "七斤": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黑皮小二": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "疤脸男": {
+    "aliases": [
+      "仁良"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈嫂": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "徐大善人": {
+    "aliases": [
+      "徐老爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "江世静": {
+    "aliases": [
+      "少夫人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "方承": {
+    "aliases": [
+      "少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杏子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "国师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "太卜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "太祝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黑鸟": {
+    "aliases": [
+      "傻鸟",
+      "黑鸟崽子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "松云": {
+    "aliases": [
+      "师父",
+      "术士",
+      "高人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "伤兵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小沙弥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "师兄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

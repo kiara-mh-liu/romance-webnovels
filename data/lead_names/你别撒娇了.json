@@ -1,0 +1,37 @@
+{
+  "常梨": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "妹妹",
+      "宝贝儿",
+      "小丫头",
+      "小鬼",
+      "常家千金",
+      "常梨",
+      "梨梨",
+      "甜梨梨",
+      "甜甜梨"
+    ]
+  },
+  "许宁青": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "叔叔",
+      "宁青",
+      "小叔叔",
+      "许哥",
+      "许大帅哥",
+      "许宁青",
+      "许总",
+      "许氏继承人"
+    ]
+  }
+}

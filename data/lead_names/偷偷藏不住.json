@@ -1,0 +1,28 @@
+{
+  "桑稚": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "只只",
+      "小姑娘",
+      "小桑稚",
+      "小鬼",
+      "桑稚"
+    ]
+  },
+  "段嘉许": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "嘉许哥",
+      "小红",
+      "段嘉许"
+    ]
+  }
+}

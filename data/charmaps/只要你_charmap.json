@@ -1,0 +1,198 @@
+{
+  "周芙": {
+    "aliases": [
+      "小姑娘",
+      "小豆腐",
+      "粥粥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "室友": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈忌": {
+    "aliases": [
+      "学长",
+      "忌哥",
+      "老大",
+      "老板",
+      "阿忌",
+      "陈",
+      "陈总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "婶婶": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "潇琪": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "凌路雨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "hr": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "方欣": {
+    "aliases": [
+      "欣欣姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老余": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "人事小姐姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陆明舶": {
+    "aliases": [
+      "陆哥",
+      "陆总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏秀清": {
+    "aliases": [
+      "老太太"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老板": {
+    "aliases": [
+      "奶茶店老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "医生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "蒋教授": {
+    "aliases": [
+      "蒋老"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李顺": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卷发器": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "单婷婷": {
+    "aliases": [
+      "婷婷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周嘉欣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "付其右": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "申城阳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许思甜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "付王成": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "齐铃": {
+    "aliases": [
+      "小老婆"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周航山": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陆天山": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老太太": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许良庸": {
+    "aliases": [
+      "教导主任"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "姜新莲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "珊宝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李梁修": {
+    "aliases": [
+      "小李"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周之晴": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

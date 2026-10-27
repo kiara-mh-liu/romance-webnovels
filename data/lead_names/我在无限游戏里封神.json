@@ -1,0 +1,27 @@
+{
+  "塔维尔": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "塔维尔"
+    ]
+  },
+  "白柳": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [
+      "白六"
+    ],
+    "names": [
+      "异端0006",
+      "教父",
+      "白六",
+      "白柳"
+    ]
+  }
+}

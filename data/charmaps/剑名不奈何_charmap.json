@@ -1,0 +1,724 @@
+{
+  "宫惟": {
+    "aliases": [
+      "仙盟刑惩院长",
+      "刑惩院长",
+      "向小公子",
+      "向小园",
+      "宫仙尊",
+      "宫大院长",
+      "宫徵羽",
+      "宫惟大院长",
+      "宫院长",
+      "小公子",
+      "小弟子",
+      "小狐狸",
+      "少年",
+      "少年神明",
+      "师尊",
+      "师弟",
+      "幼狐",
+      "徵羽",
+      "新娘",
+      "法华仙尊",
+      "法华尊宫惟",
+      "白太守",
+      "白将军",
+      "绯衣少年",
+      "镜仙",
+      "镜仙大人",
+      "阿惟",
+      "阿桃"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐霜策": {
+    "aliases": [
+      "东天",
+      "东天上神",
+      "为师",
+      "北垣上神",
+      "大佬",
+      "天下第一人",
+      "姓徐的",
+      "宗主",
+      "将军",
+      "师尊",
+      "徐兄",
+      "徐前辈",
+      "徐大佬",
+      "徐宗主",
+      "徐师尊",
+      "徐白",
+      "徐盟主",
+      "沧阳宗主",
+      "沧阳山徐霜策",
+      "法华仙尊",
+      "白将军",
+      "霜策"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "应恺": {
+    "aliases": [
+      "亲师兄",
+      "仙盟盟主",
+      "北垣",
+      "北垣上神",
+      "天下仙门盟主",
+      "家主",
+      "小公主",
+      "师兄",
+      "应师兄",
+      "应盟主",
+      "掌门师兄",
+      "武元尊",
+      "武元尊应恺",
+      "盟主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "向小园": {
+    "aliases": [
+      "小魅妖"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "尉迟夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "尉迟骁": {
+    "aliases": [
+      "他侄子",
+      "大侄子",
+      "尉迟元驹",
+      "尉迟大侄子",
+      "尉迟大公子",
+      "尉迟家大公子",
+      "尉迟少侠",
+      "尉迟贤侄",
+      "少主",
+      "少侠",
+      "谒金门少主"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "尉迟锐": {
+    "aliases": [
+      "下任盟主",
+      "剑宗",
+      "剑宗尉迟锐",
+      "尉迟盟主",
+      "尉迟长生",
+      "当世剑宗",
+      "沧阳宗主",
+      "谒金门家主",
+      "谒金门少主",
+      "金瑞"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "钱师兄": {
+    "aliases": [
+      "大师兄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孟云飞": {
+    "aliases": [
+      "乐圣",
+      "云飞哥哥",
+      "孟前辈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "说书老头": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "掌柜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "柳虚之": {
+    "aliases": [
+      "乐圣"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "乐圣大人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "白太守": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鬼影": {
+    "aliases": [
+      "鬼修"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "鬼修": {
+    "aliases": [
+      "“柳虚之”",
+      "柳虚之",
+      "灰袍鬼影"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "尉迟长生": {
+    "aliases": [
+      "剑宗",
+      "小剑宗",
+      "长生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "穆夺朱": {
+    "aliases": [
+      "医宗",
+      "医宗大人",
+      "当世医宗",
+      "金船医宗",
+      "金船医宗穆夺朱"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "长孙澄风": {
+    "aliases": [
+      "澄风大人",
+      "钜宗",
+      "钜宗大人",
+      "钜宗长孙澄风",
+      "鬼影"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "白将军": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "妇人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "法华仙尊": {
+    "aliases": [
+      "仙尊",
+      "徵羽"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宫院长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "静虚真人": {
+    "aliases": [
+      "静虚"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "温修阳": {
+    "aliases": [
+      "八名外门弟子之首",
+      "温师兄"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "上一代剑宗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "青年弟子": {
+    "aliases": [
+      "年轻人",
+      "年轻师弟"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "伏鬼门掌门": {
+    "aliases": [
+      "掌门",
+      "邪修"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "临江王": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "盛博": {
+    "aliases": [
+      "守殿弟子盛博",
+      "盛小煞星",
+      "盛煞星"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "仙盟使者": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "懲舒宫弟子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "不奈何": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "白霰": {
+    "aliases": [
+      "白太守"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鬼太子": {
+    "aliases": [
+      "宣静河",
+      "应宸渊",
+      "曲獬",
+      "鬼修"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "东天上神": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "长孙澄阳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "法华仙尊尸体": {
+    "aliases": [
+      "尸体",
+      "尸身",
+      "惊尸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老剑宗夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "随扈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "尉迟锐的兄长": {
+    "aliases": [
+      "兄长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "尉迟锐的弟弟": {
+    "aliases": [
+      "婴儿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老剑宗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老钜宗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "钜宗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "度开洵": {
+    "aliases": [
+      "二公子",
+      "长孙世家二公子",
+      "长孙家二公子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "厉鬼": {
+    "aliases": [
+      "鬼影"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "宫惟光": {
+    "aliases": [
+      "刑惩院宫院长",
+      "宫院长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "医宗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "宗师": {
+    "aliases": [
+      "年轻宗师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大宗师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "徐白": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "鬼太子妃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "乐圣柳虚之": {
+    "aliases": [
+      "柳虚之"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "大厨": {
+    "aliases": [
+      "掌勺的",
+      "胖大厨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "跑堂小二": {
+    "aliases": [
+      "小二"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小贩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "说书人": {
+    "aliases": [
+      "老头",
+      "评书老头"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "恶神": {
+    "aliases": [
+      "黑衣天神",
+      "黑衣恶神"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "仙女": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "镜仙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "尉迟元驹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "紫衣弟子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "段家尊主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宫徵羽 (前世)": {
+    "aliases": [
+      "少年仙尊",
+      "法华仙尊"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "乐圣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "灭世巨人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "钜宗宣静河": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "大弟子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宣静河": {
+    "aliases": [
+      "小皇子",
+      "矩宗",
+      "西境上神",
+      "鬼太子师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "北垣": {
+    "aliases": [
+      "北垣上神"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "镜灵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "医宗弟子": {
+    "aliases": [
+      "医宗大弟子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "镜中仙": {
+    "aliases": [
+      "镜仙"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "北垣上神": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "景辉真人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "惩舒宫内侍": {
+    "aliases": [
+      "内侍"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "惩舒宫弟子": {
+    "aliases": [
+      "惩舒宫门生",
+      "门生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "花魁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "新娘": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "白衣少年修士": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "鬼判官": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "未来徐霜策": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "曲獬": {
+    "aliases": [
+      "鬼太子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "灭世兵人": {
+    "aliases": [
+      "兵人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "作者": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "宗主": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "应宸渊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小魅妖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "骷髅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "尉迟大夫人": {
+    "aliases": [
+      "尉迟夫人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "囡囡": {
+    "aliases": [
+      "小女孩"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "中年男子": {
+    "aliases": [
+      "男子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "少女": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "老妪": {
+    "aliases": [
+      "老太太"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小二": {
+    "aliases": [
+      "跑堂小二"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "长生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "无法判断"
+  },
+  "稳婆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "太医": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "皇帝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

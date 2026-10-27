@@ -1,0 +1,28 @@
+{
+  "孟听": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "听听",
+      "孟听",
+      "小老师"
+    ]
+  },
+  "江忍": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "忍哥",
+      "江少",
+      "江忍",
+      "江总",
+      "骏阳太子爷"
+    ]
+  }
+}

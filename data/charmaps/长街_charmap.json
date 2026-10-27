@@ -1,0 +1,177 @@
+{
+  "向芋": {
+    "aliases": [
+      "向小姐",
+      "向总助",
+      "嫂子",
+      "芋芋"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赵烟墨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "唐予池": {
+    "aliases": [
+      "予池",
+      "唐少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "靳浮白": {
+    "aliases": [
+      "浮白",
+      "阿白",
+      "靳先生",
+      "靳哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李冒": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "安穗": {
+    "aliases": [
+      "穗穗"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "鬼鬼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李侈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "唐父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "唐母": {
+    "aliases": [
+      "干妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "周烈": {
+    "aliases": [
+      "周总",
+      "周扒皮",
+      "周老板"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "靳浮白的外祖母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "褚珏": {
+    "aliases": [
+      "哥哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "向父": {
+    "aliases": [
+      "岳父",
+      "爸",
+      "爸爸"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小杏眼": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "渠总": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "渠东航": {
+    "aliases": [
+      "渠总"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卓逍": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "珍妮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "向母": {
+    "aliases": [
+      "妈",
+      "妈妈",
+      "岳母"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "褚琳琅": {
+    "aliases": [
+      "褚小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "外祖母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "卢胖子": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "干妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "干爸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "钱浩然": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

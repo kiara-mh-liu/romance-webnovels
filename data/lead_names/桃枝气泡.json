@@ -1,0 +1,35 @@
+{
+  "江起淮": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "一个秘密",
+      "小江",
+      "殿下",
+      "江先生",
+      "江起淮",
+      "淮哥",
+      "美少女扛把子江起淮",
+      "阿淮"
+    ]
+  },
+  "陶枝": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "大哥",
+      "小陶",
+      "枝枝",
+      "枝枝葡萄",
+      "桃子",
+      "老大",
+      "陶枝"
+    ]
+  }
+}

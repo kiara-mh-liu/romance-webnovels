@@ -1,0 +1,39 @@
+{
+  "宁殷": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "七皇子",
+      "宁殷",
+      "小疯子",
+      "少年",
+      "昏王",
+      "王爷",
+      "静王",
+      "静王殿下"
+    ]
+  },
+  "虞灵犀": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "二妹妹",
+      "二姑娘",
+      "二小姐",
+      "小姐",
+      "岁岁",
+      "灵犀",
+      "王妃娘娘",
+      "虞二姑娘",
+      "虞二小姐",
+      "虞家姑娘",
+      "虞灵犀"
+    ]
+  }
+}

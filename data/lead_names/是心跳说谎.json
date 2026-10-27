@@ -1,0 +1,31 @@
+{
+  "余诺": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "Fish妹妹",
+      "余诺",
+      "嫂子",
+      "小诺",
+      "小诺诺",
+      "爱吃饭的鱼",
+      "爱吃鱼",
+      "诺诺"
+    ]
+  },
+  "陈逾征": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "TG-Conquer",
+      "征哥",
+      "陈逾征"
+    ]
+  }
+}

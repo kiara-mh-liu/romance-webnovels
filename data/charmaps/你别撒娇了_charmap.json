@@ -1,0 +1,253 @@
+{
+  "常梨": {
+    "aliases": [
+      "妹妹",
+      "宝贝儿",
+      "小丫头",
+      "小鬼",
+      "常家千金",
+      "梨梨",
+      "甜梨梨",
+      "甜甜梨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "孟清掬": {
+    "aliases": [
+      "藏獒"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "黎欢": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "樊卉": {
+    "aliases": [
+      "卉卉宝贝"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许宁青": {
+    "aliases": [
+      "叔叔",
+      "宁青",
+      "小叔叔",
+      "许哥",
+      "许大帅哥",
+      "许总",
+      "许氏继承人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周绮衿": {
+    "aliases": [
+      "周小姐",
+      "姐姐",
+      "绮衿quorra",
+      "衿衿"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "常老爷子": {
+    "aliases": [
+      "爷爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "奶奶": {
+    "aliases": [
+      "老太太"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "房济": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "爷爷": {
+    "aliases": [
+      "常知义",
+      "常老"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈潜让": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何浅浅": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "傅商卿": {
+    "aliases": [
+      "傅老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "常知义": {
+    "aliases": [
+      "爷爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "常石霖": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "冯晴": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "白懿": {
+    "aliases": [
+      "妈妈",
+      "阿姨"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "阿姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "班主任": {
+    "aliases": [
+      "老班"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陈湉": {
+    "aliases": [
+      "许伯母",
+      "许宁青他妈妈",
+      "许母",
+      "陈女士"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "赵忠祥老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "林城": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "傅教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "许承": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦颉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦玥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "范孟明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "季沁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "叶芸": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "邹凯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "家里保姆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "常老太太": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "学姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "饼饼": {
+    "aliases": [
+      "肥猫"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "厉总": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "泡芙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈潜": {
+    "aliases": [
+      "让让"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "傅商卿教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "琴姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

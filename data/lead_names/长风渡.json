@@ -1,0 +1,42 @@
+{
+  "柳玉茹": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "姑娘",
+      "娘子",
+      "月茹",
+      "柳夫人",
+      "柳小姐",
+      "柳玉茹",
+      "柳老板",
+      "玉茹"
+    ]
+  },
+  "顾九思": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "九哥",
+      "九思",
+      "姑爷",
+      "小九思",
+      "少爷",
+      "成珏",
+      "郎君",
+      "顾九思",
+      "顾侍郎",
+      "顾公子",
+      "顾大人",
+      "顾尚书",
+      "顾爱卿",
+      "顾郎"
+    ]
+  }
+}

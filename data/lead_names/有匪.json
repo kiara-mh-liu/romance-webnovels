@@ -1,0 +1,32 @@
+{
+  "周翡": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "周姑娘",
+      "周师姐",
+      "周翡",
+      "无常",
+      "阿翡"
+    ]
+  },
+  "谢允": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "三公子",
+      "安之",
+      "端王",
+      "谢允",
+      "谢公子",
+      "谢大哥",
+      "霉霉"
+    ]
+  }
+}

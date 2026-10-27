@@ -1,0 +1,50 @@
+{
+  "characters": [
+    {
+      "canonical_name": "孟听",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "江忍",
+      "gender": "男",
+      "aliases": [
+        "江总"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "高义",
+      "gender": "男",
+      "aliases": [
+        "高叔"
+      ],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "江季显",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "宋欢欢",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "陈烁",
+      "gender": "男",
+      "aliases": [],
+      "is_first_person_narrator": false
+    },
+    {
+      "canonical_name": "江奶奶",
+      "gender": "女",
+      "aliases": [],
+      "is_first_person_narrator": false
+    }
+  ]
+}

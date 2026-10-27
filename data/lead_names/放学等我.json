@@ -1,0 +1,24 @@
+{
+  "喻繁": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "喻繁"
+    ]
+  },
+  "陈景深": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "景深",
+      "陈同学",
+      "陈景深"
+    ]
+  }
+}

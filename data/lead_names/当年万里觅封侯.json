@@ -1,0 +1,30 @@
+{
+  "郁赦": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "世子",
+      "主子",
+      "子宥",
+      "小子宥",
+      "郁子宥",
+      "郁赦"
+    ]
+  },
+  "钟宛": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "小钟宛",
+      "钟宛",
+      "钟少爷",
+      "钟才子"
+    ]
+  }
+}

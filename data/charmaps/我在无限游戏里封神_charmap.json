@@ -1,0 +1,347 @@
+{
+  "白柳": {
+    "aliases": [
+      "异端0006",
+      "教父",
+      "白六"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "露西": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "安德烈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杰尔夫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "司机": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆驿站": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "唐二打": {
+    "aliases": [
+      "唐队",
+      "唐队长",
+      "猎人",
+      "玫瑰猎人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "工人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘佳仪": {
+    "aliases": [
+      "佳仪",
+      "小女巫"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "王舜": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "岑不明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏恙": {
+    "aliases": [
+      "苏队"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "亚历克斯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "黑桃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "盖伊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "逆神": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "柏溢": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "柏嘉木": {
+    "aliases": [
+      "小柏"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杜三鹦": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "牧四诚": {
+    "aliases": [
+      "盗贼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王陵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "亡灵小兵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "木柯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "红桃皇后": {
+    "aliases": [
+      "红桃"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "狂热羔羊的战术师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "红桃": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小修女": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "菲比": {
+    "aliases": [
+      "修女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "廖科": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "齐一舫": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "刘集": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孔旭阳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "道人": {
+    "aliases": [
+      "老爷子",
+      "黄衣道人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "日柳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "杨志": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "E区开发商": {
+    "aliases": [
+      "E区大开发商",
+      "大开发商"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "李姓开发商": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李狗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "白六": {
+    "aliases": [
+      "白柳"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "塔维尔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "小白柳": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "北原小葵": {
+    "aliases": [
+      "小葵"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "方点": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "小狗线团": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "权振东": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宝拉": {
+    "aliases": [
+      "全宝拉",
+      "圣女"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "神父": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "主教": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宝拉的父亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宝拉的母亲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "圣女之子": {
+    "aliases": [
+      "红桃皇后"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "李宇顺": {
+    "aliases": [
+      "教皇",
+      "神父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "兆木弛": {
+    "aliases": [
+      "皇后",
+      "红桃"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "全宝拉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "提坦": {
+    "aliases": [
+      "巨人"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "幼真": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "利亚": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "利百加": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "查尔斯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "丹尼尔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

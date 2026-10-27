@@ -1,0 +1,163 @@
+{
+  "郑书意": {
+    "aliases": [
+      "书意",
+      "书意姐",
+      "意意",
+      "郑大记者",
+      "郑小姐",
+      "郑记者"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "陈盛": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "时宴": {
+    "aliases": [
+      "小舅舅",
+      "时先生",
+      "时总",
+      "时某人",
+      "舅舅"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "岳星洲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "孔楠": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦孝明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦时月": {
+    "aliases": [
+      "小月"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "毕若珊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦乐之": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "关向成": {
+    "aliases": [
+      "关叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "唐亦": {
+    "aliases": [
+      "主编",
+      "唐主编"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "保姆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "许雨灵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "总编": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "关济": {
+    "aliases": [
+      "关先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "司机": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈越定": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "邱福": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "喻游": {
+    "aliases": [
+      "喻先生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宋乐岚": {
+    "aliases": [
+      "妈",
+      "时怀曼"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "Fiona": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秘书": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "王美茹": {
+    "aliases": [
+      "妈",
+      "王老师",
+      "饲养员"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "范磊": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "时文光": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阚玮艺": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  }
+}

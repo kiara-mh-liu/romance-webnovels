@@ -1,0 +1,258 @@
+{
+  "苏洄": {
+    "aliases": [
+      "Eddy",
+      "小洄",
+      "小猫",
+      "小鸵鸟",
+      "苏先生",
+      "苏老师"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "梁温": {
+    "aliases": [
+      "梁医生"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "宁一宵": {
+    "aliases": [
+      "MsnF的创始人",
+      "Shaw",
+      "一宵",
+      "小宁"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "卡尔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "贝拉": {
+    "aliases": [
+      "琼斯小姐",
+      "贝拉·琼斯"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "景明": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "克洛伊": {
+    "aliases": [
+      "克洛伊·陈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "斯蒂芬": {
+    "aliases": [
+      "斯蒂芬·琼斯",
+      "琼斯老爷子"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "艾米": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "怀特教授": {
+    "aliases": [
+      "教授"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "伊登": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "怀特夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "萨拉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "葵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "迈克": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "外婆": {
+    "aliases": [
+      "祖母"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "欧维斯先生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "琼斯先生": {
+    "aliases": [
+      "老琼斯"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "朱莉·斯维尔": {
+    "aliases": [
+      "朱莉"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "梁医生": {
+    "aliases": [
+      "梁博士"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "艾维斯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "教授": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "琼斯小姐": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "司机": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Luka": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "雪糕": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "其他"
+  },
+  "店员": {
+    "aliases": [
+      "黑人小姐姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "科菲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "格蕾丝": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "季亚楠": {
+    "aliases": [
+      "妈",
+      "妈妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "徐治": {
+    "aliases": [
+      "徐叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏洄的外公": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "女店员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "莱恩": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "工作人员": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "朱利安": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "丹妮": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "冯程": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "季泰履": {
+    "aliases": [
+      "外公"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "师母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "凯莎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "道林": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "Sean": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  }
+}

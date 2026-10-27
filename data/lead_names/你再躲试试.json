@@ -1,0 +1,30 @@
+{
+  "叶遥": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "叶同学",
+      "叶哥",
+      "叶子",
+      "叶遥",
+      "小叶",
+      "遥遥"
+    ]
+  },
+  "陆寻": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "小陆",
+      "陆哥",
+      "陆大厨",
+      "陆寻"
+    ]
+  }
+}

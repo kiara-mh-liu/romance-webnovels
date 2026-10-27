@@ -1,0 +1,30 @@
+{
+  "安折": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "安折",
+      "小异种",
+      "小蘑菇"
+    ]
+  },
+  "陆沨": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "上校",
+      "审判者",
+      "审判者上校",
+      "审判者大人",
+      "某位陆姓军官",
+      "陆上校",
+      "陆沨"
+    ]
+  }
+}

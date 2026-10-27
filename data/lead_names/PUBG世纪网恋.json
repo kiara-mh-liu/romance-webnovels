@@ -1,0 +1,35 @@
+{
+  "喻延": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "yanxyan",
+      "一号",
+      "喻延",
+      "小主播",
+      "小延",
+      "小言哥",
+      "延延",
+      "言小言"
+    ]
+  },
+  "易琛": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "1老板",
+      "大老板",
+      "小琛",
+      "我哥",
+      "易总",
+      "易琛",
+      "老板"
+    ]
+  }
+}

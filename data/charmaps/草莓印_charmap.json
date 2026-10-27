@@ -1,0 +1,228 @@
+{
+  "陆星延": {
+    "aliases": [
+      "延哥",
+      "陆大少爷",
+      "陆少爷"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "许承洲": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陈竹": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "沈星若": {
+    "aliases": [
+      "女票",
+      "小姐姐",
+      "星若",
+      "沈德瑞拉",
+      "沈老师",
+      "若若"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "裴月": {
+    "aliases": [
+      "裴姨",
+      "陆星延他妈"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "沈光耀": {
+    "aliases": [
+      "沈星若的爸爸",
+      "沈画家"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "陆山": {
+    "aliases": [
+      "老父亲",
+      "陆叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "方景然": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "沈叔叔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老刘": {
+    "aliases": [
+      "刘叔叔"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "王有福": {
+    "aliases": [
+      "王老师",
+      "老王"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "何思越": {
+    "aliases": [
+      "班长"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "阮雯": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "石沁": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "翟嘉静": {
+    "aliases": [
+      "静静"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李听": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "李乘帆": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赵朗铭": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "曾桂玉": {
+    "aliases": [
+      "曾老师",
+      "桂玉"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "孟锋": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "教导主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "五班班主任": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "陈滔": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "周姨": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "边贺": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "历史老师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "年级组长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "校长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "副班长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "翟嘉静的妈妈": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "宋青照": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "柳灵": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "销售小姐姐": {
+    "aliases": [
+      "销售"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "江彻": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苏姣": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "浩哥": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "学长": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "服务生小哥哥": {
+    "aliases": [
+      "小哥哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

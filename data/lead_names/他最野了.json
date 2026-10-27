@@ -1,0 +1,35 @@
+{
+  "商彦": {
+    "role": "ml",
+    "relationship_role": "male_lead",
+    "gender": "男",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "商少",
+      "商彦",
+      "商阎罗",
+      "师父",
+      "彦哥",
+      "彦爹",
+      "彦神"
+    ]
+  },
+  "苏邈邈": {
+    "role": "mc",
+    "relationship_role": "female_lead",
+    "gender": "女",
+    "genre": "bg",
+    "merged_from": [],
+    "names": [
+      "喵喵",
+      "小孩儿",
+      "小苏",
+      "苏喵喵",
+      "苏邈邈",
+      "苏邈邈同学",
+      "邈邈",
+      "邈邈宝贝"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "沈若臻": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "楚先生",
+      "沈少爷",
+      "沈总监",
+      "沈若臻",
+      "沈行长"
+    ]
+  },
+  "项明章": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "总裁",
+      "明章",
+      "项先生",
+      "项副总",
+      "项明章"
+    ]
+  }
+}

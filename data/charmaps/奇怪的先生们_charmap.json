@@ -1,0 +1,239 @@
+{
+  "秦非常": {
+    "aliases": [
+      "洛兰"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "爱格伯特": {
+    "aliases": [
+      "小王子",
+      "美少年",
+      "骨头架子爱格伯特",
+      "骷髅"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "氏神老祖宗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "洛斯特十五世": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "洛斯特十六世": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "朗索": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "老祖母": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "罗兹巫师": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "利昂": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "玫姗": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "洛兰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "巴里": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦明黄": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "丽熙": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "雷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "纪伦": {
+    "aliases": [
+      "博士",
+      "大章鱼",
+      "章鱼",
+      "纪伦博士"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦明茴": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "霍殷": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "霍兰": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "01": {
+    "aliases": [
+      "机器人01"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "丁洋": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "郭有": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "罗玉静": {
+    "aliases": [
+      "小静",
+      "郑氏",
+      "静小姐"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "潘桧": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "马骏茂": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "段乐严": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "苦生": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "师祖": {
+    "aliases": [
+      "师父"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "延同": {
+    "aliases": [
+      "延同老道"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "秦氏神": {
+    "aliases": [
+      "二哥"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "未知"
+  },
+  "秦明宇": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "罗玉安": {
+    "aliases": [
+      "夫人",
+      "姐姐",
+      "安",
+      "氏神夫人",
+      "罗某"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "秦是原": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "梅栗": {
+    "aliases": [],
+    "is_first_person_narrator": true,
+    "gender": "女"
+  },
+  "沼泽怪物": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "佩格夫人": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "梅莉": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "氏神": {
+    "aliases": [
+      "神"
+    ],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  },
+  "赫莎": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "女"
+  },
+  "穆里": {
+    "aliases": [],
+    "is_first_person_narrator": false,
+    "gender": "男"
+  }
+}

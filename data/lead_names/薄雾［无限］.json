@@ -1,0 +1,33 @@
+{
+  "季雨时": {
+    "role": "mc",
+    "relationship_role": "受",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "囝囝",
+      "季老师",
+      "季雨时",
+      "季顾问",
+      "小季",
+      "小季同学",
+      "年轻人",
+      "盛晗"
+    ]
+  },
+  "宋晴岚": {
+    "role": "ml",
+    "relationship_role": "攻",
+    "gender": "男",
+    "genre": "bl",
+    "merged_from": [],
+    "names": [
+      "宋晴岚",
+      "宋队",
+      "小宋队",
+      "支队长",
+      "队长"
+    ]
+  }
+}
